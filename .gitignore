@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+.kotlin
+build/
+# Xcode / iOS
+xcuserdata/
+*.xcuserstate
+iosApp/Configuration/Local.xcconfig
