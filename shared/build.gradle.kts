@@ -8,7 +8,7 @@ plugins {
 }
 
 kotlin {
-    androidLibrary {
+    android {
         namespace = "com.marcosanz.firmo.shared"
         compileSdk {
             version = release(libs.versions.android.compileSdk.get().toInt()) {
