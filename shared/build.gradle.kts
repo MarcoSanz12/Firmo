@@ -10,7 +10,12 @@ plugins {
 kotlin {
     androidLibrary {
         namespace = "com.marcosanz.firmo.shared"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(libs.versions.android.compileSdk.get().toInt()) {
+                // Compose 1.13 requiere compilar contra Android 37.1
+                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+            }
+        }
         minSdk = libs.versions.android.minSdk.get().toInt()
 
         compilerOptions {
