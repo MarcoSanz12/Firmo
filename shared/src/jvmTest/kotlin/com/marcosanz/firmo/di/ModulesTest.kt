@@ -5,6 +5,7 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import com.marcosanz.firmo.data.local.FirmoDatabase
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureViewModel
 import com.marcosanz.firmo.feature.f00_home.HomeViewModel
+import com.marcosanz.firmo.feature.f01_sign_document.SignDocumentViewModel
 import com.marcosanz.firmo.feature.f02_my_signatures.MySignaturesViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -39,12 +40,14 @@ class ModulesTest {
     @Test
     fun appModulesResolveEveryViewModel() {
         val koin = koinApplication {
-            modules(appModules + module { single { database } })
+            // The platform module provides the PDF engine; its on-disk database is replaced.
+            modules(appModules + desktopPlatformModule + module { single<FirmoDatabase> { database } })
         }.koin
 
         koin.get<HomeViewModel>()
         koin.get<MySignaturesViewModel>()
         koin.get<DrawSignatureViewModel>()
+        koin.get<SignDocumentViewModel>()
     }
 
     @Test
@@ -54,5 +57,6 @@ class ModulesTest {
         koin.get<HomeViewModel>()
         koin.get<MySignaturesViewModel>()
         koin.get<DrawSignatureViewModel>()
+        koin.get<SignDocumentViewModel>()
     }
 }

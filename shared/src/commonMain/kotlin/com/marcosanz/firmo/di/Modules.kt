@@ -1,5 +1,9 @@
 package com.marcosanz.firmo.di
 
+import com.marcosanz.firmo.core.pdf.BlankPdfEngine
+import com.marcosanz.firmo.core.pdf.PassThroughPdfSignatureWriter
+import com.marcosanz.firmo.core.pdf.PdfEngine
+import com.marcosanz.firmo.core.pdf.PdfSignatureWriter
 import com.marcosanz.firmo.core.time.SystemTimeProvider
 import com.marcosanz.firmo.core.time.TimeProvider
 import com.marcosanz.firmo.data.local.FirmoDatabase
@@ -16,6 +20,9 @@ import com.marcosanz.firmo.domain.usecase.ObserveSignatureCountUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignaturesUseCase
 import com.marcosanz.firmo.domain.usecase.SaveSignatureUseCase
 import com.marcosanz.firmo.domain.usecase.GetSignatureUseCase
+import com.marcosanz.firmo.domain.usecase.MarkSignaturesUsedUseCase
+import com.marcosanz.firmo.domain.usecase.SignPdfUseCase
+import com.marcosanz.firmo.feature.f01_sign_document.SignDocumentViewModel
 import com.marcosanz.firmo.domain.usecase.SetSignaturesFavoriteUseCase
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureViewModel
 import com.marcosanz.firmo.feature.f00_home.HomeViewModel
@@ -47,6 +54,8 @@ val domainModule = module {
     factoryOf(::ObserveSignaturesUseCase)
     factoryOf(::SetSignaturesFavoriteUseCase)
     factoryOf(::GetSignatureUseCase)
+    factoryOf(::SignPdfUseCase)
+    factoryOf(::MarkSignaturesUsedUseCase)
     factoryOf(::DeleteSignatureUseCase)
     factoryOf(::SaveSignatureUseCase)
     factoryOf(::GetAppVersionUseCase)
@@ -56,6 +65,7 @@ val domainModule = module {
 val presentationModule = module {
     viewModelOf(::HomeViewModel)
     viewModelOf(::MySignaturesViewModel)
+    viewModelOf(::SignDocumentViewModel)
     // Optional Long? parameter (signature to edit), passed with parametersOf from the screen.
     viewModel { params ->
         DrawSignatureViewModel(
@@ -71,11 +81,13 @@ val appModules = listOf(dataModule, domainModule, presentationModule)
 
 /**
  * Modules for previews: same use cases and ViewModels, but with an in-memory
- * repository seeded with [signatures] instead of the database.
+ * repository seeded with [signatures] instead of the database, and blank PDF pages.
  */
 fun previewModules(signatures: List<Signature> = emptyList()): List<Module> = listOf(
     module {
         single<SignatureRepository> { InMemorySignatureRepository(signatures) }
+        single<PdfEngine> { BlankPdfEngine() }
+        single<PdfSignatureWriter> { PassThroughPdfSignatureWriter() }
         singleOf(::AppInfoRepositoryImpl) { bind<AppInfoRepository>() }
         singleOf(::SystemTimeProvider) { bind<TimeProvider>() }
     },

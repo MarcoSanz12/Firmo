@@ -1,6 +1,10 @@
 package com.marcosanz.firmo.di
 
 import androidx.room.Room
+import com.marcosanz.firmo.core.pdf.PdfEngine
+import com.marcosanz.firmo.core.pdf.PdfKitEngine
+import com.marcosanz.firmo.core.pdf.PdfKitSignatureWriter
+import com.marcosanz.firmo.core.pdf.PdfSignatureWriter
 import com.marcosanz.firmo.data.local.FirmoDatabase
 import com.marcosanz.firmo.data.local.createFirmoDatabase
 import kotlinx.cinterop.ExperimentalForeignApi
@@ -10,8 +14,13 @@ import platform.Foundation.NSApplicationSupportDirectory
 import platform.Foundation.NSFileManager
 import platform.Foundation.NSUserDomainMask
 
-/** iOS dependencies. The database lives in the app's Application Support directory. */
+/**
+ * iOS dependencies. The database lives in the app's Application Support directory; PDFs are
+ * rendered and written with PDFKit.
+ */
 val iosPlatformModule: Module = module {
+    single<PdfEngine> { PdfKitEngine() }
+    single<PdfSignatureWriter> { PdfKitSignatureWriter() }
     single<FirmoDatabase> {
         createFirmoDatabase(
             Room.databaseBuilder<FirmoDatabase>(

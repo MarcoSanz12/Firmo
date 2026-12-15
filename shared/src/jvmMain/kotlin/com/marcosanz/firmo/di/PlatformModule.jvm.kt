@@ -1,14 +1,23 @@
 package com.marcosanz.firmo.di
 
 import androidx.room.Room
+import com.marcosanz.firmo.core.pdf.PdfBoxEngine
+import com.marcosanz.firmo.core.pdf.PdfBoxSignatureWriter
+import com.marcosanz.firmo.core.pdf.PdfEngine
+import com.marcosanz.firmo.core.pdf.PdfSignatureWriter
 import com.marcosanz.firmo.data.local.FirmoDatabase
 import com.marcosanz.firmo.data.local.createFirmoDatabase
 import org.koin.core.module.Module
 import org.koin.dsl.module
 import java.io.File
 
-/** Desktop dependencies. The database lives in the OS-specific per-user app data directory. */
+/**
+ * Desktop dependencies. The database lives in the OS-specific per-user app data directory;
+ * PDFs are rendered and written with Apache PDFBox.
+ */
 val desktopPlatformModule: Module = module {
+    single<PdfEngine> { PdfBoxEngine() }
+    single<PdfSignatureWriter> { PdfBoxSignatureWriter() }
     single<FirmoDatabase> {
         createFirmoDatabase(
             Room.databaseBuilder<FirmoDatabase>(

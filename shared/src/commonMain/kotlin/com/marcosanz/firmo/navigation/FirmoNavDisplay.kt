@@ -15,9 +15,9 @@ import com.marcosanz.firmo.di.previewModules
 import com.marcosanz.firmo.feature.comingsoon.ComingSoonScreen
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureScreenRoot
 import com.marcosanz.firmo.feature.f00_home.HomeScreenRoot
+import com.marcosanz.firmo.feature.f01_sign_document.SignDocumentScreenRoot
 import com.marcosanz.firmo.feature.f02_my_signatures.MySignaturesScreenRoot
 import com.marcosanz.firmo.resources.Res
-import com.marcosanz.firmo.resources.home_sign_document_title
 import com.marcosanz.firmo.resources.legal_info_title
 import com.marcosanz.firmo.ui.signature.SignaturePreviewData
 import kotlinx.serialization.modules.SerializersModule
@@ -68,9 +68,9 @@ fun FirmoNavDisplay(modifier: Modifier = Modifier) {
                 )
             }
             entry<Route.SignDocument> {
-                ComingSoonScreen(
-                    title = stringResource(Res.string.home_sign_document_title),
-                    onBack = navigateBack,
+                SignDocumentScreenRoot(
+                    onNavigateBack = navigateBack,
+                    onNavigateToDrawSignature = { backStack.add(Route.DrawSignature()) },
                 )
             }
             entry<Route.MySignatures> {

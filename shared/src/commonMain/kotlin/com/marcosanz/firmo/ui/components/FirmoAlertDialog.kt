@@ -24,6 +24,7 @@ import com.marcosanz.firmo.ui.theme.FirmoTheme
 /**
  * Confirmation dialog (the design's `modal-alert`).
  *
+ * @param dismissText label of the dismiss button; `null` for a single-button (informative) dialog.
  * @param confirmVariant use [FirmoButtonVariant.Destructive] for irreversible actions.
  */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -32,7 +33,7 @@ fun FirmoAlertDialog(
     title: String,
     message: String,
     confirmText: String,
-    dismissText: String,
+    dismissText: String?,
     onConfirm: () -> Unit,
     onDismiss: () -> Unit,
     confirmVariant: FirmoButtonVariant = FirmoButtonVariant.Primary,
@@ -56,7 +57,7 @@ private fun FirmoAlertDialogContent(
     title: String,
     message: String,
     confirmText: String,
-    dismissText: String,
+    dismissText: String?,
     onConfirm: () -> Unit,
     onDismiss: () -> Unit,
     confirmVariant: FirmoButtonVariant,
@@ -87,7 +88,9 @@ private fun FirmoAlertDialogContent(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(spacing.sm, Alignment.End),
             ) {
-                FirmoPillButton(text = dismissText, onClick = onDismiss, variant = FirmoButtonVariant.Neutral)
+                if (dismissText != null) {
+                    FirmoPillButton(text = dismissText, onClick = onDismiss, variant = FirmoButtonVariant.Neutral)
+                }
                 FirmoPillButton(text = confirmText, onClick = onConfirm, variant = confirmVariant)
             }
         }

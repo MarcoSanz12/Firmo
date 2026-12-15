@@ -69,6 +69,12 @@ kotlin {
             api(libs.koin.core)
             implementation(libs.koin.compose)
             implementation(libs.koin.composeViewmodel)
+            // `api`: the app modules call FileKit.init on Android/desktop
+            api(libs.filekit.core)
+            implementation(libs.filekit.dialogsCompose)
+        }
+        androidMain.dependencies {
+            implementation(libs.pdfbox.android)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
@@ -76,6 +82,7 @@ kotlin {
         }
         jvmMain.dependencies {
             implementation(libs.kotlinx.coroutines.swing)
+            implementation(libs.pdfbox)
         }
     }
 }

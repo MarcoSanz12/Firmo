@@ -14,6 +14,9 @@ import com.marcosanz.firmo.ui.theme.FirmoTheme
 import com.marcosanz.firmo.domain.model.SignatureInk
 import com.marcosanz.firmo.domain.model.SignaturePoint
 import com.marcosanz.firmo.domain.model.SignatureStroke
+import com.marcosanz.firmo.domain.model.inkBounds
+import com.marcosanz.firmo.domain.pdf.PdfColor
+import com.marcosanz.firmo.domain.pdf.paperColor
 import kotlin.math.max
 import kotlin.math.min
 
@@ -38,6 +41,18 @@ fun signatureInkPalette(): SignatureInkPalette = SignatureInkPalette(
     blue = FirmoTheme.colors.inkBlue,
     red = MaterialTheme.colorScheme.error,
 )
+
+/**
+ * Ink colors on paper (a PDF page): always the light colors, whatever the app theme, so what
+ * the user sees on the page matches what is written into the file.
+ */
+val PaperInkPalette: SignatureInkPalette = SignatureInkPalette(
+    default = SignatureInk.Default.paperColor().toColor(),
+    blue = SignatureInk.Blue.paperColor().toColor(),
+    red = SignatureInk.Red.paperColor().toColor(),
+)
+
+private fun PdfColor.toColor() = Color(red, green, blue)
 
 /**
  * Draws [strokes] mapping normalized coordinates to pixels as `point * scale + offset`.
@@ -69,15 +84,11 @@ fun DrawScope.drawSignatureFitted(
     palette: SignatureInkPalette,
     padding: Float = 0f,
 ) {
-    val points = strokes.flatMap { it.points }
-    if (points.isEmpty()) return
-    val halfWidth = (strokes.maxOf { it.widthFraction }) / 2f
-    val minX = points.minOf { it.x } - halfWidth
-    val maxX = points.maxOf { it.x } + halfWidth
-    val minY = points.minOf { it.y } - halfWidth
-    val maxY = points.maxOf { it.y } + halfWidth
-    val boundsWidth = max(maxX - minX, MIN_BOUNDS)
-    val boundsHeight = max(maxY - minY, MIN_BOUNDS)
+    val bounds = strokes.inkBounds() ?: return
+    val minX = bounds.minX
+    val minY = bounds.minY
+    val boundsWidth = bounds.width
+    val boundsHeight = bounds.height
 
     val availableWidth = max(size.width - 2 * padding, 1f)
     val availableHeight = max(size.height - 2 * padding, 1f)
@@ -115,5 +126,3 @@ private fun smoothPath(points: List<Offset>): Path = Path().apply {
 
 /** Converts a pixel position on a canvas of [canvasWidth] to a normalized [SignaturePoint]. */
 fun Offset.toSignaturePoint(canvasWidth: Float) = SignaturePoint(x / canvasWidth, y / canvasWidth)
-
-private const val MIN_BOUNDS = 0.01f

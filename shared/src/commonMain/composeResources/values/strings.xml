@@ -68,6 +68,39 @@
     <string name="draw_signature_pad_description">Zona de dibujo de la firma</string>
     <string name="draw_signature_save">Guardar firma</string>
 
+    <!-- Sign document -->
+    <string name="sign_document_title">Firmar documento</string>
+    <string name="sign_document_back_description">Volver al menú principal</string>
+    <string name="sign_document_change">Cambiar</string>
+    <string name="sign_document_page">Página %1$d de %2$d</string>
+    <string name="sign_document_previous_page">Página anterior</string>
+    <string name="sign_document_next_page">Página siguiente</string>
+    <string name="sign_document_page_description">Página %1$d del documento</string>
+    <string name="sign_document_empty_title">Elige un PDF para firmar</string>
+    <string name="sign_document_empty_message">Coloca tus firmas sobre el documento, muévelas, gíralas y cambia su tamaño. Después guárdalo o compártelo.</string>
+    <string name="sign_document_pick">Elegir PDF</string>
+    <string name="sign_document_hint">Arrastra para mover. Pellizca o usa el tirador de la esquina para girar y cambiar el tamaño.</string>
+    <string name="sign_document_add_signature">Añadir firma</string>
+    <string name="sign_document_add_new_signature">Añadir firma nueva</string>
+    <string name="sign_document_picker_title">Elige una firma</string>
+    <string name="sign_document_picker_empty">Aún no tienes firmas guardadas.</string>
+    <string name="sign_document_place_signature">Colocar en la página</string>
+    <string name="sign_document_placed_signature">Firma colocada</string>
+    <string name="sign_document_delete_placement">Quitar firma de la página</string>
+    <string name="sign_document_transform_handle">Girar y cambiar tamaño</string>
+    <string name="sign_document_save">Guardar</string>
+    <string name="sign_document_save_pdf">Guardar PDF</string>
+    <string name="sign_document_share">Compartir</string>
+    <string name="sign_document_discard_title">¿Descartar firmas?</string>
+    <string name="sign_document_discard_message">Las firmas colocadas en este documento no se han guardado y se perderán.</string>
+    <string name="sign_document_discard_confirm">Descartar</string>
+    <string name="sign_document_error_title">Algo ha fallado</string>
+    <string name="sign_document_error_invalid_pdf">No se ha podido abrir el PDF. Puede estar dañado o protegido con contraseña.</string>
+    <string name="sign_document_error_save_failed">No se ha podido generar el PDF firmado. Inténtalo de nuevo.</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
     <!-- Placeholder screens -->
     <string name="legal_info_title">Información legal</string>
     <string name="coming_soon_message">Próximamente</string>
