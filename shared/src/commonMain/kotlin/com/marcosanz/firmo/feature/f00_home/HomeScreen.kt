@@ -32,6 +32,8 @@ import com.marcosanz.firmo.resources.app_version_label
 import com.marcosanz.firmo.resources.home_legal_info_description
 import com.marcosanz.firmo.resources.ic_info
 import com.marcosanz.firmo.ui.components.AdaptiveBoxWithConstraints
+import com.marcosanz.firmo.ui.components.AdaptiveBoxWithConstraintsDefaults
+import com.marcosanz.firmo.ui.preview.FormFactorPreviews
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
@@ -59,12 +61,10 @@ fun HomeScreenRoot(
     HomeScreen(state = state, onAction = viewModel::onAction)
 }
 
-/** Minimum width from which the two-column layout is used in landscape. */
-private val ExpandedMinWidth = 600.dp
-
 /**
- * Stateless main menu. Uses a single column in portrait and two columns
- * (brand | actions) when the window is landscape and at least [ExpandedMinWidth] wide.
+ * Stateless main menu. Uses a single column in portrait and two columns (brand | actions) when
+ * the window is landscape and at least
+ * [AdaptiveBoxWithConstraintsDefaults.expandedMinWidth] wide.
  */
 @Composable
 fun HomeScreen(
@@ -129,9 +129,9 @@ private fun HomeScreenDarkPreview() {
     }
 }
 
-@Preview(widthDp = 1024, heightDp = 640)
+@FormFactorPreviews
 @Composable
-private fun HomeScreenLandscapePreview() {
+private fun HomeScreenFormFactorsPreview() {
     FirmoTheme(darkTheme = false) {
         HomeScreen(state = PreviewState, onAction = {})
     }

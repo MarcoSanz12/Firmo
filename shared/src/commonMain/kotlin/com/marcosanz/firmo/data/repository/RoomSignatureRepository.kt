@@ -18,13 +18,19 @@ class RoomSignatureRepository(
     override fun observeSignatures(): Flow<List<Signature>> =
         dao.observeAll().map { entities -> entities.map { it.toDomain() } }
 
+    override suspend fun getSignature(id: Long): Signature? = dao.getById(id)?.toDomain()
+
     override fun observeSignatureCount(): Flow<Int> = dao.observeCount()
 
-    override suspend fun saveSignature(strokes: List<SignatureStroke>, createdAtMillis: Long): Long =
+    override suspend fun saveSignature(
+        strokes: List<SignatureStroke>,
+        createdAtMillis: Long,
+        name: String?,
+    ): Long =
         dao.insertWithNextNumber(
             SignatureEntity(
                 number = 0, // Assigned by the DAO inside the transaction.
-                name = null,
+                name = name,
                 strokesJson = codec.encode(strokes),
                 isFavorite = false,
                 createdAt = createdAtMillis,
@@ -32,11 +38,16 @@ class RoomSignatureRepository(
             ),
         )
 
-    override suspend fun deleteSignature(id: Long) = dao.deleteById(id)
+    override suspend fun updateSignature(id: Long, strokes: List<SignatureStroke>, name: String?) =
+        dao.updateContent(id, codec.encode(strokes), name)
 
-    override suspend fun setFavorite(id: Long) = dao.setOnlyFavorite(id)
+    override suspend fun deleteSignatures(ids: Set<Long>) {
+        if (ids.isNotEmpty()) dao.deleteByIds(ids)
+    }
 
-    override suspend fun clearFavorite(id: Long) = dao.clearFavorite(id)
+    override suspend fun setFavorite(ids: Set<Long>, isFavorite: Boolean) {
+        if (ids.isNotEmpty()) dao.setFavorite(ids, isFavorite)
+    }
 
     override suspend fun markAsUsed(id: Long, usedAtMillis: Long) = dao.markAsUsed(id, usedAtMillis)
 

@@ -21,16 +21,22 @@ class InMemorySignatureRepository(
     override fun observeSignatures(): Flow<List<Signature>> =
         signatures.map { it.sortedWith(Signature.DisplayOrder) }
 
+    override suspend fun getSignature(id: Long): Signature? = signatures.value.firstOrNull { it.id == id }
+
     override fun observeSignatureCount(): Flow<Int> = signatures.map { it.size }
 
-    override suspend fun saveSignature(strokes: List<SignatureStroke>, createdAtMillis: Long): Long {
+    override suspend fun saveSignature(
+        strokes: List<SignatureStroke>,
+        createdAtMillis: Long,
+        name: String?,
+    ): Long {
         var newId = 0L
         signatures.update { current ->
             newId = (current.maxOfOrNull { it.id } ?: 0L) + 1
             current + Signature(
                 id = newId,
                 number = (current.maxOfOrNull { it.number } ?: 0) + 1,
-                name = null,
+                name = name,
                 strokes = strokes,
                 isFavorite = false,
                 createdAtMillis = createdAtMillis,
@@ -40,17 +46,19 @@ class InMemorySignatureRepository(
         return newId
     }
 
-    override suspend fun deleteSignature(id: Long) {
-        signatures.update { current -> current.filterNot { it.id == id } }
-    }
-
-    override suspend fun setFavorite(id: Long) {
-        signatures.update { current -> current.map { it.copy(isFavorite = it.id == id) } }
-    }
-
-    override suspend fun clearFavorite(id: Long) {
+    override suspend fun updateSignature(id: Long, strokes: List<SignatureStroke>, name: String?) {
         signatures.update { current ->
-            current.map { if (it.id == id) it.copy(isFavorite = false) else it }
+            current.map { if (it.id == id) it.copy(strokes = strokes, name = name) else it }
+        }
+    }
+
+    override suspend fun deleteSignatures(ids: Set<Long>) {
+        signatures.update { current -> current.filterNot { it.id in ids } }
+    }
+
+    override suspend fun setFavorite(ids: Set<Long>, isFavorite: Boolean) {
+        signatures.update { current ->
+            current.map { if (it.id in ids) it.copy(isFavorite = isFavorite) else it }
         }
     }
 

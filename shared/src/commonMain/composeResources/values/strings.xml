@@ -20,7 +20,14 @@
     <string name="my_signatures_title">Mis firmas</string>
     <string name="my_signatures_new">Nueva</string>
     <string name="my_signatures_new_description">Nueva firma</string>
-    <string name="my_signatures_hint">Toca una firma para marcarla como favorita.</string>
+    <string name="my_signatures_hint">Toca una firma para editarla. Mantén pulsado para seleccionar varias.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Cancelar selección</string>
+    <string name="my_signatures_favorite_selected">Marcar o quitar favoritas</string>
+    <string name="my_signatures_delete_selected">Eliminar seleccionadas</string>
     <string name="my_signatures_back_description">Volver al menú principal</string>
     <string name="my_signatures_empty_title">Aún no tienes firmas</string>
     <string name="my_signatures_empty_message">Crea tu primera firma para usarla al firmar documentos.</string>
@@ -32,16 +39,24 @@
     <string name="signature_last_used">Último uso: %1$s</string>
     <string name="signature_created">Creada: %1$s</string>
     <string name="signature_delete_description">Eliminar %1$s</string>
-    <string name="signature_mark_favorite">Marcar como favorita</string>
-    <string name="signature_unmark_favorite">Quitar de favoritas</string>
+    <string name="signature_edit">Editar firma</string>
+    <string name="signature_select">Seleccionar</string>
+    <string name="signature_deselect">Quitar de la selección</string>
     <string name="signature_preview_description">Vista previa de %1$s</string>
 
     <!-- Delete signature dialog -->
-    <string name="delete_signature_title">¿Eliminar firma?</string>
-    <string name="delete_signature_message">Esta firma se borrará de tu dispositivo de forma permanente.</string>
+    <plurals name="delete_signatures_title">
+        <item quantity="one">¿Eliminar firma?</item>
+        <item quantity="other">¿Eliminar %1$d firmas?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Esta firma se borrará de tu dispositivo de forma permanente.</item>
+        <item quantity="other">Estas firmas se borrarán de tu dispositivo de forma permanente.</item>
+    </plurals>
 
     <!-- Draw signature -->
     <string name="draw_signature_title">Nueva firma</string>
+    <string name="draw_signature_name_label">Nombre de la firma</string>
     <string name="draw_signature_subtitle">Elige color o goma y traza tu firma.</string>
     <string name="draw_signature_ink_colors">Color del trazo</string>
     <string name="draw_signature_ink_default">Color principal</string>

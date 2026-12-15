@@ -18,9 +18,11 @@ sealed interface Route : NavKey {
     @Serializable
     data object MySignatures : Route
 
-    /** Drawing pad to create a new saved signature. */
+    /**
+     * Drawing pad to create a new saved signature, or to edit [signatureId] when it isn't `null`.
+     */
     @Serializable
-    data object DrawSignature : Route
+    data class DrawSignature(val signatureId: Long? = null) : Route
 
     @Serializable
     data object LegalInfo : Route

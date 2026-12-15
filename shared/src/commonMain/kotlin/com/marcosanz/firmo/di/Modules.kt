@@ -15,7 +15,8 @@ import com.marcosanz.firmo.domain.usecase.GetAppVersionUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignatureCountUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignaturesUseCase
 import com.marcosanz.firmo.domain.usecase.SaveSignatureUseCase
-import com.marcosanz.firmo.domain.usecase.ToggleFavoriteSignatureUseCase
+import com.marcosanz.firmo.domain.usecase.GetSignatureUseCase
+import com.marcosanz.firmo.domain.usecase.SetSignaturesFavoriteUseCase
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureViewModel
 import com.marcosanz.firmo.feature.f00_home.HomeViewModel
 import com.marcosanz.firmo.feature.f02_my_signatures.MySignaturesViewModel
@@ -23,6 +24,7 @@ import org.koin.core.module.Module
 import org.koin.core.module.dsl.bind
 import org.koin.core.module.dsl.factoryOf
 import org.koin.core.module.dsl.singleOf
+import org.koin.core.module.dsl.viewModel
 import org.koin.core.module.dsl.viewModelOf
 import org.koin.dsl.module
 
@@ -43,7 +45,8 @@ val dataModule = module {
 val domainModule = module {
     factoryOf(::ObserveSignatureCountUseCase)
     factoryOf(::ObserveSignaturesUseCase)
-    factoryOf(::ToggleFavoriteSignatureUseCase)
+    factoryOf(::SetSignaturesFavoriteUseCase)
+    factoryOf(::GetSignatureUseCase)
     factoryOf(::DeleteSignatureUseCase)
     factoryOf(::SaveSignatureUseCase)
     factoryOf(::GetAppVersionUseCase)
@@ -53,7 +56,14 @@ val domainModule = module {
 val presentationModule = module {
     viewModelOf(::HomeViewModel)
     viewModelOf(::MySignaturesViewModel)
-    viewModelOf(::DrawSignatureViewModel)
+    // Optional Long? parameter (signature to edit), passed with parametersOf from the screen.
+    viewModel { params ->
+        DrawSignatureViewModel(
+            signatureId = params.getOrNull<Long>(),
+            saveSignature = get(),
+            getSignature = get(),
+        )
+    }
 }
 
 /** Every common module; the app must also load its platform module. */

@@ -3,7 +3,7 @@ package com.marcosanz.firmo.ui.signature
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -27,9 +28,11 @@ import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.marcosanz.firmo.ui.components.FirmoSmallIconButton
 import com.marcosanz.firmo.ui.components.pressScale
 import com.marcosanz.firmo.ui.theme.FirmoTheme
@@ -37,19 +40,25 @@ import com.marcosanz.firmo.domain.model.Signature
 import com.marcosanz.firmo.resources.Res
 import com.marcosanz.firmo.resources.ic_delete_outline
 import com.marcosanz.firmo.resources.signature_delete_description
-import com.marcosanz.firmo.resources.signature_mark_favorite
+import com.marcosanz.firmo.resources.signature_deselect
+import com.marcosanz.firmo.resources.signature_edit
 import com.marcosanz.firmo.resources.signature_preview_description
-import com.marcosanz.firmo.resources.signature_unmark_favorite
+import com.marcosanz.firmo.resources.signature_select
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
 /**
  * Saved signature row: thumbnail, name, favorite badge, usage date and optional delete button.
- * The favorite signature is highlighted with the amber accent.
+ * Favorites are highlighted with the amber accent; selected cards with the primary color.
  *
- * @param onClick action of tapping the card (toggle favorite in "My signatures").
- * @param onClickLabel accessibility label of [onClick]; defaults to the favorite toggle label.
- * @param onDeleteClick shows the delete button when not `null`.
+ * @param onClick action of tapping the card (open the editor in "My signatures", or toggle the
+ *   selection while [selectionMode] is on).
+ * @param onClickLabel accessibility label of [onClick]; defaults to "edit" or to the selection
+ *   toggle label in [selectionMode].
+ * @param onLongClick action of long-pressing the card (start a multiple selection), if any.
+ * @param selectionMode shows a checkbox instead of the delete button.
+ * @param selected whether the card is checked; only used in [selectionMode].
+ * @param onDeleteClick shows the delete button (outside [selectionMode]) when not `null`.
  */
 @Composable
 fun SignatureCard(
@@ -57,15 +66,23 @@ fun SignatureCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     onClickLabel: String? = null,
+    onLongClick: (() -> Unit)? = null,
+    onLongClickLabel: String? = null,
+    selectionMode: Boolean = false,
+    selected: Boolean = false,
     onDeleteClick: (() -> Unit)? = null,
 ) {
     val spacing = FirmoTheme.spacing
-    val colors = signatureCardColors(signature.isFavorite)
+    val colors = signatureCardColors(isFavorite = signature.isFavorite, isSelected = selectionMode && selected)
     val name = signature.displayName()
     val shape = MaterialTheme.shapes.medium
     val interactionSource = remember { MutableInteractionSource() }
     val clickLabel = onClickLabel ?: stringResource(
-        if (signature.isFavorite) Res.string.signature_unmark_favorite else Res.string.signature_mark_favorite,
+        when {
+            !selectionMode -> Res.string.signature_edit
+            selected -> Res.string.signature_deselect
+            else -> Res.string.signature_select
+        },
     )
 
     Surface(
@@ -79,14 +96,18 @@ fun SignatureCard(
         Row(
             modifier = Modifier
                 .clip(shape)
-                .clickable(
+                .combinedClickable(
                     interactionSource = interactionSource,
                     indication = ripple(),
                     onClickLabel = clickLabel,
-                    role = Role.Button,
+                    role = if (selectionMode) Role.Checkbox else Role.Button,
+                    onLongClickLabel = onLongClickLabel,
+                    onLongClick = onLongClick,
                     onClick = onClick,
                 )
-                .semantics { selected = signature.isFavorite }
+                .then(
+                    if (selectionMode) Modifier.semantics { this.selected = selected } else Modifier,
+                )
                 .padding(spacing.md),
             horizontalArrangement = Arrangement.spacedBy(spacing.md),
             verticalAlignment = Alignment.CenterVertically,
@@ -117,6 +138,12 @@ fun SignatureCard(
                         text = name,
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurface,
+                        // Long names shrink a little before being ellipsized.
+                        autoSize = TextAutoSize.StepBased(
+                            minFontSize = NameMinFontSize,
+                            maxFontSize = MaterialTheme.typography.titleMedium.fontSize,
+                            stepSize = 0.5.sp,
+                        ),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f),
@@ -134,7 +161,14 @@ fun SignatureCard(
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier.weight(1f),
                     )
-                    if (onDeleteClick != null) {
+                    if (selectionMode) {
+                        // Visual only: the whole card toggles the selection.
+                        Checkbox(
+                            checked = selected,
+                            onCheckedChange = null,
+                            modifier = Modifier.size(32.dp),
+                        )
+                    } else if (onDeleteClick != null) {
                         FirmoSmallIconButton(
                             icon = painterResource(Res.drawable.ic_delete_outline),
                             contentDescription = stringResource(Res.string.signature_delete_description, name),
@@ -149,6 +183,9 @@ fun SignatureCard(
     }
 }
 
+/** Smallest size the signature name can shrink to (Firmo's titleMedium is 17sp). */
+private val NameMinFontSize = 12.sp
+
 private data class SignatureCardColors(
     val container: Color,
     val border: BorderStroke,
@@ -157,11 +194,18 @@ private data class SignatureCardColors(
 )
 
 @Composable
-private fun signatureCardColors(isFavorite: Boolean): SignatureCardColors {
+private fun signatureCardColors(isFavorite: Boolean, isSelected: Boolean): SignatureCardColors {
     val scheme = MaterialTheme.colorScheme
     val extra = FirmoTheme.colors
     val isDark = scheme.surface.luminance() < 0.5f
-    return if (isFavorite) {
+    return if (isSelected) {
+        SignatureCardColors(
+            container = scheme.secondaryContainer,
+            border = BorderStroke(2.dp, scheme.primary),
+            thumbnailContainer = if (isDark) scheme.surfaceContainerLow else scheme.surfaceContainerLowest,
+            thumbnailBorder = scheme.primary,
+        )
+    } else if (isFavorite) {
         SignatureCardColors(
             container = extra.favoriteContainer,
             border = BorderStroke(2.dp, extra.favoriteBorder),
@@ -190,6 +234,53 @@ private fun SignatureCardPreviewContent() {
             }
         }
     }
+}
+
+@Composable
+private fun SignatureCardSelectionPreviewContent() {
+    Surface(color = MaterialTheme.colorScheme.surface) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            SignaturePreviewData.signatures.forEachIndexed { index, signature ->
+                SignatureCard(
+                    signature = signature,
+                    onClick = {},
+                    selectionMode = true,
+                    selected = index != 1,
+                )
+            }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun SignatureCardLongNamePreview() {
+    FirmoTheme(darkTheme = false) {
+        Surface(color = MaterialTheme.colorScheme.surface) {
+            Column(
+                modifier = Modifier.padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                val base = SignaturePreviewData.signatures.last()
+                listOf(
+                    "Firma corta",
+                    "Firma para contratos de trabajo",
+                    "Firma oficial para contratos y documentos legales",
+                ).forEach { name ->
+                    SignatureCard(signature = base.copy(name = name), onClick = {}, onDeleteClick = {})
+                }
+            }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun SignatureCardSelectionPreview() {
+    FirmoTheme(darkTheme = false) { SignatureCardSelectionPreviewContent() }
 }
 
 @Preview

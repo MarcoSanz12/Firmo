@@ -60,28 +60,63 @@ class RoomSignatureRepositoryTest {
     }
 
     @Test
-    fun favoriteIsAlwaysFirstAndExclusive() = runTest {
+    fun favoritesAreFirstAndSeveralAreAllowed() = runTest {
         val first = repository.saveSignature(strokes, createdAtMillis = 100)
         val second = repository.saveSignature(strokes, createdAtMillis = 200)
         val third = repository.saveSignature(strokes, createdAtMillis = 300)
 
-        repository.setFavorite(first)
+        repository.setFavorite(setOf(first), isFavorite = true)
         assertEquals(listOf(first, third, second), orderedIds())
 
-        repository.setFavorite(second)
+        repository.setFavorite(setOf(second), isFavorite = true)
         val signatures = repository.observeSignatures().first()
-        assertEquals(listOf(second, third, first), signatures.map { it.id })
-        assertEquals(listOf(true, false, false), signatures.map { it.isFavorite })
+        assertEquals(listOf(second, first, third), signatures.map { it.id })
+        assertEquals(listOf(true, true, false), signatures.map { it.isFavorite })
 
-        repository.clearFavorite(second)
+        repository.setFavorite(setOf(first, second), isFavorite = false)
         assertEquals(listOf(third, second, first), orderedIds())
+    }
+
+    @Test
+    fun deleteSignaturesRemovesAllGivenIds() = runTest {
+        val first = repository.saveSignature(strokes, createdAtMillis = 100)
+        val second = repository.saveSignature(strokes, createdAtMillis = 200)
+        val third = repository.saveSignature(strokes, createdAtMillis = 300)
+
+        repository.deleteSignatures(setOf(first, third))
+
+        assertEquals(listOf(second), orderedIds())
+    }
+
+    @Test
+    fun updateSignatureReplacesStrokesAndNameButKeepsNumberAndDates() = runTest {
+        val id = repository.saveSignature(strokes, createdAtMillis = 100, name = "Old")
+        val newStrokes = strokes + strokes.map { it.copy(ink = SignatureInk.Red) }
+
+        repository.updateSignature(id, newStrokes, name = "New")
+
+        val updated = repository.getSignature(id)!!
+        assertEquals(newStrokes, updated.strokes)
+        assertEquals("New", updated.name)
+        assertEquals(1, updated.number)
+        assertEquals(100, updated.createdAtMillis)
+
+        repository.updateSignature(id, newStrokes, name = null)
+        assertEquals(null, repository.getSignature(id)!!.name)
+    }
+
+    @Test
+    fun nameIsStoredOnCreation() = runTest {
+        val id = repository.saveSignature(strokes, createdAtMillis = 100, name = "Mi rúbrica")
+
+        assertEquals("Mi rúbrica", repository.getSignature(id)!!.name)
     }
 
     @Test
     fun numbersAreSequentialAndNotReused() = runTest {
         val first = repository.saveSignature(strokes, createdAtMillis = 100)
         repository.saveSignature(strokes, createdAtMillis = 200)
-        repository.deleteSignature(first)
+        repository.deleteSignatures(setOf(first))
         repository.saveSignature(strokes, createdAtMillis = 300)
 
         val numbers = repository.observeSignatures().first().map { it.number }

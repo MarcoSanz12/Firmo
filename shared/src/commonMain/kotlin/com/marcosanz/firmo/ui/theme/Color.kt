@@ -14,6 +14,7 @@ import androidx.compose.ui.graphics.Color
 data class FirmoExtraColors(
     val favoriteContainer: Color,
     val favoriteBorder: Color,
+    val favoriteDisableBorder : Color,
     val favoriteThumbnailBorder: Color,
     val favoriteBadge: Color,
     val onFavoriteBadge: Color,
@@ -23,6 +24,7 @@ data class FirmoExtraColors(
 internal val FirmoLightExtraColors = FirmoExtraColors(
     favoriteContainer = Color(0xFFFFFBEB), // amber-50
     favoriteBorder = Color(0xFFFBBF24), // amber-400
+    favoriteDisableBorder = Color(0xFF18181B),
     favoriteThumbnailBorder = Color(0xFFFCD34D), // amber-300
     favoriteBadge = Color(0xFFFBBF24),
     onFavoriteBadge = Color(0xFF0A0A0A),
@@ -32,6 +34,7 @@ internal val FirmoLightExtraColors = FirmoExtraColors(
 internal val FirmoDarkExtraColors = FirmoExtraColors(
     favoriteContainer = Color(0xFF211008), // amber-950 at 40% over the dark surface
     favoriteBorder = Color(0xFFFBBF24),
+    favoriteDisableBorder = Color(0xFFE4E4E7),
     favoriteThumbnailBorder = Color(0x80FBBF24), // amber-400 at 50%
     favoriteBadge = Color(0xFFFBBF24),
     onFavoriteBadge = Color(0xFF0A0A0A),

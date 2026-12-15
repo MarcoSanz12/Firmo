@@ -4,7 +4,7 @@ import androidx.lifecycle.viewModelScope
 import com.marcosanz.firmo.core.presentation.MviViewModel
 import com.marcosanz.firmo.domain.usecase.DeleteSignatureUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignaturesUseCase
-import com.marcosanz.firmo.domain.usecase.ToggleFavoriteSignatureUseCase
+import com.marcosanz.firmo.domain.usecase.SetSignaturesFavoriteUseCase
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.launch
@@ -15,21 +15,21 @@ import kotlinx.coroutines.launch
  */
 class MySignaturesViewModel(
     observeSignatures: ObserveSignaturesUseCase,
-    private val toggleFavoriteSignature: ToggleFavoriteSignatureUseCase,
-    private val deleteSignature: DeleteSignatureUseCase,
+    private val setSignaturesFavorite: SetSignaturesFavoriteUseCase,
+    private val deleteSignatures: DeleteSignatureUseCase,
 ) : MviViewModel<MySignaturesState, MySignaturesAction, MySignaturesEvent>(MySignaturesState()) {
 
     init {
         observeSignatures()
             .onEach { signatures ->
+                val existingIds = signatures.mapTo(mutableSetOf()) { it.id }
                 updateState {
                     copy(
                         signatures = signatures,
                         isLoading = false,
-                        // Drop the dialog if the signature disappeared meanwhile.
-                        pendingDeletion = pendingDeletion?.let { pending ->
-                            signatures.firstOrNull { it.id == pending.id }
-                        },
+                        // Forget signatures that disappeared meanwhile.
+                        selectedIds = selectedIds intersect existingIds,
+                        pendingDeletionIds = pendingDeletionIds intersect existingIds,
                     )
                 }
             }
@@ -38,27 +38,49 @@ class MySignaturesViewModel(
 
     override fun onAction(action: MySignaturesAction) {
         when (action) {
-            is MySignaturesAction.OnSignatureClick -> {
-                val signature = findSignature(action.signatureId) ?: return
-                viewModelScope.launch { toggleFavoriteSignature(signature) }
+            is MySignaturesAction.OnSignatureClick ->
+                if (state.value.isSelectionMode) {
+                    toggleSelection(action.signatureId)
+                } else {
+                    sendEvent(MySignaturesEvent.NavigateToEditSignature(action.signatureId))
+                }
+
+            is MySignaturesAction.OnSignatureLongClick -> toggleSelection(action.signatureId)
+            MySignaturesAction.OnClearSelection -> updateState { copy(selectedIds = emptySet()) }
+
+            MySignaturesAction.OnFavoriteSelectedClick -> {
+                val selected = state.value.selectedSignatures
+                if (selected.isEmpty()) return
+                updateState { copy(selectedIds = emptySet()) }
+                viewModelScope.launch { setSignaturesFavorite(selected) }
+            }
+
+            MySignaturesAction.OnDeleteSelectedClick -> updateState {
+                if (selectedIds.isEmpty()) this else copy(pendingDeletionIds = selectedIds)
             }
 
             is MySignaturesAction.OnDeleteClick -> {
-                val signature = findSignature(action.signatureId) ?: return
-                updateState { copy(pendingDeletion = signature) }
+                if (state.value.signatures.none { it.id == action.signatureId }) return
+                updateState { copy(pendingDeletionIds = setOf(action.signatureId)) }
             }
 
             MySignaturesAction.OnConfirmDelete -> {
-                val signature = state.value.pendingDeletion ?: return
-                updateState { copy(pendingDeletion = null) }
-                viewModelScope.launch { deleteSignature(signature.id) }
+                val ids = state.value.pendingDeletionIds
+                if (ids.isEmpty()) return
+                updateState { copy(pendingDeletionIds = emptySet(), selectedIds = selectedIds - ids) }
+                viewModelScope.launch { deleteSignatures(ids) }
             }
 
-            MySignaturesAction.OnDismissDelete -> updateState { copy(pendingDeletion = null) }
+            MySignaturesAction.OnDismissDelete -> updateState { copy(pendingDeletionIds = emptySet()) }
             MySignaturesAction.OnNewSignatureClick -> sendEvent(MySignaturesEvent.NavigateToDrawSignature)
             MySignaturesAction.OnBackClick -> sendEvent(MySignaturesEvent.NavigateBack)
         }
     }
 
-    private fun findSignature(id: Long) = state.value.signatures.firstOrNull { it.id == id }
+    private fun toggleSelection(id: Long) {
+        if (state.value.signatures.none { it.id == id }) return
+        updateState {
+            copy(selectedIds = if (id in selectedIds) selectedIds - id else selectedIds + id)
+        }
+    }
 }

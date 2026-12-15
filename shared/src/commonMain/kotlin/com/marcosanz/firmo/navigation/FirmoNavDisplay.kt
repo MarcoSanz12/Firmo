@@ -76,11 +76,12 @@ fun FirmoNavDisplay(modifier: Modifier = Modifier) {
             entry<Route.MySignatures> {
                 MySignaturesScreenRoot(
                     onNavigateBack = navigateBack,
-                    onNavigateToDrawSignature = { backStack.add(Route.DrawSignature) },
+                    onNavigateToDrawSignature = { backStack.add(Route.DrawSignature()) },
+                    onNavigateToEditSignature = { id -> backStack.add(Route.DrawSignature(id)) },
                 )
             }
-            entry<Route.DrawSignature> {
-                DrawSignatureScreenRoot(onNavigateBack = navigateBack)
+            entry<Route.DrawSignature> { route ->
+                DrawSignatureScreenRoot(signatureId = route.signatureId, onNavigateBack = navigateBack)
             }
             entry<Route.LegalInfo> {
                 ComingSoonScreen(

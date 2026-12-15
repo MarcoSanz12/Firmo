@@ -53,7 +53,7 @@ class HomeViewModelTest {
         val viewModel = createViewModel()
         assertEquals(3, viewModel.state.value.signatureCount)
 
-        signatureRepository.deleteSignature(1)
+        signatureRepository.deleteSignatures(setOf(1))
         assertEquals(2, viewModel.state.value.signatureCount)
     }
 

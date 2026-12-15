@@ -5,6 +5,7 @@ import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
@@ -43,6 +44,9 @@ import com.marcosanz.firmo.domain.model.SignatureStroke
  * through [onStrokeCompleted] and drawn back from [strokes], so the caller owns the state.
  * Coordinates are normalized by the pad width (see [SignatureStroke]).
  *
+ * The drawing surface keeps a fixed [SIGNATURE_ASPECT_RATIO] and is centered inside the space
+ * given by [modifier], so a signature keeps its proportions when the window is rotated or resized.
+ *
  * @param isEraserActive when `true`, touches call [onErase] instead of drawing.
  * @param onErase receives each eraser movement (previous and current point; equal on touch down)
  *   and the eraser radius, all normalized by the pad width.
@@ -70,8 +74,10 @@ fun SignaturePad(
     val currentOnStrokeCompleted by rememberUpdatedState(onStrokeCompleted)
     val currentOnErase by rememberUpdatedState(onErase)
 
+    Box(modifier = modifier, contentAlignment = Alignment.Center) {
     BoxWithConstraints(
-        modifier = modifier
+        modifier = Modifier
+            .aspectRatio(SIGNATURE_ASPECT_RATIO)
             .drawBehind {
                 val radius = CornerRadius(8.dp.toPx())
                 drawRoundRect(color = scheme.surfaceContainerLowest, cornerRadius = radius)
@@ -172,7 +178,14 @@ fun SignaturePad(
             }
         }
     }
+    }
 }
+
+/**
+ * Width / height ratio of the drawing surface. Fixed so that normalized coordinates map to the
+ * same shape in portrait and landscape.
+ */
+const val SIGNATURE_ASPECT_RATIO = 2f
 
 /** Vertical position of the guide line, as a fraction of the pad height. */
 private const val BASELINE_POSITION = 0.65f

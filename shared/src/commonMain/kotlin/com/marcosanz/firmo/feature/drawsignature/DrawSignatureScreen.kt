@@ -25,25 +25,34 @@ import com.marcosanz.firmo.feature.drawsignature.ui.components.DrawSignatureTool
 import com.marcosanz.firmo.feature.drawsignature.ui.components.EraserClearButtons
 import com.marcosanz.firmo.resources.Res
 import com.marcosanz.firmo.resources.draw_signature_baseline
+import com.marcosanz.firmo.resources.draw_signature_name_label
+import com.marcosanz.firmo.resources.signature_default_name
 import com.marcosanz.firmo.resources.draw_signature_pad_description
 import com.marcosanz.firmo.resources.draw_signature_subtitle
 import com.marcosanz.firmo.resources.draw_signature_title
 import com.marcosanz.firmo.ui.components.AdaptiveBoxWithConstraints
+import com.marcosanz.firmo.domain.usecase.SaveSignatureUseCase
+import com.marcosanz.firmo.ui.components.FirmoEditableTitle
 import com.marcosanz.firmo.ui.components.FirmoHeader
+import com.marcosanz.firmo.ui.preview.FormFactorPreviews
 import com.marcosanz.firmo.ui.signature.SignaturePad
 import com.marcosanz.firmo.ui.signature.SignaturePreviewData
 import com.marcosanz.firmo.ui.theme.FirmoTheme
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
+import org.koin.core.parameter.parametersOf
 
 /**
  * Wires [DrawSignatureViewModel] to [DrawSignatureScreen]. Leaves the screen when closed or
  * after the signature has been saved.
+ *
+ * @param signatureId signature to edit, or `null` to draw a new one.
  */
 @Composable
 fun DrawSignatureScreenRoot(
+    signatureId: Long?,
     onNavigateBack: () -> Unit,
-    viewModel: DrawSignatureViewModel = koinViewModel(),
+    viewModel: DrawSignatureViewModel = koinViewModel { parametersOf(signatureId) },
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -58,7 +67,13 @@ fun DrawSignatureScreenRoot(
     DrawSignatureScreen(state = state, onAction = viewModel::onAction)
 }
 
-/** Stateless "New signature" screen: header, ink/eraser toolbar, drawing pad and save bar. */
+/**
+ * Stateless "New / Edit signature" screen: header with the editable signature name, ink/eraser
+ * toolbar, drawing pad and save bar.
+ *
+ * The header title is the signature name: while empty it shows "New signature" (or the default
+ * "Signature N" when editing), which is also the name used if the user doesn't type one.
+ */
 @Composable
 fun DrawSignatureScreen(
     state: DrawSignatureState,
@@ -73,8 +88,21 @@ fun DrawSignatureScreen(
                 modifier = Modifier.fillMaxSize().safeDrawingPadding(),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
+                val signatureNumber = state.signatureNumber
                 FirmoHeader(
-                    title = stringResource(Res.string.draw_signature_title),
+                    title = {
+                        FirmoEditableTitle(
+                            value = state.name,
+                            onValueChange = { onAction(DrawSignatureAction.OnNameChange(it)) },
+                            placeholder = if (signatureNumber != null) {
+                                stringResource(Res.string.signature_default_name, signatureNumber)
+                            } else {
+                                stringResource(Res.string.draw_signature_title)
+                            },
+                            label = stringResource(Res.string.draw_signature_name_label),
+                            maxLength = SaveSignatureUseCase.MAX_NAME_LENGTH,
+                        )
+                    },
                     subtitle = stringResource(Res.string.draw_signature_subtitle),
                     onBack = { onAction(DrawSignatureAction.OnCloseClick) },
                 ) {
@@ -129,7 +157,6 @@ fun DrawSignatureScreen(
                         BackSaveButtons(
                             spacing = spacing,
                             onAction = onAction,
-                            expanded = false,
                             state = state,
                         )
                     }
@@ -149,8 +176,8 @@ fun DrawSignatureScreen(
                     BackSaveButtons(
                         spacing = spacing,
                         onAction = onAction,
-                        expanded = false,
                         state = state,
+                        modifier = Modifier.padding(horizontal = spacing.pageMargin),
                     )
                 }
             }
@@ -182,9 +209,9 @@ private fun DrawSignatureScreenDrawnPreview() {
     }
 }
 
-@Preview(widthDp = 1024, heightDp = 640)
+@FormFactorPreviews
 @Composable
-private fun DrawSignatureScreenLandscapePreview() {
+private fun DrawSignatureScreenFormFactorsPreview() {
     FirmoTheme(darkTheme = false) {
         DrawSignatureScreen(
             state = DrawSignatureState(

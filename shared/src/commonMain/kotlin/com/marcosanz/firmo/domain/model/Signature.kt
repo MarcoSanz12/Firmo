@@ -6,7 +6,7 @@ package com.marcosanz.firmo.domain.model
  * @param number sequential number assigned on creation, used for the default display name.
  * @param name custom name, or `null` to use the default "Signature N" name.
  * @param strokes vector strokes; rendered at any size without quality loss.
- * @param isFavorite at most one signature is the favorite at a time.
+ * @param isFavorite favorites are listed first; several signatures can be favorites.
  * @param createdAtMillis creation time (epoch millis).
  * @param lastUsedAtMillis last time it was placed on a document (epoch millis), or `null` if never used.
  */

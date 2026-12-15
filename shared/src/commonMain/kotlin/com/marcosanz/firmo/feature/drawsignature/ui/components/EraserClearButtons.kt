@@ -40,7 +40,7 @@ internal fun EraserClearButtons(
             text = stringResource(Res.string.draw_signature_eraser),
             onClick = { onAction(DrawSignatureAction.OnEraserClick) },
             variant = if (state.isEraserActive) FirmoButtonVariant.Primary else FirmoButtonVariant.Neutral,
-            size = FirmoButtonSize.Small,
+            size = FirmoButtonSize.Medium,
             leadingIcon = painterResource(Res.drawable.ic_ink_eraser),
             modifier = Modifier.semantics { this.selected = state.isEraserActive },
         )

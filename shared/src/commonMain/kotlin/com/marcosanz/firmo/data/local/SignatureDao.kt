@@ -21,6 +21,9 @@ interface SignatureDao {
     )
     fun observeAll(): Flow<List<SignatureEntity>>
 
+    @Query("SELECT * FROM signatures WHERE id = :id")
+    suspend fun getById(id: Long): SignatureEntity?
+
     @Query("SELECT COUNT(*) FROM signatures")
     fun observeCount(): Flow<Int>
 
@@ -35,15 +38,14 @@ interface SignatureDao {
     suspend fun insertWithNextNumber(entity: SignatureEntity): Long =
         insert(entity.copy(number = maxNumber() + 1))
 
-    @Query("DELETE FROM signatures WHERE id = :id")
-    suspend fun deleteById(id: Long)
+    @Query("DELETE FROM signatures WHERE id IN (:ids)")
+    suspend fun deleteByIds(ids: Set<Long>)
 
-    /** Marks [id] as favorite and un-marks every other signature in a single statement. */
-    @Query("UPDATE signatures SET isFavorite = (id = :id)")
-    suspend fun setOnlyFavorite(id: Long)
+    @Query("UPDATE signatures SET isFavorite = :isFavorite WHERE id IN (:ids)")
+    suspend fun setFavorite(ids: Set<Long>, isFavorite: Boolean)
 
-    @Query("UPDATE signatures SET isFavorite = 0 WHERE id = :id")
-    suspend fun clearFavorite(id: Long)
+    @Query("UPDATE signatures SET strokesJson = :strokesJson, name = :name WHERE id = :id")
+    suspend fun updateContent(id: Long, strokesJson: String, name: String?)
 
     @Query("UPDATE signatures SET lastUsedAt = :usedAt WHERE id = :id")
     suspend fun markAsUsed(id: Long, usedAt: Long)

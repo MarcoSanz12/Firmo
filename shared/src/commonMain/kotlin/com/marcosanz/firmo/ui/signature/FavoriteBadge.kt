@@ -17,7 +17,6 @@ import androidx.compose.ui.unit.dp
 import com.marcosanz.firmo.ui.theme.FirmoTheme
 import com.marcosanz.firmo.resources.Res
 import com.marcosanz.firmo.resources.ic_star
-import com.marcosanz.firmo.resources.signature_favorite_badge
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 
@@ -32,7 +31,7 @@ fun FavoriteBadge(modifier: Modifier = Modifier) {
         contentColor = colors.onFavoriteBadge,
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp),
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 8.dp),
             horizontalArrangement = Arrangement.spacedBy(4.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
@@ -40,10 +39,6 @@ fun FavoriteBadge(modifier: Modifier = Modifier) {
                 painter = painterResource(Res.drawable.ic_star),
                 contentDescription = null,
                 modifier = Modifier.size(12.dp),
-            )
-            Text(
-                text = stringResource(Res.string.signature_favorite_badge),
-                style = MaterialTheme.typography.bodySmall,
             )
         }
     }

@@ -4,6 +4,7 @@ import com.marcosanz.firmo.data.repository.InMemorySignatureRepository
 import com.marcosanz.firmo.domain.model.SignatureInk
 import com.marcosanz.firmo.domain.model.SignaturePoint
 import com.marcosanz.firmo.domain.model.SignatureStroke
+import com.marcosanz.firmo.domain.usecase.GetSignatureUseCase
 import com.marcosanz.firmo.domain.usecase.SaveSignatureUseCase
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -24,8 +25,10 @@ class DrawSignatureViewModelTest {
 
     private val repository = InMemorySignatureRepository()
 
-    private fun createViewModel() = DrawSignatureViewModel(
-        SaveSignatureUseCase(repository) { 1_000L },
+    private fun createViewModel(signatureId: Long? = null) = DrawSignatureViewModel(
+        signatureId = signatureId,
+        saveSignature = SaveSignatureUseCase(repository) { 1_000L },
+        getSignature = GetSignatureUseCase(repository),
     )
 
     private fun horizontalStroke(y: Float) = SignatureStroke(
@@ -105,5 +108,71 @@ class DrawSignatureViewModelTest {
         assertEquals(event.signatureId, saved.id)
         assertEquals(listOf(stroke), saved.strokes)
         assertEquals(1_000L, saved.createdAtMillis)
+    }
+
+    @Test
+    fun editingLoadsTheStrokesAndSavesOverTheSameSignature() = runTest {
+        val original = horizontalStroke(0.1f)
+        val id = repository.saveSignature(listOf(original), createdAtMillis = 500L)
+        val viewModel = createViewModel(signatureId = id)
+
+        assertTrue(viewModel.state.value.isEditing)
+        assertFalse(viewModel.state.value.isLoading)
+        assertEquals(listOf(original), viewModel.state.value.strokes)
+
+        val added = horizontalStroke(0.3f)
+        viewModel.onAction(DrawSignatureAction.OnStrokeCompleted(added))
+        viewModel.onAction(DrawSignatureAction.OnSaveClick)
+
+        assertEquals(DrawSignatureEvent.SignatureSaved(id), viewModel.events.first())
+        val saved = repository.observeSignatures().first().single()
+        assertEquals(listOf(original, added), saved.strokes)
+        assertEquals(500L, saved.createdAtMillis, "editing keeps the creation date")
+    }
+
+    @Test
+    fun typedNameIsSavedTrimmed() = runTest {
+        val viewModel = createViewModel()
+        viewModel.onAction(DrawSignatureAction.OnStrokeCompleted(horizontalStroke(0.2f)))
+
+        viewModel.onAction(DrawSignatureAction.OnNameChange("  Firma rápida  "))
+        viewModel.onAction(DrawSignatureAction.OnSaveClick)
+
+        viewModel.events.first()
+        assertEquals("Firma rápida", repository.observeSignatures().first().single().name)
+    }
+
+    @Test
+    fun blankNameKeepsTheDefaultName() = runTest {
+        val viewModel = createViewModel()
+        viewModel.onAction(DrawSignatureAction.OnStrokeCompleted(horizontalStroke(0.2f)))
+
+        viewModel.onAction(DrawSignatureAction.OnNameChange("   "))
+        viewModel.onAction(DrawSignatureAction.OnSaveClick)
+
+        viewModel.events.first()
+        assertEquals(null, repository.observeSignatures().first().single().name)
+    }
+
+    @Test
+    fun editingLoadsTheNameAndCanRenameIt() = runTest {
+        val id = repository.saveSignature(listOf(horizontalStroke(0.1f)), createdAtMillis = 500L, name = "Antigua")
+        val viewModel = createViewModel(signatureId = id)
+
+        assertEquals("Antigua", viewModel.state.value.name)
+        assertEquals(1, viewModel.state.value.signatureNumber)
+
+        viewModel.onAction(DrawSignatureAction.OnNameChange("Nueva"))
+        viewModel.onAction(DrawSignatureAction.OnSaveClick)
+
+        viewModel.events.first()
+        assertEquals("Nueva", repository.getSignature(id)?.name)
+    }
+
+    @Test
+    fun editingASignatureThatNoLongerExistsNavigatesBack() = runTest {
+        val viewModel = createViewModel(signatureId = 42L)
+
+        assertEquals(DrawSignatureEvent.NavigateBack, viewModel.events.first())
     }
 }

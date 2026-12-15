@@ -11,6 +11,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.min
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureAction
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureState
 import com.marcosanz.firmo.resources.Res
@@ -24,18 +25,21 @@ import com.marcosanz.firmo.ui.theme.FirmoSpacing
 import com.marcosanz.firmo.ui.theme.FirmoTheme
 import org.jetbrains.compose.resources.stringResource
 
+/**
+ * Back / Save bar of the draw signature screen. Only adds vertical padding; horizontal margins
+ * are the caller's responsibility (via [modifier]).
+ */
 @Composable
 internal fun BackSaveButtons(
     spacing: FirmoSpacing,
     onAction: (DrawSignatureAction) -> Unit,
-    expanded: Boolean,
     state: DrawSignatureState,
     modifier: Modifier = Modifier,
 ) {
     Box(
         modifier = modifier
             .fillMaxWidth()
-            .padding(horizontal = spacing.pageMargin, vertical = spacing.xs),
+            .padding(vertical = spacing.xs),
         contentAlignment = Alignment.Center,
     ) {
         Row(
@@ -46,12 +50,14 @@ internal fun BackSaveButtons(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             FirmoPillButton(
+                modifier = Modifier.widthIn(min = 100.dp),
                 text = stringResource(Res.string.action_back),
                 onClick = { onAction(DrawSignatureAction.OnCloseClick) },
                 variant = FirmoButtonVariant.Neutral,
                 size = FirmoButtonSize.Large,
             )
             FirmoPillButton(
+                modifier = Modifier.widthIn(min = 200.dp),
                 text = stringResource(Res.string.draw_signature_save),
                 onClick = { onAction(DrawSignatureAction.OnSaveClick) },
                 size = FirmoButtonSize.Large,
@@ -63,12 +69,11 @@ internal fun BackSaveButtons(
 
 @Preview
 @Composable
-private fun BackSaveButtonsCompactPreview() {
+private fun BackSaveButtonsEnabledPreview() {
     FirmoTheme {
         BackSaveButtons(
             spacing = FirmoTheme.spacing,
             onAction = {},
-            expanded = false,
             state = DrawSignatureState(strokes = SignaturePreviewData.loopStrokes)
         )
     }
@@ -76,12 +81,11 @@ private fun BackSaveButtonsCompactPreview() {
 
 @Preview
 @Composable
-private fun BackSaveButtonsExpandedProvider() {
+private fun BackSaveButtonsDisabledPreview() {
     FirmoTheme {
         BackSaveButtons(
             spacing = FirmoTheme.spacing,
             onAction = {},
-            expanded = true,
             state = DrawSignatureState(strokes = emptyList())
         )
     }

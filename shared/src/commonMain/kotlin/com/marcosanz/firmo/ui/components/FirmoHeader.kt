@@ -1,5 +1,6 @@
 package com.marcosanz.firmo.ui.components
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -13,6 +14,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.tooling.preview.Preview
@@ -32,6 +35,7 @@ import org.jetbrains.compose.resources.stringResource
  *
  * @param onBack when set, a back button is shown at the start of the title row.
  * @param backDescription accessibility label of the back button.
+ * @param backIcon icon of the back button (e.g. a close icon to leave a selection mode).
  * @param horizontalPadding horizontal page margin of the header content.
  * @param trailing actions aligned to the end of the title row.
  */
@@ -42,6 +46,40 @@ fun FirmoHeader(
     subtitle: String? = null,
     onBack: (() -> Unit)? = null,
     backDescription: String = stringResource(Res.string.action_back),
+    backIcon: Painter = painterResource(Res.drawable.ic_chevron_left),
+    horizontalPadding: Dp = FirmoTheme.spacing.pageMargin,
+    trailing: @Composable RowScope.() -> Unit = {},
+) {
+    FirmoHeader(
+        title = {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.headlineSmall,
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.semantics { heading() },
+            )
+        },
+        modifier = modifier,
+        subtitle = subtitle,
+        onBack = onBack,
+        backDescription = backDescription,
+        backIcon = backIcon,
+        horizontalPadding = horizontalPadding,
+        trailing = trailing,
+    )
+}
+
+/**
+ * [FirmoHeader] with a custom title slot, e.g. an editable title ([FirmoEditableTitle]).
+ */
+@Composable
+fun FirmoHeader(
+    title: @Composable () -> Unit,
+    modifier: Modifier = Modifier,
+    subtitle: String? = null,
+    onBack: (() -> Unit)? = null,
+    backDescription: String = stringResource(Res.string.action_back),
+    backIcon: Painter = painterResource(Res.drawable.ic_chevron_left),
     horizontalPadding: Dp = FirmoTheme.spacing.pageMargin,
     trailing: @Composable RowScope.() -> Unit = {},
 ) {
@@ -54,26 +92,21 @@ fun FirmoHeader(
                 .padding(
                     start = horizontalPadding,
                     end = horizontalPadding,
-                    top = spacing.md,
-                    bottom = spacing.sm,
+                    top = spacing.xs,
+                    bottom = spacing.xs,
                 ),
             horizontalArrangement = Arrangement.spacedBy(spacing.md),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (onBack != null) {
                 FirmoSmallIconButton(
-                    icon = painterResource(Res.drawable.ic_chevron_left),
+                    icon = backIcon,
                     contentDescription = backDescription,
                     onClick = onBack,
                 )
             }
             Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.semantics { heading() },
-                )
+                title()
                 if (subtitle != null) {
                     Text(
                         text = subtitle,
