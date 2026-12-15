@@ -1,0 +1,48 @@
+package com.marcosanz.firmo.feature.drawsignature
+
+import com.marcosanz.firmo.domain.model.SignatureInk
+import com.marcosanz.firmo.domain.model.SignaturePoint
+import com.marcosanz.firmo.domain.model.SignatureStroke
+
+/**
+ * "New signature" UI state.
+ *
+ * @param strokes finished strokes, in drawing order.
+ * @param isEraserActive when `true`, touches erase whole strokes instead of drawing.
+ * @param isSaving `true` while the signature is being written to the database.
+ */
+data class DrawSignatureState(
+    val strokes: List<SignatureStroke> = emptyList(),
+    val selectedInk: SignatureInk = SignatureInk.Default,
+    val isEraserActive: Boolean = false,
+    val isSaving: Boolean = false,
+) {
+    val canSave: Boolean get() = strokes.isNotEmpty() && !isSaving
+}
+
+/** User intents of the "New signature" screen. */
+sealed interface DrawSignatureAction {
+    /** Selecting an ink also leaves eraser mode. */
+    data class OnInkSelected(val ink: SignatureInk) : DrawSignatureAction
+    data object OnEraserClick : DrawSignatureAction
+    data object OnClearClick : DrawSignatureAction
+    data class OnStrokeCompleted(val stroke: SignatureStroke) : DrawSignatureAction
+
+    /**
+     * Eraser moved from [from] to [to] (equal on the first touch). Only the stroke parts within
+     * [radius] of that path are removed. Values are normalized by the pad width.
+     */
+    data class OnErase(
+        val from: SignaturePoint,
+        val to: SignaturePoint,
+        val radius: Float,
+    ) : DrawSignatureAction
+    data object OnSaveClick : DrawSignatureAction
+    data object OnCloseClick : DrawSignatureAction
+}
+
+/** One-off effects emitted by [DrawSignatureViewModel]. */
+sealed interface DrawSignatureEvent {
+    data object NavigateBack : DrawSignatureEvent
+    data class SignatureSaved(val signatureId: Long) : DrawSignatureEvent
+}

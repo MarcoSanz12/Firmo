@@ -2,7 +2,7 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<!-- Requerido por Compose Multiplatform (PlistSanityCheck) para permitir 120 Hz en iPhone ProMotion -->
+	<!-- Required by Compose Multiplatform (PlistSanityCheck) to allow 120 Hz on ProMotion iPhones -->
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 </dict>

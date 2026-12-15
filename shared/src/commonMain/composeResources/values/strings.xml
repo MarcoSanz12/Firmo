@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Volver</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_close">Cerrar</string>
+
+    <!-- Main menu -->
+    <string name="home_tagline">Sign PDF · Firma documentos al instante desde tu dispositivo.</string>
+    <string name="home_sign_document_title">Firmar documento</string>
+    <string name="home_sign_document_subtitle">Elige un PDF del dispositivo</string>
+    <string name="home_my_signatures_title">Mis firmas</string>
+    <string name="home_my_signatures_subtitle">Ver firmas guardadas (%1$d)</string>
+    <string name="home_legal_info_description">Información legal y librerías</string>
+
+    <!-- My signatures -->
+    <string name="my_signatures_title">Mis firmas</string>
+    <string name="my_signatures_new">Nueva</string>
+    <string name="my_signatures_new_description">Nueva firma</string>
+    <string name="my_signatures_hint">Toca una firma para marcarla como favorita.</string>
+    <string name="my_signatures_back_description">Volver al menú principal</string>
+    <string name="my_signatures_empty_title">Aún no tienes firmas</string>
+    <string name="my_signatures_empty_message">Crea tu primera firma para usarla al firmar documentos.</string>
+    <string name="my_signatures_empty_action">Crear firma</string>
+
+    <!-- Signature card -->
+    <string name="signature_default_name">Firma %1$d</string>
+    <string name="signature_favorite_badge">Favorita</string>
+    <string name="signature_last_used">Último uso: %1$s</string>
+    <string name="signature_created">Creada: %1$s</string>
+    <string name="signature_delete_description">Eliminar %1$s</string>
+    <string name="signature_mark_favorite">Marcar como favorita</string>
+    <string name="signature_unmark_favorite">Quitar de favoritas</string>
+    <string name="signature_preview_description">Vista previa de %1$s</string>
+
+    <!-- Delete signature dialog -->
+    <string name="delete_signature_title">¿Eliminar firma?</string>
+    <string name="delete_signature_message">Esta firma se borrará de tu dispositivo de forma permanente.</string>
+
+    <!-- Draw signature -->
+    <string name="draw_signature_title">Nueva firma</string>
+    <string name="draw_signature_subtitle">Elige color o goma y traza tu firma.</string>
+    <string name="draw_signature_ink_colors">Color del trazo</string>
+    <string name="draw_signature_ink_default">Color principal</string>
+    <string name="draw_signature_ink_blue">Color azul</string>
+    <string name="draw_signature_ink_red">Color rojo</string>
+    <string name="draw_signature_eraser">Borrar</string>
+    <string name="draw_signature_clear">Limpiar todo</string>
+    <string name="draw_signature_baseline">Línea base de firma</string>
+    <string name="draw_signature_pad_description">Zona de dibujo de la firma</string>
+    <string name="draw_signature_save">Guardar firma</string>
+
+    <!-- Placeholder screens -->
+    <string name="legal_info_title">Información legal</string>
+    <string name="coming_soon_message">Próximamente</string>
+
+    <!-- Abbreviated month names, January first -->
+    <string-array name="months_short">
+        <item>ene</item>
+        <item>feb</item>
+        <item>mar</item>
+        <item>abr</item>
+        <item>may</item>
+        <item>jun</item>
+        <item>jul</item>
+        <item>ago</item>
+        <item>sep</item>
+        <item>oct</item>
+        <item>nov</item>
+        <item>dic</item>
+    </string-array>
+</resources>

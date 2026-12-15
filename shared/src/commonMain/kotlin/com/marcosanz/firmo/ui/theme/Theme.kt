@@ -1,44 +1,84 @@
 package com.marcosanz.firmo.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.material3.ColorScheme
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.lightColorScheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
-)
-
-private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-)
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 
 /**
- * Esquema de color dinámico de la plataforma (Material You en Android 12+).
- * Devuelve null cuando la plataforma no lo soporta.
+ * Firmo's monochrome theme. Dynamic color (Material You) is intentionally not used
+ * because the design is strictly black and white.
+ *
+ * @param darkTheme whether to use the dark color scheme; follows the system by default.
  */
-@Composable
-internal expect fun dynamicColorScheme(darkTheme: Boolean): ColorScheme?
-
 @Composable
 fun FirmoTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit
+    content: @Composable () -> Unit,
 ) {
-    val colorScheme = (if (dynamicColor) dynamicColorScheme(darkTheme) else null)
-        ?: if (darkTheme) DarkColorScheme else LightColorScheme
+    CompositionLocalProvider(
+        LocalFirmoSpacing provides FirmoSpacing(),
+        LocalFirmoExtraTypography provides firmoExtraTypography(),
+        LocalFirmoExtraColors provides if (darkTheme) FirmoDarkExtraColors else FirmoLightExtraColors,
+    ) {
+        MaterialTheme(
+            colorScheme = if (darkTheme) FirmoDarkColorScheme else FirmoLightColorScheme,
+            typography = firmoTypography(),
+            shapes = FirmoShapes,
+            content = content,
+        )
+    }
+}
 
-    MaterialTheme(
-        colorScheme = colorScheme,
-        typography = Typography,
-        content = content
-    )
+/** Access to the design system tokens that Material 3 does not cover. */
+object FirmoTheme {
+    val spacing: FirmoSpacing
+        @Composable @ReadOnlyComposable get() = LocalFirmoSpacing.current
+
+    val typography: FirmoExtraTypography
+        @Composable @ReadOnlyComposable get() = LocalFirmoExtraTypography.current
+
+    val colors: FirmoExtraColors
+        @Composable @ReadOnlyComposable get() = LocalFirmoExtraColors.current
+}
+
+@Composable
+private fun TypographySample() {
+    Surface(color = MaterialTheme.colorScheme.surface) {
+        Column(
+            modifier = Modifier.padding(FirmoTheme.spacing.pageMargin),
+            verticalArrangement = Arrangement.spacedBy(FirmoTheme.spacing.sm),
+        ) {
+            Text("Display medium", style = MaterialTheme.typography.displayMedium)
+            Text("Headline small", style = MaterialTheme.typography.headlineSmall)
+            Text("Title medium", style = MaterialTheme.typography.titleMedium)
+            Text("Body medium", style = MaterialTheme.typography.bodyMedium)
+            Text(
+                "Body small",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text("v1.0.0 · label mono", style = FirmoTheme.typography.labelMono)
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun FirmoThemeLightPreview() {
+    FirmoTheme(darkTheme = false) { TypographySample() }
+}
+
+@Preview
+@Composable
+private fun FirmoThemeDarkPreview() {
+    FirmoTheme(darkTheme = true) { TypographySample() }
 }
