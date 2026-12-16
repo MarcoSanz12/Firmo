@@ -5,5 +5,15 @@
 	<!-- Required by Compose Multiplatform (PlistSanityCheck) to allow 120 Hz on ProMotion iPhones -->
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
+	<!-- Fallback language when the user's language isn't supported -->
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<!-- Supported languages: without them iOS reports English to the app and ignores values-es.
+	     Keep in sync with shared/src/commonMain/composeResources. Also enables the per-app language in Settings. -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>es</string>
+	</array>
 </dict>
 </plist>

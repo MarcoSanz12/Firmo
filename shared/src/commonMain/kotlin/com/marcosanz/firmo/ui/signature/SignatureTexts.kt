@@ -1,16 +1,15 @@
 package com.marcosanz.firmo.ui.signature
 
 import androidx.compose.runtime.Composable
+import com.marcosanz.firmo.core.format.rememberLocalizedFormatter
 import com.marcosanz.firmo.domain.model.Signature
 import com.marcosanz.firmo.resources.Res
-import com.marcosanz.firmo.resources.months_short
 import com.marcosanz.firmo.resources.signature_created
 import com.marcosanz.firmo.resources.signature_default_name
 import com.marcosanz.firmo.resources.signature_last_used
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.number
 import kotlinx.datetime.toLocalDateTime
-import org.jetbrains.compose.resources.stringArrayResource
 import org.jetbrains.compose.resources.stringResource
 import kotlin.time.Instant
 
@@ -18,7 +17,7 @@ import kotlin.time.Instant
 @Composable
 fun Signature.displayName(): String = name ?: stringResource(Res.string.signature_default_name, number)
 
-/** "Last used: 14 Dec 2026", or "Created: …" if the signature has never been used. */
+/** "Last used: Dec 14, 2026", or "Created: …" if the signature has never been used. */
 @Composable
 fun Signature.usageText(): String {
     val lastUsed = lastUsedAtMillis
@@ -29,13 +28,14 @@ fun Signature.usageText(): String {
     }
 }
 
-/** Formats epoch millis as a short local date, e.g. "02 dic 2026". */
+/**
+ * Formats epoch millis as a medium local date in the current language, using the platform's
+ * locale data: "2 dic 2026" (Spanish), "Dec 2, 2026" (English), "2026年12月2日" (Japanese)…
+ */
 @Composable
 fun formatShortDate(epochMillis: Long): String {
-    val months = stringArrayResource(Res.array.months_short)
     val date = Instant.fromEpochMilliseconds(epochMillis)
         .toLocalDateTime(TimeZone.currentSystemDefault())
         .date
-    val month = months.getOrNull(date.month.number - 1).orEmpty()
-    return "${date.day.toString().padStart(2, '0')} $month ${date.year}"
+    return rememberLocalizedFormatter().mediumDate(date.year, date.month.number, date.day)
 }

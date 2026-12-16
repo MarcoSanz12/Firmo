@@ -12,6 +12,7 @@ import com.marcosanz.firmo.domain.usecase.MarkSignaturesUsedUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignaturesUseCase
 import com.marcosanz.firmo.domain.usecase.SignPdfUseCase
 import com.marcosanz.firmo.ui.signature.SignaturePreviewData
+import io.github.vinceglb.filekit.PlatformFile
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.awaitCancellation
@@ -36,6 +37,7 @@ class SignDocumentViewModelTest {
     private val repository = InMemorySignatureRepository(SignaturePreviewData.signatures)
     private val writer = RecordingWriter()
     private val documentBytes = byteArrayOf(1, 2, 3)
+    private val savedFile = PlatformFile("/tmp/contrato_firmado.pdf")
 
     private fun createViewModel(engine: PdfEngine = FakePdfEngine(pageCount = 3)) = SignDocumentViewModel(
         observeSignatures = ObserveSignaturesUseCase(repository),
@@ -205,10 +207,123 @@ class SignDocumentViewModelTest {
         assertContentEquals(documentBytes, writer.lastSource)
         assertEquals(setOf(0, 1), writer.lastPathsByPage?.keys)
         assertEquals(NOW, repository.getSignature(3L)?.lastUsedAtMillis)
+        assertTrue(viewModel.state.value.isSaving, "the loading screen stays until the file is written")
         assertTrue(viewModel.state.value.hasUnsavedChanges, "unsaved until the file is written")
 
-        viewModel.onAction(SignDocumentAction.OnExported)
+        viewModel.onAction(SignDocumentAction.OnFileSaved(savedFile))
+        assertFalse(viewModel.state.value.isSaving)
         assertFalse(viewModel.state.value.hasUnsavedChanges)
+        assertTrue(viewModel.state.value.isSavedDialogOpen)
+    }
+
+    @Test
+    fun savedDialogOpensSharesOrGoesBackToTheMenu() = runTest {
+        val viewModel = createViewModel()
+        viewModel.onAction(SignDocumentAction.OnFileSaved(savedFile))
+
+        viewModel.onAction(SignDocumentAction.OnOpenSavedClick)
+        assertEquals(SignDocumentEvent.OpenSavedFile(savedFile), viewModel.events.first())
+
+        viewModel.onAction(SignDocumentAction.OnShareSavedClick)
+        assertEquals(SignDocumentEvent.ShareSavedFile(savedFile), viewModel.events.first())
+        assertTrue(viewModel.state.value.isSavedDialogOpen, "stays open after opening / sharing")
+
+        viewModel.onAction(SignDocumentAction.OnBackToMenuClick)
+        assertEquals(SignDocumentEvent.NavigateToHome, viewModel.events.first())
+        assertFalse(viewModel.state.value.isSavedDialogOpen)
+    }
+
+    @Test
+    fun dismissingTheSavedDialogGoesBackToTheMenu() = runTest {
+        val viewModel = createViewModel()
+        viewModel.onAction(SignDocumentAction.OnFileSaved(savedFile))
+
+        viewModel.onAction(SignDocumentAction.OnDismissSavedDialog)
+
+        assertFalse(viewModel.state.value.isSavedDialogOpen)
+        assertEquals(SignDocumentEvent.NavigateToHome, viewModel.events.first())
+    }
+
+    @Test
+    fun whenZoomedASignatureIsPlacedInTheVisibleAreaAtTheUsualSize() {
+        val viewModel = createViewModel()
+        viewModel.openDocument()
+
+        viewModel.onAction(SignDocumentAction.OnPageViewportChange(zoom = 2f, visibleCenterX = 0.7f, visibleCenterY = 0.9f))
+        viewModel.onAction(SignDocumentAction.OnSignaturePicked(1L))
+
+        val placement = viewModel.placements.single()
+        assertEquals(0.7f, placement.centerX)
+        assertEquals(0.9f, placement.centerY)
+        assertEquals(SignDocumentViewModel.DEFAULT_WIDTH_FRACTION / 2f, placement.widthFraction)
+    }
+
+    @Test
+    fun changingPageForgetsTheZoomedViewport() {
+        val viewModel = createViewModel()
+        viewModel.openDocument()
+        viewModel.onAction(SignDocumentAction.OnPageViewportChange(zoom = 3f, visibleCenterX = 0.1f, visibleCenterY = 0.1f))
+
+        viewModel.onAction(SignDocumentAction.OnNextPageClick)
+        viewModel.onAction(SignDocumentAction.OnSignaturePicked(1L))
+
+        val placement = viewModel.placements.single()
+        assertEquals(0.5f, placement.centerX)
+        assertEquals(SignDocumentViewModel.DEFAULT_WIDTH_FRACTION, placement.widthFraction)
+    }
+
+    @Test
+    fun zoomingInRendersThePageAtAHigherResolution() {
+        val engine = FakePdfEngine(pageCount = 1)
+        val viewModel = createViewModel(engine)
+        viewModel.openDocument()
+        val fitted = engine.renderedWidths.single()
+
+        viewModel.onAction(SignDocumentAction.OnPageViewportChange(zoom = 1.3f, visibleCenterX = 0.5f, visibleCenterY = 0.5f))
+        assertEquals(1, engine.renderedWidths.size, "small zoom: same rendering")
+
+        viewModel.onAction(SignDocumentAction.OnPageViewportChange(zoom = 2f, visibleCenterX = 0.5f, visibleCenterY = 0.5f))
+        assertTrue(engine.renderedWidths.last() > fitted)
+
+        viewModel.onAction(SignDocumentAction.OnPageViewportChange(zoom = 1.3f, visibleCenterX = 0.5f, visibleCenterY = 0.5f))
+        assertEquals(2, engine.renderedWidths.size, "stays sharp until clearly zoomed out")
+
+        viewModel.onAction(SignDocumentAction.OnPageViewportChange(zoom = 1f, visibleCenterX = 0.5f, visibleCenterY = 0.5f))
+        assertEquals(fitted, engine.renderedWidths.last())
+    }
+
+    @Test
+    fun cancellingTheSaveDialogKeepsTheChanges() {
+        val viewModel = createViewModel()
+        viewModel.openDocument()
+        viewModel.onAction(SignDocumentAction.OnSignaturePicked(1L))
+        viewModel.onAction(SignDocumentAction.OnSaveClick)
+
+        viewModel.onAction(SignDocumentAction.OnSaveCancelled)
+
+        assertFalse(viewModel.state.value.isSaving)
+        assertTrue(viewModel.state.value.hasUnsavedChanges)
+        assertFalse(viewModel.state.value.isSavedDialogOpen)
+    }
+
+    @Test
+    fun signingFailureStopsLoadingAndShowsTheError() {
+        val viewModel = SignDocumentViewModel(
+            observeSignatures = ObserveSignaturesUseCase(repository),
+            pdfEngine = FakePdfEngine(pageCount = 1),
+            signPdf = SignPdfUseCase(object : PdfSignatureWriter {
+                override suspend fun write(source: ByteArray, pathsByPage: Map<Int, List<PdfPath>>) =
+                    error("disk full")
+            }),
+            markSignaturesUsed = MarkSignaturesUsedUseCase(repository) { NOW },
+        )
+        viewModel.openDocument()
+        viewModel.onAction(SignDocumentAction.OnSignaturePicked(1L))
+
+        viewModel.onAction(SignDocumentAction.OnSaveClick)
+
+        assertFalse(viewModel.state.value.isSaving)
+        assertEquals(SignDocumentError.SaveFailed, viewModel.state.value.error)
     }
 
     @Test
@@ -224,12 +339,44 @@ class SignDocumentViewModelTest {
     }
 
     @Test
-    fun aFailedWriteShowsAnError() {
+    fun aFailedWriteShowsAnErrorThatCanGoBackToTheMenu() = runTest {
         val viewModel = createViewModel()
+        viewModel.openDocument()
+        viewModel.onAction(SignDocumentAction.OnSignaturePicked(1L))
+        viewModel.onAction(SignDocumentAction.OnSaveClick)
+        viewModel.events.first() // SaveFile
 
         viewModel.onAction(SignDocumentAction.OnExportFailed)
-
+        assertFalse(viewModel.state.value.isSaving)
         assertEquals(SignDocumentError.SaveFailed, viewModel.state.value.error)
+
+        viewModel.onAction(SignDocumentAction.OnBackToMenuClick)
+        assertNull(viewModel.state.value.error)
+        assertEquals(SignDocumentEvent.NavigateToHome, viewModel.events.first())
+    }
+
+    @Test
+    fun sharingEndsTheLoadingScreen() {
+        val viewModel = createViewModel()
+        viewModel.openDocument()
+        viewModel.onAction(SignDocumentAction.OnSignaturePicked(1L))
+        viewModel.onAction(SignDocumentAction.OnShareClick)
+        assertTrue(viewModel.state.value.isSaving)
+
+        viewModel.onAction(SignDocumentAction.OnFileShared)
+
+        assertFalse(viewModel.state.value.isSaving)
+        assertFalse(viewModel.state.value.hasUnsavedChanges)
+        assertFalse(viewModel.state.value.isSavedDialogOpen, "the saved dialog is only for saving")
+    }
+
+    @Test
+    fun openingTheSavedFileCanFail() {
+        val viewModel = createViewModel()
+
+        viewModel.onAction(SignDocumentAction.OnOpenSavedFailed)
+
+        assertEquals(SignDocumentError.OpenFailed, viewModel.state.value.error)
         viewModel.onAction(SignDocumentAction.OnDismissError)
         assertNull(viewModel.state.value.error)
     }
@@ -295,10 +442,16 @@ class SignDocumentViewModelTest {
 
 /** A4 pages; rendering never completes (no image needed, and it needs no graphics backend). */
 private class FakePdfEngine(private val pageCount: Int) : PdfEngine {
+    /** Widths of every rendering requested, in order. */
+    val renderedWidths = mutableListOf<Int>()
+
     override suspend fun open(bytes: ByteArray): PdfDocument = object : PdfDocument {
         override val pageCount: Int = this@FakePdfEngine.pageCount
         override fun pageInfo(index: Int): PdfPageInfo = A4PageInfo
-        override suspend fun renderPage(index: Int, widthPx: Int): ImageBitmap = awaitCancellation()
+        override suspend fun renderPage(index: Int, widthPx: Int): ImageBitmap {
+            renderedWidths += widthPx
+            awaitCancellation()
+        }
         override fun close() = Unit
     }
 }

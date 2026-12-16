@@ -12,18 +12,16 @@ import androidx.navigation3.ui.NavDisplay
 import androidx.savedstate.serialization.SavedStateConfiguration
 import com.marcosanz.firmo.ui.theme.FirmoTheme
 import com.marcosanz.firmo.di.previewModules
-import com.marcosanz.firmo.feature.comingsoon.ComingSoonScreen
 import com.marcosanz.firmo.feature.drawsignature.DrawSignatureScreenRoot
 import com.marcosanz.firmo.feature.f00_home.HomeScreenRoot
 import com.marcosanz.firmo.feature.f01_sign_document.SignDocumentScreenRoot
 import com.marcosanz.firmo.feature.f02_my_signatures.MySignaturesScreenRoot
-import com.marcosanz.firmo.resources.Res
-import com.marcosanz.firmo.resources.legal_info_title
+import com.marcosanz.firmo.feature.f03_legal_info.LegalDetailScreenRoot
+import com.marcosanz.firmo.feature.f03_legal_info.LegalInfoScreenRoot
 import com.marcosanz.firmo.ui.signature.SignaturePreviewData
 import kotlinx.serialization.modules.SerializersModule
 import kotlinx.serialization.modules.polymorphic
 import kotlinx.serialization.modules.subclass
-import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.KoinApplicationPreview
 
 /**
@@ -38,6 +36,7 @@ private val navSavedStateConfiguration = SavedStateConfiguration {
             subclass(Route.MySignatures::class)
             subclass(Route.DrawSignature::class)
             subclass(Route.LegalInfo::class)
+            subclass(Route.LegalDetail::class)
         }
     }
 }
@@ -50,6 +49,11 @@ private val navSavedStateConfiguration = SavedStateConfiguration {
 fun FirmoNavDisplay(modifier: Modifier = Modifier) {
     val backStack = rememberNavBackStack(navSavedStateConfiguration, Route.Home)
     val navigateBack: () -> Unit = { backStack.removeLastOrNull() }
+    val transitions = rememberFirmoNavTransitions()
+    // One-off tasks rise from below instead of using the default horizontal transition.
+    val taskTransitions = NavDisplay.transitionSpec { transitions.riseIn() } +
+        NavDisplay.popTransitionSpec { transitions.sinkOut() } +
+        NavDisplay.predictivePopTransitionSpec { transitions.sinkOut() }
 
     NavDisplay(
         backStack = backStack,
@@ -59,6 +63,9 @@ fun FirmoNavDisplay(modifier: Modifier = Modifier) {
             rememberSaveableStateHolderNavEntryDecorator(),
             rememberViewModelStoreNavEntryDecorator(),
         ),
+        transitionSpec = { transitions.sharedAxis(forward = true) },
+        popTransitionSpec = { transitions.sharedAxis(forward = false) },
+        predictivePopTransitionSpec = { transitions.sharedAxis(forward = false) },
         entryProvider = entryProvider {
             entry<Route.Home> {
                 HomeScreenRoot(
@@ -70,6 +77,8 @@ fun FirmoNavDisplay(modifier: Modifier = Modifier) {
             entry<Route.SignDocument> {
                 SignDocumentScreenRoot(
                     onNavigateBack = navigateBack,
+                    // Drop everything above the main menu (the root entry).
+                    onNavigateToHome = { while (backStack.size > 1) backStack.removeLastOrNull() },
                     onNavigateToDrawSignature = { backStack.add(Route.DrawSignature()) },
                 )
             }
@@ -80,14 +89,17 @@ fun FirmoNavDisplay(modifier: Modifier = Modifier) {
                     onNavigateToEditSignature = { id -> backStack.add(Route.DrawSignature(id)) },
                 )
             }
-            entry<Route.DrawSignature> { route ->
+            entry<Route.DrawSignature>(metadata = taskTransitions) { route ->
                 DrawSignatureScreenRoot(signatureId = route.signatureId, onNavigateBack = navigateBack)
             }
             entry<Route.LegalInfo> {
-                ComingSoonScreen(
-                    title = stringResource(Res.string.legal_info_title),
-                    onBack = navigateBack,
+                LegalInfoScreenRoot(
+                    onNavigateBack = navigateBack,
+                    onNavigateToDetail = { tab -> backStack.add(Route.LegalDetail(tab)) },
                 )
+            }
+            entry<Route.LegalDetail> { route ->
+                LegalDetailScreenRoot(initialTab = route.tab, onNavigateBack = navigateBack)
             }
         },
     )

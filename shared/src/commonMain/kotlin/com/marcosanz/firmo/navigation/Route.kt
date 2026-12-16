@@ -1,6 +1,7 @@
 package com.marcosanz.firmo.navigation
 
 import androidx.navigation3.runtime.NavKey
+import com.marcosanz.firmo.feature.f03_legal_info.LegalTab
 import kotlinx.serialization.Serializable
 
 /**
@@ -26,4 +27,8 @@ sealed interface Route : NavKey {
 
     @Serializable
     data object LegalInfo : Route
+
+    /** "About the app" / legal notice, opened on [tab]. */
+    @Serializable
+    data class LegalDetail(val tab: LegalTab = LegalTab.About) : Route
 }

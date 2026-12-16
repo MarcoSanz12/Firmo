@@ -8,12 +8,20 @@ import com.marcosanz.firmo.domain.model.PlacedSignature
 import com.marcosanz.firmo.domain.usecase.MarkSignaturesUsedUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignaturesUseCase
 import com.marcosanz.firmo.domain.usecase.SignPdfUseCase
+import io.github.vinceglb.filekit.PlatformFile
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
+
+/** Visible part of the page: zoom and the visible center as page fractions. */
+private data class PageViewport(
+    val zoom: Float = 1f,
+    val centerX: Float = 0.5f,
+    val centerY: Float = 0.5f,
+)
 
 /**
  * "Sign document" ViewModel: opens the PDF, renders the visible page, keeps the placed
@@ -33,6 +41,15 @@ class SignDocumentViewModel(
     private var openDocument: PdfDocument? = null
     private var renderJob: Job? = null
     private var nextPlacementId = 0
+
+    /** Visible part of the current page, reported by the screen (zoom / pan). */
+    private var viewport = PageViewport()
+
+    /** Whether the current page is rendered at the higher (zoomed-in) resolution. */
+    private var isHighResolution = false
+
+    /** Where the last signed PDF was saved, for the "open" / "share" buttons of the saved dialog. */
+    private var savedFile: PlatformFile? = null
 
     /** Ids that existed when the user went to draw a new signature, or `null` if not waiting. */
     private var idsBeforeNewSignature: Set<Long>? = null
@@ -58,6 +75,7 @@ class SignDocumentViewModel(
             is SignDocumentAction.OnDocumentPicked -> openDocument(action.source)
             SignDocumentAction.OnPreviousPageClick -> goToPage(state.value.currentPage - 1)
             SignDocumentAction.OnNextPageClick -> goToPage(state.value.currentPage + 1)
+            is SignDocumentAction.OnPageViewportChange -> onViewportChange(action)
 
             SignDocumentAction.OnAddSignatureClick ->
                 if (state.value.document != null) updateState { copy(isPickerOpen = true) }
@@ -86,8 +104,39 @@ class SignDocumentViewModel(
 
             SignDocumentAction.OnSaveClick -> export(share = false)
             SignDocumentAction.OnShareClick -> export(share = true)
-            SignDocumentAction.OnExported -> updateState { copy(hasUnsavedChanges = false) }
-            SignDocumentAction.OnExportFailed -> updateState { copy(error = SignDocumentError.SaveFailed) }
+            is SignDocumentAction.OnFileSaved -> {
+                savedFile = action.file
+                updateState {
+                    copy(
+                        isSaving = false,
+                        hasUnsavedChanges = false,
+                        isSavedDialogOpen = true
+                    )
+                }
+            }
+
+            SignDocumentAction.OnFileShared -> updateState {
+                copy(
+                    isSaving = false,
+                    hasUnsavedChanges = false
+                )
+            }
+
+            SignDocumentAction.OnSaveCancelled -> updateState { copy(isSaving = false) }
+            SignDocumentAction.OnExportFailed ->
+                updateState { copy(isSaving = false, error = SignDocumentError.SaveFailed) }
+
+            SignDocumentAction.OnOpenSavedClick ->
+                savedFile?.let { sendEvent(SignDocumentEvent.OpenSavedFile(it)) }
+
+            SignDocumentAction.OnShareSavedClick ->
+                savedFile?.let { sendEvent(SignDocumentEvent.ShareSavedFile(it)) }
+
+            SignDocumentAction.OnOpenSavedFailed -> updateState { copy(error = SignDocumentError.OpenFailed) }
+            SignDocumentAction.OnBackToMenuClick, SignDocumentAction.OnDismissSavedDialog -> {
+                updateState { copy(isSavedDialogOpen = false, error = null) }
+                sendEvent(SignDocumentEvent.NavigateToHome)
+            }
 
             SignDocumentAction.OnBackClick ->
                 if (state.value.hasUnsavedChanges) {
@@ -119,6 +168,7 @@ class SignDocumentViewModel(
                 closeDocument()
                 sourceBytes = bytes
                 openDocument = document
+                resetViewport()
                 updateState {
                     SignDocumentState(
                         signatures = signatures,
@@ -142,14 +192,46 @@ class SignDocumentViewModel(
         val document = state.value.document ?: return
         if (page !in 0 until document.pageCount || page == state.value.currentPage) return
         updateState { copy(currentPage = page, selectedPlacementId = null) }
+        // The screen shows the new page fitted.
+        resetViewport()
         renderCurrentPage()
+    }
+
+    private fun resetViewport() {
+        viewport = PageViewport()
+        isHighResolution = false
+    }
+
+    /**
+     * Remembers what is visible (to place new signatures there) and switches the rendering
+     * resolution when zooming in or back out. The thresholds differ so small zoom changes around
+     * one value don't re-render the page over and over.
+     */
+    private fun onViewportChange(action: SignDocumentAction.OnPageViewportChange) {
+        viewport = PageViewport(action.zoom, action.visibleCenterX, action.visibleCenterY)
+        val highResolution = if (isHighResolution) {
+            action.zoom > LOW_RESOLUTION_BELOW_ZOOM
+        } else {
+            action.zoom >= HIGH_RESOLUTION_FROM_ZOOM
+        }
+        if (highResolution != isHighResolution) {
+            isHighResolution = highResolution
+            renderCurrentPage()
+        }
     }
 
     private fun renderCurrentPage() {
         val document = openDocument ?: return
         val page = state.value.currentPage
         val info = state.value.document?.pages?.getOrNull(page) ?: return
-        val widthPx = (info.widthPt * RENDER_SCALE).roundToInt().coerceIn(MIN_RENDER_WIDTH_PX, MAX_RENDER_WIDTH_PX)
+        val widthPx = if (isHighResolution) {
+            (info.widthPt * RENDER_SCALE * ZOOMED_RENDER_FACTOR).roundToInt()
+                .coerceIn(MIN_RENDER_WIDTH_PX, MAX_ZOOMED_RENDER_WIDTH_PX)
+        } else {
+            (info.widthPt * RENDER_SCALE).roundToInt()
+                .coerceIn(MIN_RENDER_WIDTH_PX, MAX_RENDER_WIDTH_PX)
+        }
+        // The previous image of this page stays on screen until the new one is ready.
         renderJob?.cancel()
         renderJob = viewModelScope.launch {
             try {
@@ -163,7 +245,10 @@ class SignDocumentViewModel(
         }
     }
 
-    /** Places signature [signatureId] centered on the visible page and selects it. */
+    /**
+     * Places signature [signatureId] in the center of the visible area and selects it. When the
+     * page is zoomed in, it is made proportionally smaller so it appears at the usual size.
+     */
     private fun place(signatureId: Long) {
         val current = state.value
         if (current.document == null) return
@@ -173,9 +258,10 @@ class SignDocumentViewModel(
             signatureId = signature.id,
             strokes = signature.strokes,
             pageIndex = current.currentPage,
-            centerX = 0.5f,
-            centerY = 0.5f,
-            widthFraction = DEFAULT_WIDTH_FRACTION,
+            centerX = viewport.centerX,
+            centerY = viewport.centerY,
+            widthFraction = (DEFAULT_WIDTH_FRACTION / viewport.zoom)
+                .coerceIn(MIN_WIDTH_FRACTION, MAX_WIDTH_FRACTION),
             rotationDegrees = 0f,
         )
         updateState {
@@ -216,6 +302,7 @@ class SignDocumentViewModel(
         val document = current.document ?: return
         val bytes = sourceBytes ?: return
         if (!current.canExport) return
+        // isSaving stays on until the screen reports the file as written (or failed / cancelled).
         updateState { copy(isSaving = true, selectedPlacementId = null) }
         viewModelScope.launch {
             try {
@@ -229,7 +316,6 @@ class SignDocumentViewModel(
                         SignDocumentEvent.SaveFile(signed, fileName)
                     },
                 )
-                updateState { copy(isSaving = false) }
             } catch (e: CancellationException) {
                 throw e
             } catch (_: Exception) {
@@ -260,6 +346,14 @@ class SignDocumentViewModel(
         private const val RENDER_SCALE = 2f
         private const val MIN_RENDER_WIDTH_PX = 600
         private const val MAX_RENDER_WIDTH_PX = 1800
+
+        /** Extra resolution when zoomed in (A4: 1190 → 2380 px wide). */
+        private const val ZOOMED_RENDER_FACTOR = 2f
+
+        /** Upper bound of the zoomed rendering, to keep the bitmap around 40 MB at most. */
+        private const val MAX_ZOOMED_RENDER_WIDTH_PX = 2600
+        private const val HIGH_RESOLUTION_FROM_ZOOM = 1.5f
+        private const val LOW_RESOLUTION_BELOW_ZOOM = 1.2f
 
         /** "contrato.pdf" → "contrato_firmado.pdf". */
         fun signedFileName(originalName: String): String =

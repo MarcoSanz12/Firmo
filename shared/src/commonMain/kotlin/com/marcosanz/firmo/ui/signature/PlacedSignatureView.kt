@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Icon
@@ -57,6 +58,9 @@ import kotlin.math.sqrt
 /** Diameter of the corner handles; the ink box is inset by half of it so they fit inside. */
 private val HandleSize = 32.dp
 
+/** Size of the icon inside a corner handle, at zoom 1. */
+private val HandleIconSize = 14.dp
+
 /** Selection color on paper: fixed, so it stays visible on the white page in dark theme too. */
 private val SelectionColor = PaperInkPalette.blue
 
@@ -76,6 +80,8 @@ private val SelectionColor = PaperInkPalette.blue
  * @param pageHeightPx height of the displayed page in pixels.
  * @param onTransform pan (fractions of the page width / height), zoom multiplier and clockwise
  *   rotation in degrees to add.
+ * @param controlsScale size multiplier of the handles and the selection border; pass `1 / zoom`
+ *   when the page is magnified so they keep their on-screen size.
  */
 @Composable
 fun PlacedSignatureView(
@@ -87,10 +93,12 @@ fun PlacedSignatureView(
     onTransform: (panX: Float, panY: Float, zoom: Float, rotationDegrees: Float) -> Unit,
     onDelete: () -> Unit,
     modifier: Modifier = Modifier,
+    controlsScale: Float = 1f,
 ) {
     val density = LocalDensity.current
     val aspectRatio = remember(placement.strokes) { placement.strokes.inkBounds()?.aspectRatio ?: 1f }
-    val handlePx = with(density) { HandleSize.toPx() }
+    val handleSize = HandleSize * controlsScale
+    val handlePx = with(density) { handleSize.toPx() }
     val inset = handlePx / 2f
 
     val inkWidth = placement.widthFraction * pageWidthPx
@@ -148,8 +156,10 @@ fun PlacedSignatureView(
                         drawRect(
                             color = SelectionColor,
                             style = Stroke(
-                                width = 1.5.dp.toPx(),
-                                pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 4.dp.toPx())),
+                                width = 1.5.dp.toPx() * controlsScale,
+                                pathEffect = PathEffect.dashPathEffect(
+                                    floatArrayOf(6.dp.toPx() * controlsScale, 4.dp.toPx() * controlsScale),
+                                ),
                             ),
                         )
                     }
@@ -160,6 +170,8 @@ fun PlacedSignatureView(
             PlacementHandle(
                 icon = painterResource(Res.drawable.ic_close),
                 contentDescription = stringResource(Res.string.sign_document_delete_placement),
+                scale = controlsScale,
+                rotationDegrees = placement.rotationDegrees,
                 modifier = Modifier
                     .align(Alignment.TopEnd)
                     .clickable(role = Role.Button, onClick = onDelete),
@@ -167,6 +179,8 @@ fun PlacedSignatureView(
             PlacementHandle(
                 icon = painterResource(Res.drawable.ic_rotate_resize),
                 contentDescription = stringResource(Res.string.sign_document_transform_handle),
+                scale = controlsScale,
+                rotationDegrees = placement.rotationDegrees,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
                     .pointerInput(Unit) {
@@ -194,26 +208,42 @@ fun PlacedSignatureView(
     }
 }
 
-/** Round corner handle of a selected placement. */
+/**
+ * Round corner handle of a selected placement.
+ *
+ * @param rotationDegrees rotation of the placement; the icon is turned back by it so it always
+ *   points up, while the (round) handle follows the corner.
+ */
 @Composable
 private fun PlacementHandle(
     icon: Painter,
     contentDescription: String,
+    scale: Float,
+    rotationDegrees: Float,
     modifier: Modifier = Modifier,
 ) {
     Box(
         modifier = modifier
-            .size(HandleSize)
-            .padding(4.dp)
+            .size(HandleSize * scale)
+            .padding(4.dp * scale)
             .background(Color.White, CircleShape)
-            .border(1.5.dp, SelectionColor, CircleShape),
+            .border(1.5.dp * scale, SelectionColor, CircleShape),
         contentAlignment = Alignment.Center,
     ) {
+        // A vector painter is rasterized into a cached bitmap at its draw size. Drawing it at
+        // 14.dp * scale and letting the page zoom (1 / scale) magnify it would pixelate it, so it
+        // is rasterized at its full 14.dp and shrunk by a layer: both scales cancel out on screen.
         Icon(
             painter = icon,
             contentDescription = contentDescription,
             tint = SelectionColor,
-            modifier = Modifier.size(14.dp),
+            modifier = Modifier
+                .requiredSize(HandleIconSize)
+                .graphicsLayer {
+                    scaleX = scale
+                    scaleY = scale
+                    rotationZ = -rotationDegrees
+                },
         )
     }
 }

@@ -15,7 +15,12 @@ import com.marcosanz.firmo.domain.model.Signature
 import com.marcosanz.firmo.domain.repository.AppInfoRepository
 import com.marcosanz.firmo.domain.repository.SignatureRepository
 import com.marcosanz.firmo.domain.usecase.DeleteSignatureUseCase
+import com.marcosanz.firmo.domain.usecase.GetAppDetailsUseCase
 import com.marcosanz.firmo.domain.usecase.GetAppVersionUseCase
+import com.marcosanz.firmo.domain.usecase.GetUsedLibrariesUseCase
+import com.marcosanz.firmo.feature.f03_legal_info.LegalDetailViewModel
+import com.marcosanz.firmo.feature.f03_legal_info.LegalInfoViewModel
+import com.marcosanz.firmo.feature.f03_legal_info.LegalTab
 import com.marcosanz.firmo.domain.usecase.ObserveSignatureCountUseCase
 import com.marcosanz.firmo.domain.usecase.ObserveSignaturesUseCase
 import com.marcosanz.firmo.domain.usecase.SaveSignatureUseCase
@@ -59,6 +64,8 @@ val domainModule = module {
     factoryOf(::DeleteSignatureUseCase)
     factoryOf(::SaveSignatureUseCase)
     factoryOf(::GetAppVersionUseCase)
+    factoryOf(::GetAppDetailsUseCase)
+    factoryOf(::GetUsedLibrariesUseCase)
 }
 
 /** Screen ViewModels, scoped to their Navigation 3 entry. */
@@ -66,6 +73,14 @@ val presentationModule = module {
     viewModelOf(::HomeViewModel)
     viewModelOf(::MySignaturesViewModel)
     viewModelOf(::SignDocumentViewModel)
+    viewModelOf(::LegalInfoViewModel)
+    // Tab to open first, passed with parametersOf from the screen.
+    viewModel { params ->
+        LegalDetailViewModel(
+            initialTab = params.getOrNull<LegalTab>() ?: LegalTab.About,
+            getAppDetails = get(),
+        )
+    }
     // Optional Long? parameter (signature to edit), passed with parametersOf from the screen.
     viewModel { params ->
         DrawSignatureViewModel(

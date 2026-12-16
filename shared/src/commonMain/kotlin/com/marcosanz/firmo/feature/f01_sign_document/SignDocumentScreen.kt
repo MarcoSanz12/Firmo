@@ -1,6 +1,20 @@
 package com.marcosanz.firmo.feature.f01_sign_document
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.shape.RoundedCornerShape
+import com.marcosanz.firmo.resources.sign_document_drop_hint
+import com.marcosanz.firmo.resources.sign_document_drop_release
+import com.marcosanz.firmo.ui.files.rememberFileDropTarget
+import io.github.vinceglb.filekit.extension
+import com.marcosanz.firmo.ui.components.FirmoSheet
+import com.marcosanz.firmo.ui.components.FirmoSheetEdge
+import com.marcosanz.firmo.ui.components.FirmoSheetState
+import com.marcosanz.firmo.ui.components.FirmoSheetValue
+import com.marcosanz.firmo.ui.components.insetBySheet
+import com.marcosanz.firmo.ui.components.rememberFirmoSheetState
+import com.marcosanz.firmo.resources.sign_document_hide_tools
+import com.marcosanz.firmo.resources.sign_document_show_tools
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -36,12 +50,24 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigationevent.NavigationEventInfo
 import androidx.navigationevent.compose.NavigationBackHandler
 import androidx.navigationevent.compose.rememberNavigationEventState
+import com.marcosanz.firmo.core.format.rememberLocalizedFormatter
 import com.marcosanz.firmo.core.pdf.A4PageInfo
 import com.marcosanz.firmo.core.pdf.blankPageImage
 import com.marcosanz.firmo.core.presentation.ObserveAsEvents
 import com.marcosanz.firmo.domain.model.PlacedSignature
 import com.marcosanz.firmo.resources.Res
 import com.marcosanz.firmo.resources.action_cancel
+import com.marcosanz.firmo.resources.action_close
+import com.marcosanz.firmo.resources.ic_check_circle
+import com.marcosanz.firmo.resources.ic_info
+import com.marcosanz.firmo.resources.sign_document_back_to_menu
+import com.marcosanz.firmo.resources.sign_document_error_open_failed
+import com.marcosanz.firmo.resources.sign_document_error_save_failed_title
+import com.marcosanz.firmo.resources.sign_document_open_signed
+import com.marcosanz.firmo.resources.sign_document_saved_message
+import com.marcosanz.firmo.resources.sign_document_saved_title
+import com.marcosanz.firmo.resources.sign_document_saving
+import com.marcosanz.firmo.resources.sign_document_share_signed
 import com.marcosanz.firmo.resources.action_ok
 import com.marcosanz.firmo.resources.file_size_kb
 import com.marcosanz.firmo.resources.file_size_mb
@@ -74,7 +100,9 @@ import com.marcosanz.firmo.resources.sign_document_save_pdf
 import com.marcosanz.firmo.resources.sign_document_share
 import com.marcosanz.firmo.resources.sign_document_title
 import com.marcosanz.firmo.ui.components.AdaptiveBoxWithConstraints
+import com.marcosanz.firmo.ui.components.FirmoActionDialog
 import com.marcosanz.firmo.ui.components.FirmoAlertDialog
+import com.marcosanz.firmo.ui.components.FirmoLoadingDialog
 import com.marcosanz.firmo.ui.components.FirmoButtonSize
 import com.marcosanz.firmo.ui.components.FirmoButtonVariant
 import com.marcosanz.firmo.ui.components.FirmoHeader
@@ -82,6 +110,11 @@ import com.marcosanz.firmo.ui.components.FirmoIconCircle
 import com.marcosanz.firmo.ui.components.FirmoPillButton
 import com.marcosanz.firmo.ui.components.FirmoSmallIconButton
 import com.marcosanz.firmo.ui.components.PdfPageView
+import com.marcosanz.firmo.ui.components.rememberPdfPageZoomState
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.snapshotFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
 import com.marcosanz.firmo.ui.files.rememberFileShareLauncher
 import com.marcosanz.firmo.ui.preview.FormFactorPreviews
 import com.marcosanz.firmo.ui.signature.SignaturePickerContent
@@ -95,6 +128,7 @@ import io.github.vinceglb.filekit.dialogs.FileKitDialogSettings
 import io.github.vinceglb.filekit.dialogs.FileKitType
 import io.github.vinceglb.filekit.dialogs.compose.rememberFilePickerLauncher
 import io.github.vinceglb.filekit.dialogs.compose.rememberFileSaverLauncher
+import io.github.vinceglb.filekit.dialogs.openFileWithDefaultApplication
 import io.github.vinceglb.filekit.name
 import io.github.vinceglb.filekit.readBytes
 import io.github.vinceglb.filekit.size
@@ -112,6 +146,7 @@ import org.koin.compose.viewmodel.koinViewModel
 @Composable
 fun SignDocumentScreenRoot(
     onNavigateBack: () -> Unit,
+    onNavigateToHome: () -> Unit,
     onNavigateToDrawSignature: () -> Unit,
     viewModel: SignDocumentViewModel = koinViewModel(),
 ) {
@@ -124,12 +159,7 @@ fun SignDocumentScreenRoot(
 
     val pickerLauncher = rememberFilePickerLauncher(type = FileKitType.File("pdf")) { file ->
         if (file == null) return@rememberFilePickerLauncher
-        val source = PdfSource(
-            name = file.name,
-            sizeBytes = runCatching { file.size() }.getOrDefault(0L),
-            readBytes = { file.readBytes() },
-        )
-        viewModel.onAction(SignDocumentAction.OnDocumentPicked(source))
+        viewModel.onAction(SignDocumentAction.OnDocumentPicked(file.toPdfSource()))
     }
 
     val saverLauncher = rememberFileSaverLauncher(
@@ -137,9 +167,14 @@ fun SignDocumentScreenRoot(
     ) { file ->
         val bytes = pendingSave
         pendingSave = null
-        if (file == null || bytes == null) return@rememberFileSaverLauncher
+        if (file == null || bytes == null) {
+            viewModel.onAction(SignDocumentAction.OnSaveCancelled)
+            return@rememberFileSaverLauncher
+        }
         scope.launch {
-            writeExported(file, bytes, viewModel::onAction)
+            if (writeSignedFile(file, bytes, viewModel::onAction)) {
+                viewModel.onAction(SignDocumentAction.OnFileSaved(file))
+            }
         }
     }
 
@@ -156,11 +191,23 @@ fun SignDocumentScreenRoot(
 
             is SignDocumentEvent.ShareFile -> scope.launch {
                 val file = PlatformFile(FileKit.cacheDir, event.fileName)
-                if (writeExported(file, event.bytes, viewModel::onAction)) shareFile?.invoke(file)
+                if (writeSignedFile(file, event.bytes, viewModel::onAction)) {
+                    shareFile?.invoke(file)
+                    viewModel.onAction(SignDocumentAction.OnFileShared)
+                }
             }
 
+            is SignDocumentEvent.OpenSavedFile ->
+                try {
+                    FileKit.openFileWithDefaultApplication(event.file)
+                } catch (_: Exception) {
+                    viewModel.onAction(SignDocumentAction.OnOpenSavedFailed)
+                }
+
+            is SignDocumentEvent.ShareSavedFile -> shareFile?.invoke(event.file)
             SignDocumentEvent.NavigateToDrawSignature -> onNavigateToDrawSignature()
             SignDocumentEvent.NavigateBack -> onNavigateBack()
+            SignDocumentEvent.NavigateToHome -> onNavigateToHome()
         }
     }
 
@@ -171,20 +218,77 @@ fun SignDocumentScreenRoot(
     )
 }
 
-/** Writes [bytes] to [file] and reports the outcome; returns whether it succeeded. */
-private suspend fun writeExported(
+/** Writes [bytes] to [file]; on failure reports it and returns `false`. */
+private suspend fun writeSignedFile(
     file: PlatformFile,
     bytes: ByteArray,
     onAction: (SignDocumentAction) -> Unit,
 ): Boolean = try {
     file.write(bytes)
-    onAction(SignDocumentAction.OnExported)
     true
 } catch (e: CancellationException) {
     throw e
 } catch (_: Exception) {
     onAction(SignDocumentAction.OnExportFailed)
     false
+}
+
+/** Signed PDF saved: open it, share it or go back to the main menu. */
+@Composable
+private fun SavedDialog(onAction: (SignDocumentAction) -> Unit, canShare: Boolean) {
+    FirmoActionDialog(
+        title = stringResource(Res.string.sign_document_saved_title),
+        message = stringResource(Res.string.sign_document_saved_message),
+        onDismiss = { onAction(SignDocumentAction.OnDismissSavedDialog) },
+        icon = painterResource(Res.drawable.ic_check_circle),
+        iconContentColor = MaterialTheme.colorScheme.primary,
+    ) {
+        FirmoPillButton(
+            text = stringResource(Res.string.sign_document_open_signed),
+            onClick = { onAction(SignDocumentAction.OnOpenSavedClick) },
+            leadingIcon = painterResource(Res.drawable.ic_edit_document),
+            modifier = Modifier.fillMaxWidth(),
+        )
+        if (canShare) {
+            FirmoPillButton(
+                text = stringResource(Res.string.sign_document_share_signed),
+                onClick = { onAction(SignDocumentAction.OnShareSavedClick) },
+                variant = FirmoButtonVariant.Tonal,
+                leadingIcon = painterResource(Res.drawable.ic_share),
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+        FirmoPillButton(
+            text = stringResource(Res.string.sign_document_back_to_menu),
+            onClick = { onAction(SignDocumentAction.OnBackToMenuClick) },
+            variant = FirmoButtonVariant.Neutral,
+            modifier = Modifier.fillMaxWidth(),
+        )
+    }
+}
+
+/** Saving failed: go back to the main menu, or close and try again. */
+@Composable
+private fun SaveFailedDialog(onAction: (SignDocumentAction) -> Unit) {
+    FirmoActionDialog(
+        title = stringResource(Res.string.sign_document_error_save_failed_title),
+        message = stringResource(Res.string.sign_document_error_save_failed),
+        onDismiss = { onAction(SignDocumentAction.OnDismissError) },
+        icon = painterResource(Res.drawable.ic_info),
+        iconContentColor = MaterialTheme.colorScheme.error,
+    ) {
+        FirmoPillButton(
+            text = stringResource(Res.string.sign_document_back_to_menu),
+            onClick = { onAction(SignDocumentAction.OnBackToMenuClick) },
+            modifier = Modifier.fillMaxWidth(),
+        )
+        FirmoPillButton(
+            text = stringResource(Res.string.action_close),
+            onClick = { onAction(SignDocumentAction.OnDismissError) },
+            variant = FirmoButtonVariant.Neutral,
+            modifier = Modifier.fillMaxWidth(),
+        )
+    }
 }
 
 /** Width of the side panel (signature list and save / share) in expanded layouts. */
@@ -241,9 +345,9 @@ fun SignDocumentScreen(
                             modifier = Modifier.align(Alignment.Center),
                         )
 
-                        document == null -> SignDocumentEmpty(
-                            onPickClick = { onAction(SignDocumentAction.OnPickDocumentClick) },
-                            modifier = Modifier.align(Alignment.Center).padding(pageMargin),
+                        document == null -> SignDocumentDropArea(
+                            onAction = onAction,
+                            modifier = Modifier.fillMaxSize().padding(pageMargin),
                         )
 
                         expanded -> SignDocumentExpandedContent(state, onAction, canShare)
@@ -281,13 +385,25 @@ fun SignDocumentScreen(
             )
         }
 
-        state.error?.let { error ->
-            FirmoAlertDialog(
+        // Blocks the whole app (taps and back) while the signed PDF is generated and written.
+        if (state.isSaving) {
+            FirmoLoadingDialog(message = stringResource(Res.string.sign_document_saving))
+        }
+
+        if (state.isSavedDialogOpen) {
+            SavedDialog(onAction = onAction, canShare = canShare)
+        }
+
+        when (val error = state.error) {
+            null -> Unit
+            SignDocumentError.SaveFailed -> SaveFailedDialog(onAction = onAction)
+            SignDocumentError.InvalidPdf, SignDocumentError.OpenFailed -> FirmoAlertDialog(
                 title = stringResource(Res.string.sign_document_error_title),
                 message = stringResource(
-                    when (error) {
-                        SignDocumentError.InvalidPdf -> Res.string.sign_document_error_invalid_pdf
-                        SignDocumentError.SaveFailed -> Res.string.sign_document_error_save_failed
+                    if (error == SignDocumentError.InvalidPdf) {
+                        Res.string.sign_document_error_invalid_pdf
+                    } else {
+                        Res.string.sign_document_error_open_failed
                     },
                 ),
                 confirmText = stringResource(Res.string.action_ok),
@@ -306,41 +422,73 @@ private fun SignDocumentCompactContent(
     canShare: Boolean,
     pageMargin: Dp,
 ) {
-    val spacing = FirmoTheme.spacing
+    val sheetState = rememberFirmoSheetState(FirmoSheetEdge.Bottom)
     Column(modifier = Modifier.fillMaxSize()) {
         PageNavigator(state = state, onAction = onAction, modifier = Modifier.padding(horizontal = pageMargin))
-        SignDocumentPage(
-            state = state,
-            onAction = onAction,
-            modifier = Modifier.weight(1f).fillMaxWidth(),
+        Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
+            // The page shrinks with the sheet (also while dragging), so it is never covered.
+            SignDocumentPage(
+                state = state,
+                onAction = onAction,
+                modifier = Modifier.fillMaxSize().insetBySheet(sheetState),
+            )
+            FirmoSheet(
+                state = sheetState,
+                handleDescription = toolsHandleDescription(sheetState),
+                modifier = Modifier.fillMaxSize(),
+            ) {
+                Column {
+                    if (state.selectedPlacementId != null) {
+                        TransformHint(modifier = Modifier.padding(horizontal = pageMargin))
+                    }
+                    CompactToolsBar(state, onAction, canShare, pageMargin)
+                }
+            }
+        }
+    }
+}
+
+/** "Hide tools" / "Show tools", depending on where the sheet is heading. */
+@Composable
+private fun toolsHandleDescription(sheetState: FirmoSheetState): String = stringResource(
+    if (sheetState.targetValue == FirmoSheetValue.Expanded) {
+        Res.string.sign_document_hide_tools
+    } else {
+        Res.string.sign_document_show_tools
+    },
+)
+
+/** Bottom bar of the compact layout: "Add signature", "Save" and "Share". */
+@Composable
+private fun CompactToolsBar(
+    state: SignDocumentState,
+    onAction: (SignDocumentAction) -> Unit,
+    canShare: Boolean,
+    pageMargin: Dp,
+) {
+    val spacing = FirmoTheme.spacing
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = pageMargin, vertical = spacing.md),
+        horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        FirmoPillButton(
+            text = stringResource(Res.string.sign_document_add_signature),
+            onClick = { onAction(SignDocumentAction.OnAddSignatureClick) },
+            variant = FirmoButtonVariant.Tonal,
+            leadingIcon = painterResource(Res.drawable.ic_add),
+            modifier = Modifier.weight(1f),
         )
-        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-        if (state.selectedPlacementId != null) {
-            TransformHint(modifier = Modifier.padding(horizontal = pageMargin, vertical = spacing.sm))
-        }
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = pageMargin, vertical = spacing.md),
-            horizontalArrangement = Arrangement.spacedBy(spacing.sm),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            FirmoPillButton(
-                text = stringResource(Res.string.sign_document_add_signature),
-                onClick = { onAction(SignDocumentAction.OnAddSignatureClick) },
-                variant = FirmoButtonVariant.Tonal,
-                leadingIcon = painterResource(Res.drawable.ic_add),
-                modifier = Modifier.weight(1f),
-            )
-            FirmoPillButton(
-                text = stringResource(Res.string.sign_document_save),
-                onClick = { onAction(SignDocumentAction.OnSaveClick) },
-                leadingIcon = painterResource(Res.drawable.ic_download),
-                enabled = state.canExport,
-                modifier = Modifier.weight(1f),
-            )
-            if (canShare) ShareButton(state = state, onAction = onAction)
-        }
+        FirmoPillButton(
+            text = stringResource(Res.string.sign_document_save),
+            onClick = { onAction(SignDocumentAction.OnSaveClick) },
+            leadingIcon = painterResource(Res.drawable.ic_download),
+            enabled = state.canExport,
+            modifier = Modifier.weight(1f),
+        )
+        if (canShare) ShareButton(state = state, onAction = onAction)
     }
 }
 
@@ -351,8 +499,10 @@ private fun SignDocumentExpandedContent(
     canShare: Boolean,
 ) {
     val spacing = FirmoTheme.spacing
-    Row(modifier = Modifier.fillMaxSize()) {
-        Column(modifier = Modifier.weight(1f).fillMaxHeight()) {
+    val sheetState = rememberFirmoSheetState(FirmoSheetEdge.End)
+    Box(modifier = Modifier.fillMaxSize()) {
+        // Navigator and page shrink with the side sheet (also while dragging).
+        Column(modifier = Modifier.fillMaxSize().insetBySheet(sheetState)) {
             PageNavigator(state = state, onAction = onAction, modifier = Modifier.padding(horizontal = spacing.xl))
             SignDocumentPage(
                 state = state,
@@ -360,34 +510,50 @@ private fun SignDocumentExpandedContent(
                 modifier = Modifier.weight(1f).fillMaxWidth(),
             )
         }
-        VerticalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-        Column(modifier = Modifier.width(SidePanelWidth).fillMaxHeight()) {
-            SignaturePickerContent(
-                signatures = state.signatures,
-                onSignatureClick = { onAction(SignDocumentAction.OnSignaturePicked(it)) },
-                onCreateClick = { onAction(SignDocumentAction.OnCreateSignatureClick) },
-                modifier = Modifier.weight(1f).fillMaxWidth(),
-                contentPadding = PaddingValues(spacing.lg),
-            )
-            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-            Column(
-                modifier = Modifier.fillMaxWidth().padding(spacing.lg),
-                verticalArrangement = Arrangement.spacedBy(spacing.sm),
+        FirmoSheet(
+            state = sheetState,
+            handleDescription = toolsHandleDescription(sheetState),
+            modifier = Modifier.fillMaxSize(),
+        ) {
+            SignDocumentSidePanel(state, onAction, canShare)
+        }
+    }
+}
+
+/** Side panel of the expanded layout: signature list and save / share. */
+@Composable
+private fun SignDocumentSidePanel(
+    state: SignDocumentState,
+    onAction: (SignDocumentAction) -> Unit,
+    canShare: Boolean,
+) {
+    val spacing = FirmoTheme.spacing
+    Column(modifier = Modifier.width(SidePanelWidth).fillMaxHeight()) {
+        SignaturePickerContent(
+            signatures = state.signatures,
+            onSignatureClick = { onAction(SignDocumentAction.OnSignaturePicked(it)) },
+            onCreateClick = { onAction(SignDocumentAction.OnCreateSignatureClick) },
+            modifier = Modifier.weight(1f).fillMaxWidth(),
+            contentPadding = PaddingValues(spacing.lg),
+        )
+        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+        Column(
+            modifier = Modifier.fillMaxWidth().padding(spacing.lg),
+            verticalArrangement = Arrangement.spacedBy(spacing.sm),
+        ) {
+            if (state.selectedPlacementId != null) TransformHint()
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+                verticalAlignment = Alignment.CenterVertically,
             ) {
-                if (state.selectedPlacementId != null) TransformHint()
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(spacing.sm),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    FirmoPillButton(
-                        text = stringResource(Res.string.sign_document_save_pdf),
-                        onClick = { onAction(SignDocumentAction.OnSaveClick) },
-                        leadingIcon = painterResource(Res.drawable.ic_download),
-                        enabled = state.canExport,
-                        modifier = Modifier.weight(1f),
-                    )
-                    if (canShare) ShareButton(state = state, onAction = onAction)
-                }
+                FirmoPillButton(
+                    text = stringResource(Res.string.sign_document_save_pdf),
+                    onClick = { onAction(SignDocumentAction.OnSaveClick) },
+                    leadingIcon = painterResource(Res.drawable.ic_download),
+                    enabled = state.canExport,
+                    modifier = Modifier.weight(1f),
+                )
+                if (canShare) ShareButton(state = state, onAction = onAction)
             }
         }
     }
@@ -401,6 +567,16 @@ private fun SignDocumentPage(
     modifier: Modifier = Modifier,
 ) {
     val pageInfo = state.currentPageInfo ?: return
+    // A new page (or document) starts fitted.
+    val zoomState = rememberPdfPageZoomState(key = state.document to state.currentPage)
+    val currentOnAction by rememberUpdatedState(onAction)
+    LaunchedEffect(zoomState) {
+        snapshotFlow { zoomState.zoom to zoomState.visibleCenter }
+            .distinctUntilChanged()
+            .collect { (zoom, center) ->
+                currentOnAction(SignDocumentAction.OnPageViewportChange(zoom, center.x, center.y))
+            }
+    }
     Box(
         modifier = modifier.background(MaterialTheme.colorScheme.surfaceContainer),
         contentAlignment = Alignment.Center,
@@ -417,9 +593,10 @@ private fun SignDocumentPage(
                 onAction(SignDocumentAction.OnPlacementTransform(id, panX, panY, zoom, rotation))
             },
             onPlacementDelete = { onAction(SignDocumentAction.OnPlacementDelete(it)) },
-            modifier = Modifier.fillMaxSize().padding(FirmoTheme.spacing.md),
+            modifier = Modifier.fillMaxSize(),
+            pagePadding = FirmoTheme.spacing.md,
+            zoomState = zoomState,
         )
-        if (state.isSaving) CircularProgressIndicator()
     }
 }
 
@@ -486,10 +663,64 @@ private fun TransformHint(modifier: Modifier = Modifier) {
     )
 }
 
+/** Picks the PDF among dropped files; any other file still goes through, so the user is told it is not a valid PDF. */
+private fun List<PlatformFile>.preferPdf(): PlatformFile =
+    firstOrNull { it.extension.equals("pdf", ignoreCase = true) } ?: first()
+
+private fun PlatformFile.toPdfSource() = PdfSource(
+    name = name,
+    sizeBytes = runCatching { size() }.getOrDefault(0L),
+    readBytes = { readBytes() },
+)
+
+/**
+ * Empty state, which on desktop is also a drop area: dragging a PDF from the file manager onto it
+ * opens the document, with the area highlighted while the file hovers over it.
+ */
+@Composable
+private fun SignDocumentDropArea(
+    onAction: (SignDocumentAction) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var isDropHovered by remember { mutableStateOf(false) }
+    val dropTarget = rememberFileDropTarget(
+        onHoverChange = { isDropHovered = it },
+        onDrop = { files -> onAction(SignDocumentAction.OnDocumentPicked(files.preferPdf().toPdfSource())) },
+    )
+    val scheme = MaterialTheme.colorScheme
+    val shape = RoundedCornerShape(24.dp)
+    Box(
+        modifier = modifier
+            .then(dropTarget ?: Modifier)
+            .then(
+                if (isDropHovered) {
+                    Modifier
+                        .background(scheme.primaryContainer.copy(alpha = 0.35f), shape)
+                        .border(2.dp, scheme.primary, shape)
+                } else {
+                    Modifier
+                },
+            ),
+        contentAlignment = Alignment.Center,
+    ) {
+        SignDocumentEmpty(
+            onPickClick = { onAction(SignDocumentAction.OnPickDocumentClick) },
+            showDropHint = dropTarget != null,
+            isDropHovered = isDropHovered,
+        )
+    }
+}
+
+/**
+ * @param showDropHint whether to mention that a PDF can be dropped (platforms with file drop).
+ * @param isDropHovered a file is being dragged over the area: invite the user to release it.
+ */
 @Composable
 private fun SignDocumentEmpty(
     onPickClick: () -> Unit,
     modifier: Modifier = Modifier,
+    showDropHint: Boolean = false,
+    isDropHovered: Boolean = false,
 ) {
     val spacing = FirmoTheme.spacing
     val scheme = MaterialTheme.colorScheme
@@ -499,9 +730,9 @@ private fun SignDocumentEmpty(
         verticalArrangement = Arrangement.spacedBy(spacing.md),
     ) {
         FirmoIconCircle(
-            icon = painterResource(Res.drawable.ic_edit_document),
-            containerColor = scheme.surfaceContainer,
-            contentColor = scheme.onSurfaceVariant,
+            icon = painterResource(if (isDropHovered) Res.drawable.ic_folder_open else Res.drawable.ic_edit_document),
+            containerColor = if (isDropHovered) scheme.primaryContainer else scheme.surfaceContainer,
+            contentColor = if (isDropHovered) scheme.onPrimaryContainer else scheme.onSurfaceVariant,
             size = 64.dp,
             iconSize = 30.dp,
         )
@@ -510,7 +741,9 @@ private fun SignDocumentEmpty(
             verticalArrangement = Arrangement.spacedBy(spacing.xs),
         ) {
             Text(
-                text = stringResource(Res.string.sign_document_empty_title),
+                text = stringResource(
+                    if (isDropHovered) Res.string.sign_document_drop_release else Res.string.sign_document_empty_title,
+                ),
                 style = MaterialTheme.typography.titleMedium,
                 color = scheme.onSurface,
                 textAlign = TextAlign.Center,
@@ -521,6 +754,14 @@ private fun SignDocumentEmpty(
                 color = scheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
             )
+            if (showDropHint) {
+                Text(
+                    text = stringResource(Res.string.sign_document_drop_hint),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = scheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                )
+            }
         }
         FirmoPillButton(
             text = stringResource(Res.string.sign_document_pick),
@@ -530,15 +771,15 @@ private fun SignDocumentEmpty(
     }
 }
 
-/** "245 KB" / "1,3 MB" (Spanish decimal comma). */
+/** "245 KB" / "1.3 MB" with the current language's digits and decimal separator ("1,3 MB"…). */
 @Composable
 private fun formatFileSize(bytes: Long): String {
+    val formatter = rememberLocalizedFormatter()
     val kb = bytes / 1024
     return if (kb < 1024) {
-        stringResource(Res.string.file_size_kb, maxOf(kb, 1L).toString())
+        stringResource(Res.string.file_size_kb, formatter.decimal(maxOf(kb, 1L).toDouble(), 0))
     } else {
-        val tenthsOfMb = (bytes * 10 + 512 * 1024) / (1024 * 1024)
-        stringResource(Res.string.file_size_mb, "${tenthsOfMb / 10},${tenthsOfMb % 10}")
+        stringResource(Res.string.file_size_mb, formatter.decimal(bytes / (1024.0 * 1024.0), 1))
     }
 }
 
@@ -585,6 +826,33 @@ private fun SignDocumentScreenDarkPreview() {
 @Composable
 private fun SignDocumentScreenFormFactorsPreview() {
     FirmoTheme(darkTheme = false) { SignDocumentScreen(state = PreviewState, onAction = {}) }
+}
+
+@Preview
+@Composable
+private fun SignDocumentScreenSavingPreview() {
+    FirmoTheme(darkTheme = false) {
+        SignDocumentScreen(state = PreviewState.copy(isSaving = true, selectedPlacementId = null), onAction = {})
+    }
+}
+
+@Preview
+@Composable
+private fun SignDocumentScreenSavedPreview() {
+    FirmoTheme(darkTheme = false) {
+        SignDocumentScreen(
+            state = PreviewState.copy(isSavedDialogOpen = true, hasUnsavedChanges = false, selectedPlacementId = null),
+            onAction = {},
+        )
+    }
+}
+
+@Preview
+@Composable
+private fun SignDocumentScreenSaveFailedPreview() {
+    FirmoTheme(darkTheme = false) {
+        SignDocumentScreen(state = PreviewState.copy(error = SignDocumentError.SaveFailed), onAction = {})
+    }
 }
 
 @Preview

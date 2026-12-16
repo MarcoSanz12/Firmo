@@ -1,0 +1,178 @@
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <!-- BCP 47 language of this folder: dates and numbers are formatted in it. Not shown to the user. -->
+    <string name="format_locale" translatable="false">es</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Volver</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_ok">Aceptar</string>
+
+    <!-- Main menu -->
+    <string name="home_tagline">Firma documentos PDF al instante desde tu dispositivo.</string>
+    <string name="home_sign_document_title">Firmar documento</string>
+    <string name="home_sign_document_subtitle">Elige un PDF del dispositivo</string>
+    <string name="home_my_signatures_title">Mis firmas</string>
+    <string name="home_my_signatures_subtitle">Ver firmas guardadas (%1$d)</string>
+    <string name="home_legal_info_description">Información legal y librerías</string>
+
+    <!-- My signatures -->
+    <string name="my_signatures_title">Mis firmas</string>
+    <string name="my_signatures_new">Nueva</string>
+    <string name="my_signatures_new_description">Nueva firma</string>
+    <string name="my_signatures_hint">Toca una firma para editarla. Mantén pulsado para seleccionar varias.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Cancelar selección</string>
+    <string name="my_signatures_favorite_selected">Marcar o quitar favoritas</string>
+    <string name="my_signatures_delete_selected">Eliminar seleccionadas</string>
+    <string name="my_signatures_back_description">Volver al menú principal</string>
+    <string name="my_signatures_empty_title">Aún no tienes firmas</string>
+    <string name="my_signatures_empty_message">Crea tu primera firma para usarla al firmar documentos.</string>
+    <string name="my_signatures_empty_action">Crear firma</string>
+
+    <!-- Signature card -->
+    <string name="signature_default_name">Firma %1$d</string>
+    <string name="signature_favorite_badge">Favorita</string>
+    <string name="signature_last_used">Último uso: %1$s</string>
+    <string name="signature_created">Creada: %1$s</string>
+    <string name="signature_delete_description">Eliminar %1$s</string>
+    <string name="signature_edit">Editar firma</string>
+    <string name="signature_select">Seleccionar</string>
+    <string name="signature_deselect">Quitar de la selección</string>
+    <string name="signature_preview_description">Vista previa de %1$s</string>
+
+    <!-- Delete signature dialog -->
+    <plurals name="delete_signatures_title">
+        <item quantity="one">¿Eliminar firma?</item>
+        <item quantity="other">¿Eliminar %1$d firmas?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Esta firma se borrará de tu dispositivo de forma permanente.</item>
+        <item quantity="other">Estas firmas se borrarán de tu dispositivo de forma permanente.</item>
+    </plurals>
+
+    <!-- Draw signature -->
+    <string name="draw_signature_title">Nueva firma</string>
+    <string name="draw_signature_name_label">Nombre de la firma</string>
+    <string name="draw_signature_subtitle">Elige color o goma y traza tu firma.</string>
+    <string name="draw_signature_ink_colors">Color del trazo</string>
+    <string name="draw_signature_ink_default">Color principal</string>
+    <string name="draw_signature_ink_blue">Color azul</string>
+    <string name="draw_signature_ink_red">Color rojo</string>
+    <string name="draw_signature_eraser">Borrar</string>
+    <string name="draw_signature_clear">Limpiar todo</string>
+    <string name="draw_signature_baseline">Línea base de firma</string>
+    <string name="draw_signature_pad_description">Zona de dibujo de la firma</string>
+    <string name="draw_signature_save">Guardar firma</string>
+
+    <!-- Sign document -->
+    <string name="sign_document_title">Firmar documento</string>
+    <string name="sign_document_back_description">Volver al menú principal</string>
+    <string name="sign_document_change">Cambiar</string>
+    <string name="sign_document_page">Página %1$d de %2$d</string>
+    <string name="sign_document_previous_page">Página anterior</string>
+    <string name="sign_document_next_page">Página siguiente</string>
+    <string name="sign_document_page_description">Página %1$d del documento</string>
+    <string name="sign_document_empty_title">Elige un PDF para firmar</string>
+    <string name="sign_document_empty_message">Coloca tus firmas sobre el documento, muévelas, gíralas y cambia su tamaño. Después guárdalo o compártelo.</string>
+    <string name="sign_document_pick">Elegir PDF</string>
+    <string name="sign_document_drop_hint">También puedes arrastrar un PDF aquí.</string>
+    <string name="sign_document_drop_release">Suelta el PDF para abrirlo</string>
+    <string name="sign_document_hint">Arrastra para mover. Pellizca o usa el tirador de la esquina para girar y cambiar el tamaño.</string>
+    <string name="sign_document_add_signature">Añadir firma</string>
+    <string name="sign_document_add_new_signature">Añadir firma nueva</string>
+    <string name="sign_document_picker_title">Elige una firma</string>
+    <string name="sign_document_picker_empty">Aún no tienes firmas guardadas.</string>
+    <string name="sign_document_place_signature">Colocar en la página</string>
+    <string name="sign_document_placed_signature">Firma colocada</string>
+    <string name="sign_document_delete_placement">Quitar firma de la página</string>
+    <string name="sign_document_transform_handle">Girar y cambiar tamaño</string>
+    <string name="sign_document_save">Guardar</string>
+    <string name="sign_document_save_pdf">Guardar PDF</string>
+    <string name="sign_document_share">Compartir</string>
+    <string name="sign_document_discard_title">¿Descartar firmas?</string>
+    <string name="sign_document_discard_message">Las firmas colocadas en este documento no se han guardado y se perderán.</string>
+    <string name="sign_document_discard_confirm">Descartar</string>
+    <string name="sign_document_error_title">Algo ha fallado</string>
+    <string name="sign_document_error_invalid_pdf">No se ha podido abrir el PDF. Puede estar dañado o protegido con contraseña.</string>
+    <string name="sign_document_error_save_failed">No se ha podido guardar el documento firmado. Inténtalo de nuevo o vuelve al menú principal.</string>
+    <string name="sign_document_error_save_failed_title">No se ha podido guardar</string>
+    <string name="sign_document_error_open_failed">No hay ninguna aplicación disponible para abrir el PDF.</string>
+    <string name="sign_document_hide_tools">Ocultar herramientas</string>
+    <string name="sign_document_show_tools">Mostrar herramientas</string>
+    <string name="sign_document_zoom_in">Acercar</string>
+    <string name="sign_document_zoom_out">Alejar</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Restablecer zoom</string>
+    <string name="sign_document_saving">Guardando documento firmado…</string>
+    <string name="sign_document_saved_title">Documento firmado guardado</string>
+    <string name="sign_document_saved_message">El documento con tus firmas se ha guardado correctamente.</string>
+    <string name="sign_document_open_signed">Abrir documento firmado</string>
+    <string name="sign_document_share_signed">Compartir documento</string>
+    <string name="sign_document_back_to_menu">Volver al menú principal</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <!-- Legal information -->
+    <string name="legal_info_title">Información legal</string>
+    <string name="legal_info_back_description">Volver al menú principal</string>
+    <!-- Full app name: localized, unlike the brand (app_name) -->
+    <string name="legal_app_display_name">Firmo - Firmar PDF</string>
+    <string name="legal_about_section">Acerca de la aplicación</string>
+    <string name="legal_about_summary">Aplicación para visualizar y firmar documentos PDF sin conexión. Tanto tus archivos como tus firmas se almacenan únicamente en tu dispositivo.</string>
+    <string name="legal_notice_section">Aviso legal y privacidad</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Librerías utilizadas</string>
+    <string name="legal_tabs_description">Secciones de información legal</string>
+    <string name="legal_tab_about">Acerca de la app</string>
+    <string name="legal_tab_notice">Aviso y privacidad</string>
+    <string name="legal_detail_back_description">Volver a Información legal</string>
+    <string name="legal_app_tagline">Firma electrónica manuscrita sin conexión</string>
+    <string name="legal_purpose_title">Propósito y funcionamiento</string>
+    <!-- %1$s: legal_app_display_name -->
+    <string name="legal_purpose_body_1">%1$s es una aplicación para abrir, revisar y firmar documentos PDF directamente desde tu dispositivo, sin conexión a internet ni cuentas de usuario.</string>
+    <string name="legal_purpose_body_2">Puedes dibujar tus firmas, guardarlas en tu biblioteca local, marcar tus favoritas para encontrarlas al instante y colocarlas sobre cualquier página del documento antes de guardar o compartir el PDF final.</string>
+    <string name="legal_tech_title">Detalles técnicos</string>
+    <string name="legal_tech_version">Versión instalada</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistema</string>
+    <string name="legal_tech_compatibility">Compatibilidad</string>
+    <string name="legal_tech_storage">Almacenamiento</string>
+    <string name="legal_tech_storage_value">Solo en el dispositivo</string>
+    <string name="legal_tech_last_update">Última actualización</string>
+    <!-- Legal notice: placeholder text until the final document is ready -->
+    <string name="legal_notice_1_title">1. Privacidad</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Validez de la firma</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Permisos y archivos locales</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Contacto y soporte</string>
+    <string name="legal_notice_contact_body">Para consultas sobre este aviso legal o incidencias técnicas, ponte en contacto con el desarrollador de la aplicación.</string>
+
+    <!-- Used libraries: what each one does in the app -->
+    <string name="library_compose_multiplatform">Interfaz de usuario multiplataforma</string>
+    <string name="library_kotlin">Lenguaje de programación de la aplicación</string>
+    <string name="library_kotlinx_coroutines">Tareas en segundo plano sin bloquear la interfaz</string>
+    <string name="library_kotlinx_serialization">Guardado de trazos y del estado de navegación</string>
+    <string name="library_kotlinx_datetime">Fechas de creación y último uso de las firmas</string>
+    <string name="library_lifecycle">ViewModels y ciclo de vida de las pantallas</string>
+    <string name="library_navigation3">Navegación entre pantallas</string>
+    <string name="library_koin">Inyección de dependencias</string>
+    <string name="library_room">Base de datos local de firmas</string>
+    <string name="library_sqlite">Motor SQLite incluido en la aplicación</string>
+    <string name="library_filekit">Elegir, guardar y compartir archivos</string>
+    <string name="library_compose_unstyled">Paneles deslizables de herramientas</string>
+    <string name="library_activity_compose">Integración de la interfaz con Android</string>
+    <string name="library_pdfbox_android">Incrustación de firmas y guardado del PDF</string>
+    <string name="library_pdfbox">Renderizado de páginas e incrustación de firmas</string>
+
+    <!-- Placeholder screens -->
+    <string name="coming_soon_message">Próximamente</string>
+</resources>

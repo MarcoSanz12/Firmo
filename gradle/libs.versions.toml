@@ -1,4 +1,9 @@
 [versions]
+# App version: the only place to change on each release (Android, desktop and the in-app
+# "Legal information" screen read it; iOS uses MARKETING_VERSION in iosApp/Configuration/Config.xcconfig).
+app-versionName = "1.0.0"
+app-versionCode = "1"
+
 agp = "9.5.3"
 kotlin = "2.5.0"
 composeMultiplatform = "1.13.0"
@@ -13,6 +18,7 @@ sqlite = "2.7.1"
 ksp = "2.3.15"
 kotlinx-datetime = "0.8.0"
 filekit = "0.17.1"
+composeUnstyled = "2.11.0"
 pdfbox = "3.0.8"
 pdfboxAndroid = "2.0.27.0"
 junit = "4.13.2"
@@ -63,6 +69,7 @@ sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "sql
 
 # Files (pick / save / share) and PDF
 filekit-core = { module = "io.github.vinceglb:filekit-core", version.ref = "filekit" }
+composeUnstyled-drawer = { module = "com.composables:composeunstyled-drawer", version.ref = "composeUnstyled" }
 filekit-dialogsCompose = { module = "io.github.vinceglb:filekit-dialogs-compose", version.ref = "filekit" }
 pdfbox = { module = "org.apache.pdfbox:pdfbox", version.ref = "pdfbox" }
 pdfbox-android = { module = "com.tom-roush:pdfbox-android", version.ref = "pdfboxAndroid" }

@@ -24,6 +24,8 @@ class HomeViewModelTest {
 
     private val fakeAppInfoRepository = object : AppInfoRepository {
         override fun getAppVersion(): String = "9.9.9"
+        override fun getAppDetails() = error("Not used by Home")
+        override fun getUsedLibraries() = error("Not used by Home")
     }
 
     private fun createViewModel() = HomeViewModel(
