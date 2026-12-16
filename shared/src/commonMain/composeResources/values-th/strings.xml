@@ -1,0 +1,162 @@
+<!-- Thai. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">th</string>
+
+    <string name="action_back">กลับ</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_delete">ลบ</string>
+    <string name="action_close">ปิด</string>
+    <string name="action_ok">ตกลง</string>
+
+    <string name="home_tagline">ลงนามเอกสาร PDF ได้ทันทีจากอุปกรณ์ของคุณ</string>
+    <string name="home_sign_document_title">ลงนามเอกสาร</string>
+    <string name="home_sign_document_subtitle">เลือก PDF จากอุปกรณ์</string>
+    <string name="home_my_signatures_title">ลายเซ็นของฉัน</string>
+    <string name="home_my_signatures_subtitle">ดูลายเซ็นที่บันทึกไว้ (%1$d)</string>
+    <string name="home_legal_info_description">ข้อมูลทางกฎหมายและไลบรารี</string>
+
+    <string name="my_signatures_title">ลายเซ็นของฉัน</string>
+    <string name="my_signatures_new">ใหม่</string>
+    <string name="my_signatures_new_description">ลายเซ็นใหม่</string>
+    <string name="my_signatures_hint">แตะลายเซ็นเพื่อแก้ไข แตะค้างไว้เพื่อเลือกหลายรายการ</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="other">เลือกแล้ว %1$d รายการ</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">ยกเลิกการเลือก</string>
+    <string name="my_signatures_favorite_selected">เพิ่มหรือนำออกจากรายการโปรด</string>
+    <string name="my_signatures_delete_selected">ลบรายการที่เลือก</string>
+    <string name="my_signatures_back_description">กลับไปที่เมนูหลัก</string>
+    <string name="my_signatures_empty_title">ยังไม่มีลายเซ็น</string>
+    <string name="my_signatures_empty_message">สร้างลายเซ็นแรกของคุณเพื่อใช้เมื่อลงนามเอกสาร</string>
+    <string name="my_signatures_empty_action">สร้างลายเซ็น</string>
+
+    <string name="signature_default_name">ลายเซ็น %1$d</string>
+    <string name="signature_favorite_badge">รายการโปรด</string>
+    <string name="signature_last_used">ใช้ล่าสุด: %1$s</string>
+    <string name="signature_created">สร้างเมื่อ: %1$s</string>
+    <string name="signature_delete_description">ลบ %1$s</string>
+    <string name="signature_edit">แก้ไขลายเซ็น</string>
+    <string name="signature_select">เลือก</string>
+    <string name="signature_deselect">นำออกจากรายการที่เลือก</string>
+    <string name="signature_preview_description">ตัวอย่างของ %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="other">ลบลายเซ็น %1$d รายการใช่ไหม</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="other">ลายเซ็นที่เลือกจะถูกลบออกจากอุปกรณ์อย่างถาวร</item>
+    </plurals>
+
+    <string name="draw_signature_title">ลายเซ็นใหม่</string>
+    <string name="draw_signature_name_label">ชื่อลายเซ็น</string>
+    <string name="draw_signature_subtitle">เลือกสีหรือยางลบ แล้ววาดลายเซ็นของคุณ</string>
+    <string name="draw_signature_ink_colors">สีเส้น</string>
+    <string name="draw_signature_ink_default">สีหลัก</string>
+    <string name="draw_signature_ink_blue">สีน้ำเงิน</string>
+    <string name="draw_signature_ink_red">สีแดง</string>
+    <string name="draw_signature_eraser">ยางลบ</string>
+    <string name="draw_signature_clear">ล้างทั้งหมด</string>
+    <string name="draw_signature_baseline">เส้นฐานของลายเซ็น</string>
+    <string name="draw_signature_pad_description">พื้นที่วาดลายเซ็น</string>
+    <string name="draw_signature_save">บันทึกลายเซ็น</string>
+
+    <string name="sign_document_title">ลงนามเอกสาร</string>
+    <string name="sign_document_back_description">กลับไปที่เมนูหลัก</string>
+    <string name="sign_document_change">เปลี่ยน</string>
+    <string name="sign_document_page">หน้า %1$d จาก %2$d</string>
+    <string name="sign_document_previous_page">หน้าก่อนหน้า</string>
+    <string name="sign_document_next_page">หน้าถัดไป</string>
+    <string name="sign_document_page_description">หน้า %1$d ของเอกสาร</string>
+    <string name="sign_document_empty_title">เลือก PDF ที่จะลงนาม</string>
+    <string name="sign_document_empty_message">วางลายเซ็นบนเอกสาร แล้วย้าย หมุน และปรับขนาดได้ตามต้องการ เมื่อเสร็จแล้วให้บันทึกหรือแชร์</string>
+    <string name="sign_document_pick">เลือก PDF</string>
+    <string name="sign_document_drop_hint">คุณยังลาก PDF มาวางที่นี่ได้ด้วย</string>
+    <string name="sign_document_drop_release">ปล่อยเพื่อเปิด PDF</string>
+    <string name="sign_document_hint">ลากเพื่อย้าย บีบนิ้วหรือใช้จุดจับที่มุมเพื่อหมุนและปรับขนาด</string>
+    <string name="sign_document_add_signature">เพิ่มลายเซ็น</string>
+    <string name="sign_document_add_new_signature">เพิ่มลายเซ็นใหม่</string>
+    <string name="sign_document_picker_title">เลือกลายเซ็น</string>
+    <string name="sign_document_picker_empty">คุณยังไม่มีลายเซ็นที่บันทึกไว้</string>
+    <string name="sign_document_place_signature">วางบนหน้า</string>
+    <string name="sign_document_placed_signature">ลายเซ็นที่วางไว้</string>
+    <string name="sign_document_delete_placement">นำลายเซ็นออกจากหน้า</string>
+    <string name="sign_document_transform_handle">หมุนและปรับขนาด</string>
+    <string name="sign_document_save">บันทึก</string>
+    <string name="sign_document_save_pdf">บันทึก PDF</string>
+    <string name="sign_document_share">แชร์</string>
+    <string name="sign_document_discard_title">ทิ้งลายเซ็นใช่ไหม</string>
+    <string name="sign_document_discard_message">ลายเซ็นที่วางไว้บนเอกสารนี้ยังไม่ได้บันทึกและจะหายไป</string>
+    <string name="sign_document_discard_confirm">ทิ้ง</string>
+    <string name="sign_document_error_title">เกิดข้อผิดพลาด</string>
+    <string name="sign_document_error_invalid_pdf">เปิด PDF ไม่ได้ ไฟล์อาจเสียหายหรือมีการป้องกันด้วยรหัสผ่าน</string>
+    <string name="sign_document_error_save_failed">บันทึกเอกสารที่ลงนามแล้วไม่ได้ โปรดลองอีกครั้งหรือกลับไปที่เมนูหลัก</string>
+    <string name="sign_document_error_save_failed_title">บันทึกไม่ได้</string>
+    <string name="sign_document_error_open_failed">ไม่มีแอปที่สามารถเปิด PDF ได้</string>
+    <string name="sign_document_hide_tools">ซ่อนเครื่องมือ</string>
+    <string name="sign_document_show_tools">แสดงเครื่องมือ</string>
+    <string name="sign_document_zoom_in">ขยาย</string>
+    <string name="sign_document_zoom_out">ย่อ</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">รีเซ็ตการซูม</string>
+    <string name="sign_document_saving">กำลังบันทึกเอกสารที่ลงนามแล้ว…</string>
+    <string name="sign_document_saved_title">บันทึกเอกสารที่ลงนามแล้ว</string>
+    <string name="sign_document_saved_message">บันทึกเอกสารที่มีลายเซ็นของคุณเรียบร้อยแล้ว</string>
+    <string name="sign_document_open_signed">เปิดเอกสารที่ลงนามแล้ว</string>
+    <string name="sign_document_share_signed">แชร์เอกสาร</string>
+    <string name="sign_document_back_to_menu">กลับไปที่เมนูหลัก</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">ข้อมูลทางกฎหมาย</string>
+    <string name="legal_info_back_description">กลับไปที่เมนูหลัก</string>
+    <string name="legal_app_display_name">Firmo - ลงนาม PDF</string>
+    <string name="legal_about_section">เกี่ยวกับแอป</string>
+    <string name="legal_about_summary">แอปสำหรับดูและลงนามเอกสาร PDF แบบออฟไลน์ ทั้งไฟล์และลายเซ็นของคุณจะจัดเก็บไว้ในอุปกรณ์ของคุณเท่านั้น</string>
+    <string name="legal_notice_section">ประกาศทางกฎหมายและความเป็นส่วนตัว</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">ไลบรารีที่ใช้</string>
+    <string name="legal_tabs_description">ส่วนต่างๆ ของข้อมูลทางกฎหมาย</string>
+    <string name="legal_tab_about">เกี่ยวกับแอป</string>
+    <string name="legal_tab_notice">ประกาศและความเป็นส่วนตัว</string>
+    <string name="legal_detail_back_description">กลับไปที่ข้อมูลทางกฎหมาย</string>
+    <string name="legal_app_tagline">ลายเซ็นด้วยลายมือแบบออฟไลน์</string>
+    <string name="legal_purpose_title">วัตถุประสงค์และวิธีการทำงาน</string>
+    <string name="legal_purpose_body_1">%1$s เป็นแอปสำหรับเปิด ตรวจทาน และลงนามเอกสาร PDF ได้โดยตรงจากอุปกรณ์ของคุณ โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตหรือใช้บัญชีผู้ใช้</string>
+    <string name="legal_purpose_body_2">คุณสามารถวาดลายเซ็น บันทึกไว้ในคลังในเครื่อง ทำเครื่องหมายรายการโปรดเพื่อให้หาเจอได้ทันที และวางลายเซ็นบนหน้าใดก็ได้ของเอกสาร ก่อนบันทึกหรือแชร์ PDF ฉบับสุดท้าย</string>
+    <string name="legal_tech_title">รายละเอียดทางเทคนิค</string>
+    <string name="legal_tech_version">เวอร์ชันที่ติดตั้ง</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">ระบบ</string>
+    <string name="legal_tech_compatibility">ความเข้ากันได้</string>
+    <string name="legal_tech_storage">พื้นที่จัดเก็บ</string>
+    <string name="legal_tech_storage_value">ในอุปกรณ์เท่านั้น</string>
+    <string name="legal_tech_last_update">อัปเดตล่าสุด</string>
+    <string name="legal_notice_1_title">1. ความเป็นส่วนตัว</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. ความสมบูรณ์ของลายเซ็น</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. สิทธิ์และไฟล์ในเครื่อง</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. การติดต่อและการสนับสนุน</string>
+    <string name="legal_notice_contact_body">หากมีคำถามเกี่ยวกับประกาศทางกฎหมายนี้หรือพบปัญหาทางเทคนิค โปรดติดต่อนักพัฒนาแอป</string>
+
+    <string name="library_compose_multiplatform">อินเทอร์เฟซผู้ใช้แบบข้ามแพลตฟอร์ม</string>
+    <string name="library_kotlin">ภาษาโปรแกรมของแอป</string>
+    <string name="library_kotlinx_coroutines">งานเบื้องหลังที่ไม่ทำให้หน้าจอค้าง</string>
+    <string name="library_kotlinx_serialization">การบันทึกเส้นและสถานะการนำทาง</string>
+    <string name="library_kotlinx_datetime">วันที่สร้างและวันที่ใช้ลายเซ็นล่าสุด</string>
+    <string name="library_lifecycle">ViewModel และวงจรชีวิตของหน้าจอ</string>
+    <string name="library_navigation3">การนำทางระหว่างหน้าจอ</string>
+    <string name="library_koin">การแทรกการขึ้นต่อกัน</string>
+    <string name="library_room">ฐานข้อมูลลายเซ็นในเครื่อง</string>
+    <string name="library_sqlite">เอนจิน SQLite ที่รวมมากับแอป</string>
+    <string name="library_filekit">การเลือก บันทึก และแชร์ไฟล์</string>
+    <string name="library_compose_unstyled">แผงเครื่องมือแบบเลื่อนได้</string>
+    <string name="library_activity_compose">การผสานอินเทอร์เฟซเข้ากับ Android</string>
+    <string name="library_pdfbox_android">การฝังลายเซ็นและบันทึก PDF</string>
+    <string name="library_pdfbox">การแสดงผลหน้าและฝังลายเซ็น</string>
+
+    <string name="coming_soon_message">เร็วๆ นี้</string>
+</resources>

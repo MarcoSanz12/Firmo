@@ -1,0 +1,165 @@
+<!-- Galician. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">gl</string>
+
+    <string name="action_back">Volver</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_close">Pechar</string>
+    <string name="action_ok">Aceptar</string>
+
+    <string name="home_tagline">Asina documentos PDF ao instante desde o teu dispositivo.</string>
+    <string name="home_sign_document_title">Asinar documento</string>
+    <string name="home_sign_document_subtitle">Escolle un PDF do dispositivo</string>
+    <string name="home_my_signatures_title">As miñas sinaturas</string>
+    <string name="home_my_signatures_subtitle">Ver sinaturas gardadas (%1$d)</string>
+    <string name="home_legal_info_description">Información legal e bibliotecas</string>
+
+    <string name="my_signatures_title">As miñas sinaturas</string>
+    <string name="my_signatures_new">Nova</string>
+    <string name="my_signatures_new_description">Nova sinatura</string>
+    <string name="my_signatures_hint">Toca unha sinatura para editala. Mantén premido para seleccionar varias.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Cancelar selección</string>
+    <string name="my_signatures_favorite_selected">Marcar ou quitar favoritas</string>
+    <string name="my_signatures_delete_selected">Eliminar as seleccionadas</string>
+    <string name="my_signatures_back_description">Volver ao menú principal</string>
+    <string name="my_signatures_empty_title">Aínda non tes sinaturas</string>
+    <string name="my_signatures_empty_message">Crea a túa primeira sinatura para usala ao asinar documentos.</string>
+    <string name="my_signatures_empty_action">Crear sinatura</string>
+
+    <string name="signature_default_name">Sinatura %1$d</string>
+    <string name="signature_favorite_badge">Favorita</string>
+    <string name="signature_last_used">Último uso: %1$s</string>
+    <string name="signature_created">Creada: %1$s</string>
+    <string name="signature_delete_description">Eliminar %1$s</string>
+    <string name="signature_edit">Editar sinatura</string>
+    <string name="signature_select">Seleccionar</string>
+    <string name="signature_deselect">Quitar da selección</string>
+    <string name="signature_preview_description">Vista previa de %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Queres eliminar a sinatura?</item>
+        <item quantity="other">Queres eliminar %1$d sinaturas?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Esta sinatura borrarase do teu dispositivo de forma permanente.</item>
+        <item quantity="other">Estas sinaturas borraranse do teu dispositivo de forma permanente.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nova sinatura</string>
+    <string name="draw_signature_name_label">Nome da sinatura</string>
+    <string name="draw_signature_subtitle">Escolle unha cor ou a goma e traza a túa sinatura.</string>
+    <string name="draw_signature_ink_colors">Cor do trazo</string>
+    <string name="draw_signature_ink_default">Cor principal</string>
+    <string name="draw_signature_ink_blue">Azul</string>
+    <string name="draw_signature_ink_red">Vermello</string>
+    <string name="draw_signature_eraser">Goma</string>
+    <string name="draw_signature_clear">Limpar todo</string>
+    <string name="draw_signature_baseline">Liña base da sinatura</string>
+    <string name="draw_signature_pad_description">Zona de debuxo da sinatura</string>
+    <string name="draw_signature_save">Gardar sinatura</string>
+
+    <string name="sign_document_title">Asinar documento</string>
+    <string name="sign_document_back_description">Volver ao menú principal</string>
+    <string name="sign_document_change">Cambiar</string>
+    <string name="sign_document_page">Páxina %1$d de %2$d</string>
+    <string name="sign_document_previous_page">Páxina anterior</string>
+    <string name="sign_document_next_page">Páxina seguinte</string>
+    <string name="sign_document_page_description">Páxina %1$d do documento</string>
+    <string name="sign_document_empty_title">Escolle un PDF para asinar</string>
+    <string name="sign_document_empty_message">Coloca as túas sinaturas no documento, móveas, xíraas e cambia o seu tamaño. Despois gárdao ou compárteo.</string>
+    <string name="sign_document_pick">Escoller PDF</string>
+    <string name="sign_document_drop_hint">Tamén podes arrastrar un PDF aquí.</string>
+    <string name="sign_document_drop_release">Solta para abrir o PDF</string>
+    <string name="sign_document_hint">Arrastra para mover. Belisca ou usa o tirador da esquina para xirar e cambiar o tamaño.</string>
+    <string name="sign_document_add_signature">Engadir sinatura</string>
+    <string name="sign_document_add_new_signature">Engadir sinatura nova</string>
+    <string name="sign_document_picker_title">Escolle unha sinatura</string>
+    <string name="sign_document_picker_empty">Aínda non tes sinaturas gardadas.</string>
+    <string name="sign_document_place_signature">Colocar na páxina</string>
+    <string name="sign_document_placed_signature">Sinatura colocada</string>
+    <string name="sign_document_delete_placement">Quitar sinatura da páxina</string>
+    <string name="sign_document_transform_handle">Xirar e cambiar tamaño</string>
+    <string name="sign_document_save">Gardar</string>
+    <string name="sign_document_save_pdf">Gardar PDF</string>
+    <string name="sign_document_share">Compartir</string>
+    <string name="sign_document_discard_title">Queres descartar as sinaturas?</string>
+    <string name="sign_document_discard_message">As sinaturas colocadas neste documento non se gardaron e perderanse.</string>
+    <string name="sign_document_discard_confirm">Descartar</string>
+    <string name="sign_document_error_title">Algo fallou</string>
+    <string name="sign_document_error_invalid_pdf">Non se puido abrir o PDF. Pode estar danado ou protexido con contrasinal.</string>
+    <string name="sign_document_error_save_failed">Non se puido gardar o documento asinado. Téntao de novo ou volve ao menú principal.</string>
+    <string name="sign_document_error_save_failed_title">Non se puido gardar</string>
+    <string name="sign_document_error_open_failed">Non hai ningunha aplicación dispoñible para abrir o PDF.</string>
+    <string name="sign_document_hide_tools">Ocultar ferramentas</string>
+    <string name="sign_document_show_tools">Mostrar ferramentas</string>
+    <string name="sign_document_zoom_in">Achegar</string>
+    <string name="sign_document_zoom_out">Afastar</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Restablecer zoom</string>
+    <string name="sign_document_saving">Gardando documento asinado…</string>
+    <string name="sign_document_saved_title">Documento asinado gardado</string>
+    <string name="sign_document_saved_message">O documento coas túas sinaturas gardouse correctamente.</string>
+    <string name="sign_document_open_signed">Abrir documento asinado</string>
+    <string name="sign_document_share_signed">Compartir documento</string>
+    <string name="sign_document_back_to_menu">Volver ao menú principal</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Información legal</string>
+    <string name="legal_info_back_description">Volver ao menú principal</string>
+    <string name="legal_app_display_name">Firmo - Asinar PDF</string>
+    <string name="legal_about_section">Acerca da aplicación</string>
+    <string name="legal_about_summary">Aplicación para ver e asinar documentos PDF sen conexión. Tanto os teus ficheiros como as túas sinaturas gárdanse unicamente no teu dispositivo.</string>
+    <string name="legal_notice_section">Aviso legal e privacidade</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Bibliotecas utilizadas</string>
+    <string name="legal_tabs_description">Seccións de información legal</string>
+    <string name="legal_tab_about">Acerca da app</string>
+    <string name="legal_tab_notice">Aviso e privacidade</string>
+    <string name="legal_detail_back_description">Volver a Información legal</string>
+    <string name="legal_app_tagline">Sinatura manuscrita sen conexión</string>
+    <string name="legal_purpose_title">Finalidade e funcionamento</string>
+    <string name="legal_purpose_body_1">%1$s é unha aplicación para abrir, revisar e asinar documentos PDF directamente desde o teu dispositivo, sen conexión a internet nin contas de usuario.</string>
+    <string name="legal_purpose_body_2">Podes debuxar as túas sinaturas, gardalas na túa biblioteca local, marcar as favoritas para atopalas ao instante e colocalas en calquera páxina do documento antes de gardar ou compartir o PDF final.</string>
+    <string name="legal_tech_title">Detalles técnicos</string>
+    <string name="legal_tech_version">Versión instalada</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistema</string>
+    <string name="legal_tech_compatibility">Compatibilidade</string>
+    <string name="legal_tech_storage">Almacenamento</string>
+    <string name="legal_tech_storage_value">Só no dispositivo</string>
+    <string name="legal_tech_last_update">Última actualización</string>
+    <string name="legal_notice_1_title">1. Privacidade</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Validez da sinatura</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Permisos e ficheiros locais</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Contacto e asistencia</string>
+    <string name="legal_notice_contact_body">Para consultas sobre este aviso legal ou incidencias técnicas, ponte en contacto co desenvolvedor da aplicación.</string>
+
+    <string name="library_compose_multiplatform">Interface de usuario multiplataforma</string>
+    <string name="library_kotlin">Linguaxe de programación da aplicación</string>
+    <string name="library_kotlinx_coroutines">Tarefas en segundo plano sen bloquear a interface</string>
+    <string name="library_kotlinx_serialization">Gardado dos trazos e do estado de navegación</string>
+    <string name="library_kotlinx_datetime">Datas de creación e último uso das sinaturas</string>
+    <string name="library_lifecycle">ViewModels e ciclo de vida das pantallas</string>
+    <string name="library_navigation3">Navegación entre pantallas</string>
+    <string name="library_koin">Inxección de dependencias</string>
+    <string name="library_room">Base de datos local de sinaturas</string>
+    <string name="library_sqlite">Motor SQLite incluído na aplicación</string>
+    <string name="library_filekit">Escoller, gardar e compartir ficheiros</string>
+    <string name="library_compose_unstyled">Paneis de ferramentas desprazables</string>
+    <string name="library_activity_compose">Integración da interface con Android</string>
+    <string name="library_pdfbox_android">Inserción de sinaturas e gardado do PDF</string>
+    <string name="library_pdfbox">Renderizado de páxinas e inserción de sinaturas</string>
+
+    <string name="coming_soon_message">Proximamente</string>
+</resources>

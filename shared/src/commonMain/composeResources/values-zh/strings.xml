@@ -1,0 +1,163 @@
+<!-- Chinese, Simplified (served to every Chinese variant). Same keys as values/strings.xml;
+     the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">zh-Hans</string>
+
+    <string name="action_back">返回</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_close">关闭</string>
+    <string name="action_ok">确定</string>
+
+    <string name="home_tagline">在设备上即刻签署 PDF 文档。</string>
+    <string name="home_sign_document_title">签署文档</string>
+    <string name="home_sign_document_subtitle">从设备中选择 PDF</string>
+    <string name="home_my_signatures_title">我的签名</string>
+    <string name="home_my_signatures_subtitle">查看已保存的签名（%1$d）</string>
+    <string name="home_legal_info_description">法律信息和使用的库</string>
+
+    <string name="my_signatures_title">我的签名</string>
+    <string name="my_signatures_new">新建</string>
+    <string name="my_signatures_new_description">新建签名</string>
+    <string name="my_signatures_hint">点按签名即可编辑。长按可选择多个签名。</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="other">已选择 %1$d 个</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">取消选择</string>
+    <string name="my_signatures_favorite_selected">添加到收藏或取消收藏</string>
+    <string name="my_signatures_delete_selected">删除所选项</string>
+    <string name="my_signatures_back_description">返回主菜单</string>
+    <string name="my_signatures_empty_title">还没有签名</string>
+    <string name="my_signatures_empty_message">创建你的第一个签名，以便在签署文档时使用。</string>
+    <string name="my_signatures_empty_action">创建签名</string>
+
+    <string name="signature_default_name">签名 %1$d</string>
+    <string name="signature_favorite_badge">收藏</string>
+    <string name="signature_last_used">上次使用：%1$s</string>
+    <string name="signature_created">创建于：%1$s</string>
+    <string name="signature_delete_description">删除%1$s</string>
+    <string name="signature_edit">编辑签名</string>
+    <string name="signature_select">选择</string>
+    <string name="signature_deselect">取消选择</string>
+    <string name="signature_preview_description">%1$s的预览</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="other">要删除 %1$d 个签名吗？</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="other">所选签名将从你的设备中永久删除。</item>
+    </plurals>
+
+    <string name="draw_signature_title">新建签名</string>
+    <string name="draw_signature_name_label">签名名称</string>
+    <string name="draw_signature_subtitle">选择颜色或橡皮擦，然后绘制你的签名。</string>
+    <string name="draw_signature_ink_colors">笔画颜色</string>
+    <string name="draw_signature_ink_default">主色</string>
+    <string name="draw_signature_ink_blue">蓝色</string>
+    <string name="draw_signature_ink_red">红色</string>
+    <string name="draw_signature_eraser">橡皮擦</string>
+    <string name="draw_signature_clear">全部清除</string>
+    <string name="draw_signature_baseline">签名基线</string>
+    <string name="draw_signature_pad_description">签名绘制区域</string>
+    <string name="draw_signature_save">保存签名</string>
+
+    <string name="sign_document_title">签署文档</string>
+    <string name="sign_document_back_description">返回主菜单</string>
+    <string name="sign_document_change">更换</string>
+    <string name="sign_document_page">第 %1$d 页，共 %2$d 页</string>
+    <string name="sign_document_previous_page">上一页</string>
+    <string name="sign_document_next_page">下一页</string>
+    <string name="sign_document_page_description">文档第 %1$d 页</string>
+    <string name="sign_document_empty_title">选择要签署的 PDF</string>
+    <string name="sign_document_empty_message">将签名放到文档上，然后移动、旋转或调整其大小。完成后即可保存或分享。</string>
+    <string name="sign_document_pick">选择 PDF</string>
+    <string name="sign_document_drop_hint">你也可以将 PDF 拖放到此处。</string>
+    <string name="sign_document_drop_release">松开即可打开 PDF</string>
+    <string name="sign_document_hint">拖动可移动。双指缩放或使用角落的控制柄可旋转和调整大小。</string>
+    <string name="sign_document_add_signature">添加签名</string>
+    <string name="sign_document_add_new_signature">添加新签名</string>
+    <string name="sign_document_picker_title">选择签名</string>
+    <string name="sign_document_picker_empty">你还没有保存任何签名。</string>
+    <string name="sign_document_place_signature">放到页面上</string>
+    <string name="sign_document_placed_signature">已放置的签名</string>
+    <string name="sign_document_delete_placement">从页面移除签名</string>
+    <string name="sign_document_transform_handle">旋转并调整大小</string>
+    <string name="sign_document_save">保存</string>
+    <string name="sign_document_save_pdf">保存 PDF</string>
+    <string name="sign_document_share">分享</string>
+    <string name="sign_document_discard_title">要舍弃签名吗？</string>
+    <string name="sign_document_discard_message">放置在此文档上的签名尚未保存，将会丢失。</string>
+    <string name="sign_document_discard_confirm">舍弃</string>
+    <string name="sign_document_error_title">出了点问题</string>
+    <string name="sign_document_error_invalid_pdf">无法打开该 PDF。文件可能已损坏或受密码保护。</string>
+    <string name="sign_document_error_save_failed">无法保存已签署的文档。请重试或返回主菜单。</string>
+    <string name="sign_document_error_save_failed_title">无法保存</string>
+    <string name="sign_document_error_open_failed">没有可用于打开 PDF 的应用。</string>
+    <string name="sign_document_hide_tools">隐藏工具</string>
+    <string name="sign_document_show_tools">显示工具</string>
+    <string name="sign_document_zoom_in">放大</string>
+    <string name="sign_document_zoom_out">缩小</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">重置缩放</string>
+    <string name="sign_document_saving">正在保存已签署的文档…</string>
+    <string name="sign_document_saved_title">已签署的文档已保存</string>
+    <string name="sign_document_saved_message">包含你签名的文档已成功保存。</string>
+    <string name="sign_document_open_signed">打开已签署的文档</string>
+    <string name="sign_document_share_signed">分享文档</string>
+    <string name="sign_document_back_to_menu">返回主菜单</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">法律信息</string>
+    <string name="legal_info_back_description">返回主菜单</string>
+    <string name="legal_app_display_name">Firmo - 签署 PDF</string>
+    <string name="legal_about_section">关于应用</string>
+    <string name="legal_about_summary">一款无需联网即可查看和签署 PDF 文档的应用。你的文件和签名仅存储在你的设备上。</string>
+    <string name="legal_notice_section">法律声明和隐私</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">使用的库</string>
+    <string name="legal_tabs_description">法律信息栏目</string>
+    <string name="legal_tab_about">关于应用</string>
+    <string name="legal_tab_notice">声明和隐私</string>
+    <string name="legal_detail_back_description">返回法律信息</string>
+    <string name="legal_app_tagline">离线手写签名</string>
+    <string name="legal_purpose_title">用途和工作方式</string>
+    <string name="legal_purpose_body_1">%1$s 是一款可直接在设备上打开、审阅和签署 PDF 文档的应用，无需联网，也无需用户帐号。</string>
+    <string name="legal_purpose_body_2">你可以绘制签名、将其保存在本地签名库中、标记收藏以便快速找到，并在保存或分享最终 PDF 之前将签名放到文档的任意页面上。</string>
+    <string name="legal_tech_title">技术详情</string>
+    <string name="legal_tech_version">已安装版本</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">系统</string>
+    <string name="legal_tech_compatibility">兼容性</string>
+    <string name="legal_tech_storage">存储</string>
+    <string name="legal_tech_storage_value">仅限本设备</string>
+    <string name="legal_tech_last_update">最后更新</string>
+    <string name="legal_notice_1_title">1. 隐私</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. 签名的效力</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. 权限和本地文件</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. 联系与支持</string>
+    <string name="legal_notice_contact_body">如对本法律声明有疑问或遇到技术问题，请联系应用开发者。</string>
+
+    <string name="library_compose_multiplatform">跨平台用户界面</string>
+    <string name="library_kotlin">应用的编程语言</string>
+    <string name="library_kotlinx_coroutines">在不阻塞界面的情况下执行后台任务</string>
+    <string name="library_kotlinx_serialization">保存笔画和导航状态</string>
+    <string name="library_kotlinx_datetime">签名的创建日期和上次使用日期</string>
+    <string name="library_lifecycle">ViewModel 和屏幕生命周期</string>
+    <string name="library_navigation3">屏幕间导航</string>
+    <string name="library_koin">依赖注入</string>
+    <string name="library_room">本地签名数据库</string>
+    <string name="library_sqlite">应用内置的 SQLite 引擎</string>
+    <string name="library_filekit">选择、保存和分享文件</string>
+    <string name="library_compose_unstyled">可拖动的工具面板</string>
+    <string name="library_activity_compose">界面与 Android 的集成</string>
+    <string name="library_pdfbox_android">嵌入签名并保存 PDF</string>
+    <string name="library_pdfbox">渲染页面并嵌入签名</string>
+
+    <string name="coming_soon_message">即将推出</string>
+</resources>

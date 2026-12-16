@@ -1,0 +1,165 @@
+<!-- Swedish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">sv</string>
+
+    <string name="action_back">Tillbaka</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_delete">Radera</string>
+    <string name="action_close">Stäng</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Signera PDF-dokument direkt från din enhet.</string>
+    <string name="home_sign_document_title">Signera dokument</string>
+    <string name="home_sign_document_subtitle">Välj en PDF på enheten</string>
+    <string name="home_my_signatures_title">Mina signaturer</string>
+    <string name="home_my_signatures_subtitle">Visa sparade signaturer (%1$d)</string>
+    <string name="home_legal_info_description">Juridisk information och bibliotek</string>
+
+    <string name="my_signatures_title">Mina signaturer</string>
+    <string name="my_signatures_new">Ny</string>
+    <string name="my_signatures_new_description">Ny signatur</string>
+    <string name="my_signatures_hint">Tryck på en signatur för att redigera den. Håll ned för att välja flera.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d vald</item>
+        <item quantity="other">%1$d valda</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Avbryt markering</string>
+    <string name="my_signatures_favorite_selected">Lägg till eller ta bort favoriter</string>
+    <string name="my_signatures_delete_selected">Radera valda</string>
+    <string name="my_signatures_back_description">Tillbaka till huvudmenyn</string>
+    <string name="my_signatures_empty_title">Inga signaturer än</string>
+    <string name="my_signatures_empty_message">Skapa din första signatur och använd den när du signerar dokument.</string>
+    <string name="my_signatures_empty_action">Skapa signatur</string>
+
+    <string name="signature_default_name">Signatur %1$d</string>
+    <string name="signature_favorite_badge">Favorit</string>
+    <string name="signature_last_used">Senast använd: %1$s</string>
+    <string name="signature_created">Skapad: %1$s</string>
+    <string name="signature_delete_description">Radera %1$s</string>
+    <string name="signature_edit">Redigera signatur</string>
+    <string name="signature_select">Välj</string>
+    <string name="signature_deselect">Ta bort från markeringen</string>
+    <string name="signature_preview_description">Förhandsgranskning av %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Radera signaturen?</item>
+        <item quantity="other">Radera %1$d signaturer?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Signaturen raderas permanent från din enhet.</item>
+        <item quantity="other">Signaturerna raderas permanent från din enhet.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Ny signatur</string>
+    <string name="draw_signature_name_label">Signaturens namn</string>
+    <string name="draw_signature_subtitle">Välj en färg eller suddgummit och rita din signatur.</string>
+    <string name="draw_signature_ink_colors">Linjefärg</string>
+    <string name="draw_signature_ink_default">Huvudfärg</string>
+    <string name="draw_signature_ink_blue">Blå</string>
+    <string name="draw_signature_ink_red">Röd</string>
+    <string name="draw_signature_eraser">Suddgummi</string>
+    <string name="draw_signature_clear">Rensa allt</string>
+    <string name="draw_signature_baseline">Signaturens baslinje</string>
+    <string name="draw_signature_pad_description">Ritområde för signaturen</string>
+    <string name="draw_signature_save">Spara signatur</string>
+
+    <string name="sign_document_title">Signera dokument</string>
+    <string name="sign_document_back_description">Tillbaka till huvudmenyn</string>
+    <string name="sign_document_change">Byt</string>
+    <string name="sign_document_page">Sida %1$d av %2$d</string>
+    <string name="sign_document_previous_page">Föregående sida</string>
+    <string name="sign_document_next_page">Nästa sida</string>
+    <string name="sign_document_page_description">Sida %1$d i dokumentet</string>
+    <string name="sign_document_empty_title">Välj en PDF att signera</string>
+    <string name="sign_document_empty_message">Placera dina signaturer på dokumentet och flytta, rotera och ändra storlek på dem. Spara eller dela det när du är klar.</string>
+    <string name="sign_document_pick">Välj PDF</string>
+    <string name="sign_document_drop_hint">Du kan också släppa en PDF här.</string>
+    <string name="sign_document_drop_release">Släpp för att öppna PDF-filen</string>
+    <string name="sign_document_hint">Dra för att flytta. Nyp eller använd hörnhandtaget för att rotera och ändra storlek.</string>
+    <string name="sign_document_add_signature">Lägg till signatur</string>
+    <string name="sign_document_add_new_signature">Lägg till ny signatur</string>
+    <string name="sign_document_picker_title">Välj en signatur</string>
+    <string name="sign_document_picker_empty">Du har inga sparade signaturer än.</string>
+    <string name="sign_document_place_signature">Placera på sidan</string>
+    <string name="sign_document_placed_signature">Placerad signatur</string>
+    <string name="sign_document_delete_placement">Ta bort signaturen från sidan</string>
+    <string name="sign_document_transform_handle">Rotera och ändra storlek</string>
+    <string name="sign_document_save">Spara</string>
+    <string name="sign_document_save_pdf">Spara PDF</string>
+    <string name="sign_document_share">Dela</string>
+    <string name="sign_document_discard_title">Släng signaturerna?</string>
+    <string name="sign_document_discard_message">Signaturerna på det här dokumentet har inte sparats och går förlorade.</string>
+    <string name="sign_document_discard_confirm">Släng</string>
+    <string name="sign_document_error_title">Något gick fel</string>
+    <string name="sign_document_error_invalid_pdf">Det gick inte att öppna PDF-filen. Den kan vara skadad eller lösenordsskyddad.</string>
+    <string name="sign_document_error_save_failed">Det gick inte att spara det signerade dokumentet. Försök igen eller gå tillbaka till huvudmenyn.</string>
+    <string name="sign_document_error_save_failed_title">Det gick inte att spara</string>
+    <string name="sign_document_error_open_failed">Det finns ingen app som kan öppna PDF-filen.</string>
+    <string name="sign_document_hide_tools">Dölj verktyg</string>
+    <string name="sign_document_show_tools">Visa verktyg</string>
+    <string name="sign_document_zoom_in">Zooma in</string>
+    <string name="sign_document_zoom_out">Zooma ut</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Återställ zoom</string>
+    <string name="sign_document_saving">Sparar signerat dokument…</string>
+    <string name="sign_document_saved_title">Signerat dokument sparat</string>
+    <string name="sign_document_saved_message">Dokumentet med dina signaturer har sparats.</string>
+    <string name="sign_document_open_signed">Öppna signerat dokument</string>
+    <string name="sign_document_share_signed">Dela dokument</string>
+    <string name="sign_document_back_to_menu">Tillbaka till huvudmenyn</string>
+    <string name="file_size_kb">%1$s kB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Juridisk information</string>
+    <string name="legal_info_back_description">Tillbaka till huvudmenyn</string>
+    <string name="legal_app_display_name">Firmo - Signera PDF</string>
+    <string name="legal_about_section">Om appen</string>
+    <string name="legal_about_summary">App för att visa och signera PDF-dokument offline. Både dina filer och dina signaturer lagras endast på din enhet.</string>
+    <string name="legal_notice_section">Juridiskt meddelande och integritet</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Använda bibliotek</string>
+    <string name="legal_tabs_description">Avsnitt i den juridiska informationen</string>
+    <string name="legal_tab_about">Om appen</string>
+    <string name="legal_tab_notice">Meddelande och integritet</string>
+    <string name="legal_detail_back_description">Tillbaka till Juridisk information</string>
+    <string name="legal_app_tagline">Handskriven signatur, offline</string>
+    <string name="legal_purpose_title">Syfte och funktion</string>
+    <string name="legal_purpose_body_1">%1$s är en app för att öppna, granska och signera PDF-dokument direkt på din enhet, utan internetanslutning eller användarkonton.</string>
+    <string name="legal_purpose_body_2">Du kan rita dina signaturer, spara dem i ditt lokala bibliotek, markera favoriter för att snabbt hitta dem och placera dem på valfri sida i dokumentet innan du sparar eller delar den färdiga PDF-filen.</string>
+    <string name="legal_tech_title">Teknisk information</string>
+    <string name="legal_tech_version">Installerad version</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">System</string>
+    <string name="legal_tech_compatibility">Kompatibilitet</string>
+    <string name="legal_tech_storage">Lagring</string>
+    <string name="legal_tech_storage_value">Endast på enheten</string>
+    <string name="legal_tech_last_update">Senast uppdaterad</string>
+    <string name="legal_notice_1_title">1. Integritet</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Signaturens giltighet</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Behörigheter och lokala filer</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kontakt och support</string>
+    <string name="legal_notice_contact_body">Kontakta appens utvecklare om du har frågor om detta juridiska meddelande eller tekniska problem.</string>
+
+    <string name="library_compose_multiplatform">Plattformsoberoende användargränssnitt</string>
+    <string name="library_kotlin">Appens programmeringsspråk</string>
+    <string name="library_kotlinx_coroutines">Bakgrundsuppgifter utan att blockera gränssnittet</string>
+    <string name="library_kotlinx_serialization">Sparande av linjer och navigeringsläge</string>
+    <string name="library_kotlinx_datetime">Datum för när signaturer skapades och senast användes</string>
+    <string name="library_lifecycle">ViewModels och skärmarnas livscykel</string>
+    <string name="library_navigation3">Navigering mellan skärmar</string>
+    <string name="library_koin">Beroendeinjektion</string>
+    <string name="library_room">Lokal databas med signaturer</string>
+    <string name="library_sqlite">SQLite-motor som ingår i appen</string>
+    <string name="library_filekit">Välja, spara och dela filer</string>
+    <string name="library_compose_unstyled">Utdragbara verktygspaneler</string>
+    <string name="library_activity_compose">Integrering av gränssnittet med Android</string>
+    <string name="library_pdfbox_android">Infogning av signaturer och sparande av PDF-filen</string>
+    <string name="library_pdfbox">Rendering av sidor och infogning av signaturer</string>
+
+    <string name="coming_soon_message">Kommer snart</string>
+</resources>

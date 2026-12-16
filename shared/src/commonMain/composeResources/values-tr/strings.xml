@@ -1,0 +1,166 @@
+<!-- Turkish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text.
+     Turkish writes the percent sign before the number (%50). -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">tr</string>
+
+    <string name="action_back">Geri</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_ok">Tamam</string>
+
+    <string name="home_tagline">PDF belgelerini cihazınızdan anında imzalayın.</string>
+    <string name="home_sign_document_title">Belge imzala</string>
+    <string name="home_sign_document_subtitle">Cihazdan bir PDF seçin</string>
+    <string name="home_my_signatures_title">İmzalarım</string>
+    <string name="home_my_signatures_subtitle">Kayıtlı imzaları görüntüle (%1$d)</string>
+    <string name="home_legal_info_description">Yasal bilgiler ve kütüphaneler</string>
+
+    <string name="my_signatures_title">İmzalarım</string>
+    <string name="my_signatures_new">Yeni</string>
+    <string name="my_signatures_new_description">Yeni imza</string>
+    <string name="my_signatures_hint">Düzenlemek için bir imzaya dokunun. Birden fazla seçmek için basılı tutun.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d seçildi</item>
+        <item quantity="other">%1$d seçildi</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Seçimi iptal et</string>
+    <string name="my_signatures_favorite_selected">Favorilere ekle veya favorilerden kaldır</string>
+    <string name="my_signatures_delete_selected">Seçilenleri sil</string>
+    <string name="my_signatures_back_description">Ana menüye dön</string>
+    <string name="my_signatures_empty_title">Henüz imzanız yok</string>
+    <string name="my_signatures_empty_message">Belge imzalarken kullanmak için ilk imzanızı oluşturun.</string>
+    <string name="my_signatures_empty_action">İmza oluştur</string>
+
+    <string name="signature_default_name">İmza %1$d</string>
+    <string name="signature_favorite_badge">Favori</string>
+    <string name="signature_last_used">Son kullanım: %1$s</string>
+    <string name="signature_created">Oluşturulma: %1$s</string>
+    <string name="signature_delete_description">Sil: %1$s</string>
+    <string name="signature_edit">İmzayı düzenle</string>
+    <string name="signature_select">Seç</string>
+    <string name="signature_deselect">Seçimden kaldır</string>
+    <string name="signature_preview_description">%1$s önizlemesi</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">İmza silinsin mi?</item>
+        <item quantity="other">%1$d imza silinsin mi?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Bu imza cihazınızdan kalıcı olarak silinecek.</item>
+        <item quantity="other">Bu imzalar cihazınızdan kalıcı olarak silinecek.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Yeni imza</string>
+    <string name="draw_signature_name_label">İmza adı</string>
+    <string name="draw_signature_subtitle">Bir renk veya silgi seçip imzanızı çizin.</string>
+    <string name="draw_signature_ink_colors">Çizgi rengi</string>
+    <string name="draw_signature_ink_default">Ana renk</string>
+    <string name="draw_signature_ink_blue">Mavi</string>
+    <string name="draw_signature_ink_red">Kırmızı</string>
+    <string name="draw_signature_eraser">Silgi</string>
+    <string name="draw_signature_clear">Tümünü temizle</string>
+    <string name="draw_signature_baseline">İmza taban çizgisi</string>
+    <string name="draw_signature_pad_description">İmza çizim alanı</string>
+    <string name="draw_signature_save">İmzayı kaydet</string>
+
+    <string name="sign_document_title">Belge imzala</string>
+    <string name="sign_document_back_description">Ana menüye dön</string>
+    <string name="sign_document_change">Değiştir</string>
+    <string name="sign_document_page">Sayfa %1$d / %2$d</string>
+    <string name="sign_document_previous_page">Önceki sayfa</string>
+    <string name="sign_document_next_page">Sonraki sayfa</string>
+    <string name="sign_document_page_description">Belgenin %1$d. sayfası</string>
+    <string name="sign_document_empty_title">İmzalamak için bir PDF seçin</string>
+    <string name="sign_document_empty_message">İmzalarınızı belgeye yerleştirin; ardından taşıyın, döndürün ve boyutlarını değiştirin. İşiniz bitince kaydedin veya paylaşın.</string>
+    <string name="sign_document_pick">PDF seç</string>
+    <string name="sign_document_drop_hint">Bir PDF’yi buraya da bırakabilirsiniz.</string>
+    <string name="sign_document_drop_release">PDF’yi açmak için bırakın</string>
+    <string name="sign_document_hint">Taşımak için sürükleyin. Döndürmek ve boyutlandırmak için iki parmakla sıkıştırın veya köşe tutamacını kullanın.</string>
+    <string name="sign_document_add_signature">İmza ekle</string>
+    <string name="sign_document_add_new_signature">Yeni imza ekle</string>
+    <string name="sign_document_picker_title">Bir imza seçin</string>
+    <string name="sign_document_picker_empty">Henüz kayıtlı imzanız yok.</string>
+    <string name="sign_document_place_signature">Sayfaya yerleştir</string>
+    <string name="sign_document_placed_signature">Yerleştirilen imza</string>
+    <string name="sign_document_delete_placement">İmzayı sayfadan kaldır</string>
+    <string name="sign_document_transform_handle">Döndür ve boyutlandır</string>
+    <string name="sign_document_save">Kaydet</string>
+    <string name="sign_document_save_pdf">PDF’yi kaydet</string>
+    <string name="sign_document_share">Paylaş</string>
+    <string name="sign_document_discard_title">İmzalar silinsin mi?</string>
+    <string name="sign_document_discard_message">Bu belgeye yerleştirilen imzalar kaydedilmedi ve kaybolacak.</string>
+    <string name="sign_document_discard_confirm">Vazgeç</string>
+    <string name="sign_document_error_title">Bir sorun oluştu</string>
+    <string name="sign_document_error_invalid_pdf">PDF açılamadı. Dosya bozuk veya parola korumalı olabilir.</string>
+    <string name="sign_document_error_save_failed">İmzalı belge kaydedilemedi. Tekrar deneyin veya ana menüye dönün.</string>
+    <string name="sign_document_error_save_failed_title">Kaydedilemedi</string>
+    <string name="sign_document_error_open_failed">PDF’yi açabilecek bir uygulama yok.</string>
+    <string name="sign_document_hide_tools">Araçları gizle</string>
+    <string name="sign_document_show_tools">Araçları göster</string>
+    <string name="sign_document_zoom_in">Yakınlaştır</string>
+    <string name="sign_document_zoom_out">Uzaklaştır</string>
+    <string name="sign_document_zoom_level">%%1$d</string>
+    <string name="sign_document_zoom_reset">Yakınlaştırmayı sıfırla</string>
+    <string name="sign_document_saving">İmzalı belge kaydediliyor…</string>
+    <string name="sign_document_saved_title">İmzalı belge kaydedildi</string>
+    <string name="sign_document_saved_message">İmzalarınızı içeren belge başarıyla kaydedildi.</string>
+    <string name="sign_document_open_signed">İmzalı belgeyi aç</string>
+    <string name="sign_document_share_signed">Belgeyi paylaş</string>
+    <string name="sign_document_back_to_menu">Ana menüye dön</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Yasal bilgiler</string>
+    <string name="legal_info_back_description">Ana menüye dön</string>
+    <string name="legal_app_display_name">Firmo - PDF İmzala</string>
+    <string name="legal_about_section">Uygulama hakkında</string>
+    <string name="legal_about_summary">PDF belgelerini çevrimdışı görüntülemek ve imzalamak için bir uygulama. Hem dosyalarınız hem de imzalarınız yalnızca cihazınızda saklanır.</string>
+    <string name="legal_notice_section">Yasal uyarı ve gizlilik</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Kullanılan kütüphaneler</string>
+    <string name="legal_tabs_description">Yasal bilgi bölümleri</string>
+    <string name="legal_tab_about">Uygulama hakkında</string>
+    <string name="legal_tab_notice">Uyarı ve gizlilik</string>
+    <string name="legal_detail_back_description">Yasal bilgilere dön</string>
+    <string name="legal_app_tagline">Çevrimdışı el yazısı imza</string>
+    <string name="legal_purpose_title">Amaç ve işleyiş</string>
+    <string name="legal_purpose_body_1">%1$s, PDF belgelerini internet bağlantısı veya kullanıcı hesabı gerekmeden doğrudan cihazınızda açmanızı, incelemenizi ve imzalamanızı sağlayan bir uygulamadır.</string>
+    <string name="legal_purpose_body_2">İmzalarınızı çizebilir, yerel kitaplığınıza kaydedebilir, anında bulmak için favorilerinizi işaretleyebilir ve son PDF’yi kaydetmeden veya paylaşmadan önce belgenin herhangi bir sayfasına yerleştirebilirsiniz.</string>
+    <string name="legal_tech_title">Teknik ayrıntılar</string>
+    <string name="legal_tech_version">Yüklü sürüm</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistem</string>
+    <string name="legal_tech_compatibility">Uyumluluk</string>
+    <string name="legal_tech_storage">Depolama</string>
+    <string name="legal_tech_storage_value">Yalnızca cihazda</string>
+    <string name="legal_tech_last_update">Son güncelleme</string>
+    <string name="legal_notice_1_title">1. Gizlilik</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. İmzanın geçerliliği</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. İzinler ve yerel dosyalar</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. İletişim ve destek</string>
+    <string name="legal_notice_contact_body">Bu yasal uyarıyla ilgili sorularınız veya teknik sorunlarınız için uygulamanın geliştiricisiyle iletişime geçin.</string>
+
+    <string name="library_compose_multiplatform">Çok platformlu kullanıcı arayüzü</string>
+    <string name="library_kotlin">Uygulamanın programlama dili</string>
+    <string name="library_kotlinx_coroutines">Arayüzü engellemeden arka plan görevleri</string>
+    <string name="library_kotlinx_serialization">Çizgilerin ve gezinme durumunun kaydedilmesi</string>
+    <string name="library_kotlinx_datetime">İmzaların oluşturulma ve son kullanım tarihleri</string>
+    <string name="library_lifecycle">ViewModel’ler ve ekranların yaşam döngüsü</string>
+    <string name="library_navigation3">Ekranlar arası gezinme</string>
+    <string name="library_koin">Bağımlılık enjeksiyonu</string>
+    <string name="library_room">Yerel imza veritabanı</string>
+    <string name="library_sqlite">Uygulamaya dahil SQLite motoru</string>
+    <string name="library_filekit">Dosya seçme, kaydetme ve paylaşma</string>
+    <string name="library_compose_unstyled">Kaydırılabilir araç panelleri</string>
+    <string name="library_activity_compose">Arayüzün Android ile entegrasyonu</string>
+    <string name="library_pdfbox_android">İmzaların eklenmesi ve PDF’nin kaydedilmesi</string>
+    <string name="library_pdfbox">Sayfaların işlenmesi ve imzaların eklenmesi</string>
+
+    <string name="coming_soon_message">Çok yakında</string>
+</resources>

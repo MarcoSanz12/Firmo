@@ -1,0 +1,163 @@
+<!-- Indonesian. values-in must stay an identical copy: Android still reports Indonesian as "in".
+     Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">id</string>
+
+    <string name="action_back">Kembali</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_ok">Oke</string>
+
+    <string name="home_tagline">Tanda tangani dokumen PDF secara instan dari perangkat Anda.</string>
+    <string name="home_sign_document_title">Tanda tangani dokumen</string>
+    <string name="home_sign_document_subtitle">Pilih PDF dari perangkat</string>
+    <string name="home_my_signatures_title">Tanda tangan saya</string>
+    <string name="home_my_signatures_subtitle">Lihat tanda tangan tersimpan (%1$d)</string>
+    <string name="home_legal_info_description">Informasi hukum dan pustaka</string>
+
+    <string name="my_signatures_title">Tanda tangan saya</string>
+    <string name="my_signatures_new">Baru</string>
+    <string name="my_signatures_new_description">Tanda tangan baru</string>
+    <string name="my_signatures_hint">Ketuk tanda tangan untuk mengeditnya. Tekan lama untuk memilih beberapa.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="other">%1$d dipilih</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Batalkan pilihan</string>
+    <string name="my_signatures_favorite_selected">Tambahkan ke atau hapus dari favorit</string>
+    <string name="my_signatures_delete_selected">Hapus yang dipilih</string>
+    <string name="my_signatures_back_description">Kembali ke menu utama</string>
+    <string name="my_signatures_empty_title">Belum ada tanda tangan</string>
+    <string name="my_signatures_empty_message">Buat tanda tangan pertama Anda untuk digunakan saat menandatangani dokumen.</string>
+    <string name="my_signatures_empty_action">Buat tanda tangan</string>
+
+    <string name="signature_default_name">Tanda tangan %1$d</string>
+    <string name="signature_favorite_badge">Favorit</string>
+    <string name="signature_last_used">Terakhir digunakan: %1$s</string>
+    <string name="signature_created">Dibuat: %1$s</string>
+    <string name="signature_delete_description">Hapus %1$s</string>
+    <string name="signature_edit">Edit tanda tangan</string>
+    <string name="signature_select">Pilih</string>
+    <string name="signature_deselect">Hapus dari pilihan</string>
+    <string name="signature_preview_description">Pratinjau %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="other">Hapus %1$d tanda tangan?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="other">Tanda tangan yang dipilih akan dihapus secara permanen dari perangkat Anda.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Tanda tangan baru</string>
+    <string name="draw_signature_name_label">Nama tanda tangan</string>
+    <string name="draw_signature_subtitle">Pilih warna atau penghapus, lalu gambar tanda tangan Anda.</string>
+    <string name="draw_signature_ink_colors">Warna garis</string>
+    <string name="draw_signature_ink_default">Warna utama</string>
+    <string name="draw_signature_ink_blue">Biru</string>
+    <string name="draw_signature_ink_red">Merah</string>
+    <string name="draw_signature_eraser">Penghapus</string>
+    <string name="draw_signature_clear">Hapus semua</string>
+    <string name="draw_signature_baseline">Garis dasar tanda tangan</string>
+    <string name="draw_signature_pad_description">Area menggambar tanda tangan</string>
+    <string name="draw_signature_save">Simpan tanda tangan</string>
+
+    <string name="sign_document_title">Tanda tangani dokumen</string>
+    <string name="sign_document_back_description">Kembali ke menu utama</string>
+    <string name="sign_document_change">Ganti</string>
+    <string name="sign_document_page">Halaman %1$d dari %2$d</string>
+    <string name="sign_document_previous_page">Halaman sebelumnya</string>
+    <string name="sign_document_next_page">Halaman berikutnya</string>
+    <string name="sign_document_page_description">Halaman %1$d dokumen</string>
+    <string name="sign_document_empty_title">Pilih PDF untuk ditandatangani</string>
+    <string name="sign_document_empty_message">Tempatkan tanda tangan Anda di dokumen, lalu pindahkan, putar, dan ubah ukurannya. Setelah selesai, simpan atau bagikan.</string>
+    <string name="sign_document_pick">Pilih PDF</string>
+    <string name="sign_document_drop_hint">Anda juga dapat meletakkan PDF di sini.</string>
+    <string name="sign_document_drop_release">Lepaskan untuk membuka PDF</string>
+    <string name="sign_document_hint">Seret untuk memindahkan. Cubit atau gunakan pegangan sudut untuk memutar dan mengubah ukuran.</string>
+    <string name="sign_document_add_signature">Tambahkan tanda tangan</string>
+    <string name="sign_document_add_new_signature">Tambahkan tanda tangan baru</string>
+    <string name="sign_document_picker_title">Pilih tanda tangan</string>
+    <string name="sign_document_picker_empty">Anda belum memiliki tanda tangan tersimpan.</string>
+    <string name="sign_document_place_signature">Tempatkan di halaman</string>
+    <string name="sign_document_placed_signature">Tanda tangan yang ditempatkan</string>
+    <string name="sign_document_delete_placement">Hapus tanda tangan dari halaman</string>
+    <string name="sign_document_transform_handle">Putar dan ubah ukuran</string>
+    <string name="sign_document_save">Simpan</string>
+    <string name="sign_document_save_pdf">Simpan PDF</string>
+    <string name="sign_document_share">Bagikan</string>
+    <string name="sign_document_discard_title">Buang tanda tangan?</string>
+    <string name="sign_document_discard_message">Tanda tangan yang ditempatkan di dokumen ini belum disimpan dan akan hilang.</string>
+    <string name="sign_document_discard_confirm">Buang</string>
+    <string name="sign_document_error_title">Terjadi masalah</string>
+    <string name="sign_document_error_invalid_pdf">PDF tidak dapat dibuka. File mungkin rusak atau dilindungi sandi.</string>
+    <string name="sign_document_error_save_failed">Dokumen yang ditandatangani tidak dapat disimpan. Coba lagi atau kembali ke menu utama.</string>
+    <string name="sign_document_error_save_failed_title">Tidak dapat menyimpan</string>
+    <string name="sign_document_error_open_failed">Tidak ada aplikasi yang dapat membuka PDF.</string>
+    <string name="sign_document_hide_tools">Sembunyikan alat</string>
+    <string name="sign_document_show_tools">Tampilkan alat</string>
+    <string name="sign_document_zoom_in">Perbesar</string>
+    <string name="sign_document_zoom_out">Perkecil</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Reset zoom</string>
+    <string name="sign_document_saving">Menyimpan dokumen yang ditandatangani…</string>
+    <string name="sign_document_saved_title">Dokumen yang ditandatangani telah disimpan</string>
+    <string name="sign_document_saved_message">Dokumen berisi tanda tangan Anda berhasil disimpan.</string>
+    <string name="sign_document_open_signed">Buka dokumen yang ditandatangani</string>
+    <string name="sign_document_share_signed">Bagikan dokumen</string>
+    <string name="sign_document_back_to_menu">Kembali ke menu utama</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Informasi hukum</string>
+    <string name="legal_info_back_description">Kembali ke menu utama</string>
+    <string name="legal_app_display_name">Firmo - Tanda Tangan PDF</string>
+    <string name="legal_about_section">Tentang aplikasi</string>
+    <string name="legal_about_summary">Aplikasi untuk melihat dan menandatangani dokumen PDF secara offline. File dan tanda tangan Anda hanya disimpan di perangkat Anda.</string>
+    <string name="legal_notice_section">Pemberitahuan hukum dan privasi</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Pustaka yang digunakan</string>
+    <string name="legal_tabs_description">Bagian informasi hukum</string>
+    <string name="legal_tab_about">Tentang aplikasi</string>
+    <string name="legal_tab_notice">Pemberitahuan dan privasi</string>
+    <string name="legal_detail_back_description">Kembali ke Informasi hukum</string>
+    <string name="legal_app_tagline">Tanda tangan tulisan tangan secara offline</string>
+    <string name="legal_purpose_title">Tujuan dan cara kerja</string>
+    <string name="legal_purpose_body_1">%1$s adalah aplikasi untuk membuka, meninjau, dan menandatangani dokumen PDF langsung dari perangkat Anda, tanpa koneksi internet maupun akun pengguna.</string>
+    <string name="legal_purpose_body_2">Anda dapat menggambar tanda tangan, menyimpannya di pustaka lokal, menandai favorit agar cepat ditemukan, lalu menempatkannya di halaman mana pun dalam dokumen sebelum menyimpan atau membagikan PDF akhir.</string>
+    <string name="legal_tech_title">Detail teknis</string>
+    <string name="legal_tech_version">Versi terpasang</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistem</string>
+    <string name="legal_tech_compatibility">Kompatibilitas</string>
+    <string name="legal_tech_storage">Penyimpanan</string>
+    <string name="legal_tech_storage_value">Hanya di perangkat</string>
+    <string name="legal_tech_last_update">Pembaruan terakhir</string>
+    <string name="legal_notice_1_title">1. Privasi</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Keabsahan tanda tangan</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Izin dan file lokal</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kontak dan dukungan</string>
+    <string name="legal_notice_contact_body">Untuk pertanyaan tentang pemberitahuan hukum ini atau masalah teknis, hubungi pengembang aplikasi.</string>
+
+    <string name="library_compose_multiplatform">Antarmuka pengguna lintas platform</string>
+    <string name="library_kotlin">Bahasa pemrograman aplikasi</string>
+    <string name="library_kotlinx_coroutines">Tugas latar belakang tanpa memblokir antarmuka</string>
+    <string name="library_kotlinx_serialization">Menyimpan goresan dan status navigasi</string>
+    <string name="library_kotlinx_datetime">Tanggal pembuatan dan penggunaan terakhir tanda tangan</string>
+    <string name="library_lifecycle">ViewModel dan siklus hidup layar</string>
+    <string name="library_navigation3">Navigasi antarlayar</string>
+    <string name="library_koin">Injeksi dependensi</string>
+    <string name="library_room">Database lokal tanda tangan</string>
+    <string name="library_sqlite">Mesin SQLite yang disertakan dalam aplikasi</string>
+    <string name="library_filekit">Memilih, menyimpan, dan membagikan file</string>
+    <string name="library_compose_unstyled">Panel alat yang dapat digeser</string>
+    <string name="library_activity_compose">Integrasi antarmuka dengan Android</string>
+    <string name="library_pdfbox_android">Menyematkan tanda tangan dan menyimpan PDF</string>
+    <string name="library_pdfbox">Merender halaman dan menyematkan tanda tangan</string>
+
+    <string name="coming_soon_message">Segera hadir</string>
+</resources>

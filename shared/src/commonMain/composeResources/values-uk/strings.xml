@@ -1,0 +1,171 @@
+<!-- Ukrainian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">uk</string>
+
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_delete">Видалити</string>
+    <string name="action_close">Закрити</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Підписуйте PDF-документи миттєво на своєму пристрої.</string>
+    <string name="home_sign_document_title">Підписати документ</string>
+    <string name="home_sign_document_subtitle">Виберіть PDF на пристрої</string>
+    <string name="home_my_signatures_title">Мої підписи</string>
+    <string name="home_my_signatures_subtitle">Збережені підписи (%1$d)</string>
+    <string name="home_legal_info_description">Правова інформація та бібліотеки</string>
+
+    <string name="my_signatures_title">Мої підписи</string>
+    <string name="my_signatures_new">Новий</string>
+    <string name="my_signatures_new_description">Новий підпис</string>
+    <string name="my_signatures_hint">Натисніть підпис, щоб змінити його. Утримуйте, щоб вибрати кілька.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">Вибрано: %1$d</item>
+        <item quantity="few">Вибрано: %1$d</item>
+        <item quantity="many">Вибрано: %1$d</item>
+        <item quantity="other">Вибрано: %1$d</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Скасувати вибір</string>
+    <string name="my_signatures_favorite_selected">Додати до вибраного або вилучити</string>
+    <string name="my_signatures_delete_selected">Видалити вибрані</string>
+    <string name="my_signatures_back_description">Повернутися до головного меню</string>
+    <string name="my_signatures_empty_title">Підписів ще немає</string>
+    <string name="my_signatures_empty_message">Створіть свій перший підпис, щоб використовувати його під час підписання документів.</string>
+    <string name="my_signatures_empty_action">Створити підпис</string>
+
+    <string name="signature_default_name">Підпис %1$d</string>
+    <string name="signature_favorite_badge">Вибране</string>
+    <string name="signature_last_used">Останнє використання: %1$s</string>
+    <string name="signature_created">Створено: %1$s</string>
+    <string name="signature_delete_description">Видалити «%1$s»</string>
+    <string name="signature_edit">Змінити підпис</string>
+    <string name="signature_select">Вибрати</string>
+    <string name="signature_deselect">Вилучити з вибору</string>
+    <string name="signature_preview_description">Попередній перегляд: %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Видалити %1$d підпис?</item>
+        <item quantity="few">Видалити %1$d підписи?</item>
+        <item quantity="many">Видалити %1$d підписів?</item>
+        <item quantity="other">Видалити %1$d підпису?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Підпис буде остаточно видалено з пристрою.</item>
+        <item quantity="few">Підписи буде остаточно видалено з пристрою.</item>
+        <item quantity="many">Підписи буде остаточно видалено з пристрою.</item>
+        <item quantity="other">Підписи буде остаточно видалено з пристрою.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Новий підпис</string>
+    <string name="draw_signature_name_label">Назва підпису</string>
+    <string name="draw_signature_subtitle">Виберіть колір або гумку й намалюйте свій підпис.</string>
+    <string name="draw_signature_ink_colors">Колір лінії</string>
+    <string name="draw_signature_ink_default">Основний колір</string>
+    <string name="draw_signature_ink_blue">Синій</string>
+    <string name="draw_signature_ink_red">Червоний</string>
+    <string name="draw_signature_eraser">Гумка</string>
+    <string name="draw_signature_clear">Очистити все</string>
+    <string name="draw_signature_baseline">Базова лінія підпису</string>
+    <string name="draw_signature_pad_description">Область для малювання підпису</string>
+    <string name="draw_signature_save">Зберегти підпис</string>
+
+    <string name="sign_document_title">Підписати документ</string>
+    <string name="sign_document_back_description">Повернутися до головного меню</string>
+    <string name="sign_document_change">Змінити</string>
+    <string name="sign_document_page">Сторінка %1$d з %2$d</string>
+    <string name="sign_document_previous_page">Попередня сторінка</string>
+    <string name="sign_document_next_page">Наступна сторінка</string>
+    <string name="sign_document_page_description">Сторінка %1$d документа</string>
+    <string name="sign_document_empty_title">Виберіть PDF для підпису</string>
+    <string name="sign_document_empty_message">Розмістіть підписи в документі, а потім переміщуйте, обертайте та змінюйте їхній розмір. Після цього збережіть документ або поділіться ним.</string>
+    <string name="sign_document_pick">Вибрати PDF</string>
+    <string name="sign_document_drop_hint">Також можна перетягнути PDF сюди.</string>
+    <string name="sign_document_drop_release">Відпустіть, щоб відкрити PDF</string>
+    <string name="sign_document_hint">Перетягніть, щоб перемістити. Зведіть пальці або скористайтеся кутовим маркером, щоб обернути та змінити розмір.</string>
+    <string name="sign_document_add_signature">Додати підпис</string>
+    <string name="sign_document_add_new_signature">Додати новий підпис</string>
+    <string name="sign_document_picker_title">Виберіть підпис</string>
+    <string name="sign_document_picker_empty">У вас ще немає збережених підписів.</string>
+    <string name="sign_document_place_signature">Розмістити на сторінці</string>
+    <string name="sign_document_placed_signature">Розміщений підпис</string>
+    <string name="sign_document_delete_placement">Прибрати підпис зі сторінки</string>
+    <string name="sign_document_transform_handle">Обернути та змінити розмір</string>
+    <string name="sign_document_save">Зберегти</string>
+    <string name="sign_document_save_pdf">Зберегти PDF</string>
+    <string name="sign_document_share">Поділитися</string>
+    <string name="sign_document_discard_title">Відхилити підписи?</string>
+    <string name="sign_document_discard_message">Підписи, розміщені в цьому документі, не збережено, і їх буде втрачено.</string>
+    <string name="sign_document_discard_confirm">Відхилити</string>
+    <string name="sign_document_error_title">Щось пішло не так</string>
+    <string name="sign_document_error_invalid_pdf">Не вдалося відкрити PDF. Можливо, файл пошкоджено або захищено паролем.</string>
+    <string name="sign_document_error_save_failed">Не вдалося зберегти підписаний документ. Спробуйте ще раз або поверніться до головного меню.</string>
+    <string name="sign_document_error_save_failed_title">Не вдалося зберегти</string>
+    <string name="sign_document_error_open_failed">Немає додатка, який може відкрити PDF.</string>
+    <string name="sign_document_hide_tools">Сховати інструменти</string>
+    <string name="sign_document_show_tools">Показати інструменти</string>
+    <string name="sign_document_zoom_in">Збільшити</string>
+    <string name="sign_document_zoom_out">Зменшити</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Скинути масштаб</string>
+    <string name="sign_document_saving">Збереження підписаного документа…</string>
+    <string name="sign_document_saved_title">Підписаний документ збережено</string>
+    <string name="sign_document_saved_message">Документ із вашими підписами збережено.</string>
+    <string name="sign_document_open_signed">Відкрити підписаний документ</string>
+    <string name="sign_document_share_signed">Поділитися документом</string>
+    <string name="sign_document_back_to_menu">Повернутися до головного меню</string>
+    <string name="file_size_kb">%1$s КБ</string>
+    <string name="file_size_mb">%1$s МБ</string>
+
+    <string name="legal_info_title">Правова інформація</string>
+    <string name="legal_info_back_description">Повернутися до головного меню</string>
+    <string name="legal_app_display_name">Firmo - Підпис PDF</string>
+    <string name="legal_about_section">Про додаток</string>
+    <string name="legal_about_summary">Додаток для перегляду й підписання PDF-документів без підключення до інтернету. Ваші файли та підписи зберігаються лише на вашому пристрої.</string>
+    <string name="legal_notice_section">Правове повідомлення та конфіденційність</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Використані бібліотеки</string>
+    <string name="legal_tabs_description">Розділи правової інформації</string>
+    <string name="legal_tab_about">Про додаток</string>
+    <string name="legal_tab_notice">Повідомлення та конфіденційність</string>
+    <string name="legal_detail_back_description">Повернутися до правової інформації</string>
+    <string name="legal_app_tagline">Рукописний підпис без інтернету</string>
+    <string name="legal_purpose_title">Призначення та принцип роботи</string>
+    <string name="legal_purpose_body_1">%1$s — додаток, що дає змогу відкривати, переглядати й підписувати PDF-документи безпосередньо на пристрої, без підключення до інтернету та облікових записів.</string>
+    <string name="legal_purpose_body_2">Ви можете малювати підписи, зберігати їх у локальній бібліотеці, позначати вибрані, щоб швидко їх знаходити, і розміщувати на будь-якій сторінці документа, перш ніж зберегти готовий PDF або поділитися ним.</string>
+    <string name="legal_tech_title">Технічні відомості</string>
+    <string name="legal_tech_version">Установлена версія</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Система</string>
+    <string name="legal_tech_compatibility">Сумісність</string>
+    <string name="legal_tech_storage">Зберігання</string>
+    <string name="legal_tech_storage_value">Лише на пристрої</string>
+    <string name="legal_tech_last_update">Останнє оновлення</string>
+    <string name="legal_notice_1_title">1. Конфіденційність</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Дійсність підпису</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Дозволи та локальні файли</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Контакти та підтримка</string>
+    <string name="legal_notice_contact_body">З питаннями щодо цього правового повідомлення або технічними проблемами звертайтеся до розробника додатка.</string>
+
+    <string name="library_compose_multiplatform">Кросплатформний інтерфейс користувача</string>
+    <string name="library_kotlin">Мова програмування додатка</string>
+    <string name="library_kotlinx_coroutines">Фонові завдання без блокування інтерфейсу</string>
+    <string name="library_kotlinx_serialization">Збереження штрихів і стану навігації</string>
+    <string name="library_kotlinx_datetime">Дати створення та останнього використання підписів</string>
+    <string name="library_lifecycle">ViewModel і життєвий цикл екранів</string>
+    <string name="library_navigation3">Навігація між екранами</string>
+    <string name="library_koin">Впровадження залежностей</string>
+    <string name="library_room">Локальна база даних підписів</string>
+    <string name="library_sqlite">Вбудований у додаток рушій SQLite</string>
+    <string name="library_filekit">Вибір, збереження та надсилання файлів</string>
+    <string name="library_compose_unstyled">Висувні панелі інструментів</string>
+    <string name="library_activity_compose">Інтеграція інтерфейсу з Android</string>
+    <string name="library_pdfbox_android">Вбудовування підписів і збереження PDF</string>
+    <string name="library_pdfbox">Відтворення сторінок і вбудовування підписів</string>
+
+    <string name="coming_soon_message">Незабаром</string>
+</resources>

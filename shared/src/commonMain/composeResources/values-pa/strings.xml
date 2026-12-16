@@ -1,0 +1,166 @@
+<!-- Punjabi in Gurmukhi script (India). Same keys as values/strings.xml; the legal notice bodies
+     stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">pa</string>
+
+    <string name="action_back">ਵਾਪਸ ਜਾਓ</string>
+    <string name="action_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="action_delete">ਮਿਟਾਓ</string>
+    <string name="action_close">ਬੰਦ ਕਰੋ</string>
+    <string name="action_ok">ਠੀਕ ਹੈ</string>
+
+    <string name="home_tagline">ਆਪਣੇ ਡੀਵਾਈਸ ਤੋਂ PDF ਦਸਤਾਵੇਜ਼ਾਂ ’ਤੇ ਤੁਰੰਤ ਦਸਤਖਤ ਕਰੋ।</string>
+    <string name="home_sign_document_title">ਦਸਤਾਵੇਜ਼ ’ਤੇ ਦਸਤਖਤ ਕਰੋ</string>
+    <string name="home_sign_document_subtitle">ਡੀਵਾਈਸ ਤੋਂ ਕੋਈ PDF ਚੁਣੋ</string>
+    <string name="home_my_signatures_title">ਮੇਰੇ ਦਸਤਖਤ</string>
+    <string name="home_my_signatures_subtitle">ਰੱਖਿਅਤ ਕੀਤੇ ਦਸਤਖਤ ਦੇਖੋ (%1$d)</string>
+    <string name="home_legal_info_description">ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀਆਂ</string>
+
+    <string name="my_signatures_title">ਮੇਰੇ ਦਸਤਖਤ</string>
+    <string name="my_signatures_new">ਨਵਾਂ</string>
+    <string name="my_signatures_new_description">ਨਵਾਂ ਦਸਤਖਤ</string>
+    <string name="my_signatures_hint">ਕਿਸੇ ਦਸਤਖਤ ਨੂੰ ਸੰਪਾਦਿਤ ਕਰਨ ਲਈ ਉਸ ’ਤੇ ਟੈਪ ਕਰੋ। ਕਈ ਚੁਣਨ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ।</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d ਚੁਣਿਆ ਗਿਆ</item>
+        <item quantity="other">%1$d ਚੁਣੇ ਗਏ</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">ਚੋਣ ਰੱਦ ਕਰੋ</string>
+    <string name="my_signatures_favorite_selected">ਮਨਪਸੰਦ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ ਜਾਂ ਹਟਾਓ</string>
+    <string name="my_signatures_delete_selected">ਚੁਣੇ ਗਏ ਮਿਟਾਓ</string>
+    <string name="my_signatures_back_description">ਮੁੱਖ ਮੀਨੂ ’ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="my_signatures_empty_title">ਹਾਲੇ ਕੋਈ ਦਸਤਖਤ ਨਹੀਂ ਹੈ</string>
+    <string name="my_signatures_empty_message">ਦਸਤਾਵੇਜ਼ਾਂ ’ਤੇ ਦਸਤਖਤ ਕਰਦੇ ਸਮੇਂ ਵਰਤਣ ਲਈ ਆਪਣਾ ਪਹਿਲਾ ਦਸਤਖਤ ਬਣਾਓ।</string>
+    <string name="my_signatures_empty_action">ਦਸਤਖਤ ਬਣਾਓ</string>
+
+    <string name="signature_default_name">ਦਸਤਖਤ %1$d</string>
+    <string name="signature_favorite_badge">ਮਨਪਸੰਦ</string>
+    <string name="signature_last_used">ਆਖਰੀ ਵਾਰ ਵਰਤਿਆ: %1$s</string>
+    <string name="signature_created">ਬਣਾਇਆ ਗਿਆ: %1$s</string>
+    <string name="signature_delete_description">%1$s ਮਿਟਾਓ</string>
+    <string name="signature_edit">ਦਸਤਖਤ ਸੰਪਾਦਿਤ ਕਰੋ</string>
+    <string name="signature_select">ਚੁਣੋ</string>
+    <string name="signature_deselect">ਚੋਣ ਵਿੱਚੋਂ ਹਟਾਓ</string>
+    <string name="signature_preview_description">%1$s ਦੀ ਝਲਕ</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">ਕੀ ਦਸਤਖਤ ਮਿਟਾਉਣਾ ਹੈ?</item>
+        <item quantity="other">ਕੀ %1$d ਦਸਤਖਤ ਮਿਟਾਉਣੇ ਹਨ?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">ਇਹ ਦਸਤਖਤ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਤੋਂ ਪੱਕੇ ਤੌਰ ’ਤੇ ਮਿਟ ਜਾਵੇਗਾ।</item>
+        <item quantity="other">ਇਹ ਦਸਤਖਤ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਤੋਂ ਪੱਕੇ ਤੌਰ ’ਤੇ ਮਿਟ ਜਾਣਗੇ।</item>
+    </plurals>
+
+    <string name="draw_signature_title">ਨਵਾਂ ਦਸਤਖਤ</string>
+    <string name="draw_signature_name_label">ਦਸਤਖਤ ਦਾ ਨਾਮ</string>
+    <string name="draw_signature_subtitle">ਕੋਈ ਰੰਗ ਜਾਂ ਰਬੜ ਚੁਣੋ ਅਤੇ ਆਪਣਾ ਦਸਤਖਤ ਬਣਾਓ।</string>
+    <string name="draw_signature_ink_colors">ਲਕੀਰ ਦਾ ਰੰਗ</string>
+    <string name="draw_signature_ink_default">ਮੁੱਖ ਰੰਗ</string>
+    <string name="draw_signature_ink_blue">ਨੀਲਾ</string>
+    <string name="draw_signature_ink_red">ਲਾਲ</string>
+    <string name="draw_signature_eraser">ਰਬੜ</string>
+    <string name="draw_signature_clear">ਸਭ ਸਾਫ਼ ਕਰੋ</string>
+    <string name="draw_signature_baseline">ਦਸਤਖਤ ਦੀ ਆਧਾਰ ਰੇਖਾ</string>
+    <string name="draw_signature_pad_description">ਦਸਤਖਤ ਬਣਾਉਣ ਵਾਲਾ ਖੇਤਰ</string>
+    <string name="draw_signature_save">ਦਸਤਖਤ ਰੱਖਿਅਤ ਕਰੋ</string>
+
+    <string name="sign_document_title">ਦਸਤਾਵੇਜ਼ ’ਤੇ ਦਸਤਖਤ ਕਰੋ</string>
+    <string name="sign_document_back_description">ਮੁੱਖ ਮੀਨੂ ’ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="sign_document_change">ਬਦਲੋ</string>
+    <string name="sign_document_page">ਪੰਨਾ %1$d / %2$d</string>
+    <string name="sign_document_previous_page">ਪਿਛਲਾ ਪੰਨਾ</string>
+    <string name="sign_document_next_page">ਅਗਲਾ ਪੰਨਾ</string>
+    <string name="sign_document_page_description">ਦਸਤਾਵੇਜ਼ ਦਾ ਪੰਨਾ %1$d</string>
+    <string name="sign_document_empty_title">ਦਸਤਖਤ ਕਰਨ ਲਈ ਕੋਈ PDF ਚੁਣੋ</string>
+    <string name="sign_document_empty_message">ਦਸਤਾਵੇਜ਼ ’ਤੇ ਆਪਣੇ ਦਸਤਖਤ ਰੱਖੋ, ਫਿਰ ਉਨ੍ਹਾਂ ਨੂੰ ਹਿਲਾਓ, ਘੁਮਾਓ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਆਕਾਰ ਬਦਲੋ। ਪੂਰਾ ਹੋਣ ’ਤੇ ਇਸਨੂੰ ਰੱਖਿਅਤ ਜਾਂ ਸਾਂਝਾ ਕਰੋ।</string>
+    <string name="sign_document_pick">PDF ਚੁਣੋ</string>
+    <string name="sign_document_drop_hint">ਤੁਸੀਂ PDF ਨੂੰ ਇੱਥੇ ਖਿੱਚ ਕੇ ਵੀ ਛੱਡ ਸਕਦੇ ਹੋ।</string>
+    <string name="sign_document_drop_release">PDF ਖੋਲ੍ਹਣ ਲਈ ਛੱਡੋ</string>
+    <string name="sign_document_hint">ਹਿਲਾਉਣ ਲਈ ਘਸੀਟੋ। ਘੁਮਾਉਣ ਅਤੇ ਆਕਾਰ ਬਦਲਣ ਲਈ ਚੂੰਢੀ ਭਰੋ ਜਾਂ ਕੋਨੇ ਵਾਲਾ ਹੈਂਡਲ ਵਰਤੋ।</string>
+    <string name="sign_document_add_signature">ਦਸਤਖਤ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="sign_document_add_new_signature">ਨਵਾਂ ਦਸਤਖਤ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="sign_document_picker_title">ਕੋਈ ਦਸਤਖਤ ਚੁਣੋ</string>
+    <string name="sign_document_picker_empty">ਤੁਹਾਡੇ ਕੋਲ ਹਾਲੇ ਕੋਈ ਰੱਖਿਅਤ ਕੀਤਾ ਦਸਤਖਤ ਨਹੀਂ ਹੈ।</string>
+    <string name="sign_document_place_signature">ਪੰਨੇ ’ਤੇ ਰੱਖੋ</string>
+    <string name="sign_document_placed_signature">ਰੱਖਿਆ ਗਿਆ ਦਸਤਖਤ</string>
+    <string name="sign_document_delete_placement">ਪੰਨੇ ਤੋਂ ਦਸਤਖਤ ਹਟਾਓ</string>
+    <string name="sign_document_transform_handle">ਘੁਮਾਓ ਅਤੇ ਆਕਾਰ ਬਦਲੋ</string>
+    <string name="sign_document_save">ਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="sign_document_save_pdf">PDF ਰੱਖਿਅਤ ਕਰੋ</string>
+    <string name="sign_document_share">ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="sign_document_discard_title">ਕੀ ਦਸਤਖਤ ਰੱਦ ਕਰਨੇ ਹਨ?</string>
+    <string name="sign_document_discard_message">ਇਸ ਦਸਤਾਵੇਜ਼ ’ਤੇ ਰੱਖੇ ਦਸਤਖਤ ਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤੇ ਗਏ ਹਨ ਅਤੇ ਗੁਆਚ ਜਾਣਗੇ।</string>
+    <string name="sign_document_discard_confirm">ਰੱਦ ਕਰੋ</string>
+    <string name="sign_document_error_title">ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ</string>
+    <string name="sign_document_error_invalid_pdf">PDF ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕੀ। ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਫ਼ਾਈਲ ਖਰਾਬ ਹੋਵੇ ਜਾਂ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਹੋਵੇ।</string>
+    <string name="sign_document_error_save_failed">ਦਸਤਖਤ ਕੀਤਾ ਦਸਤਾਵੇਜ਼ ਰੱਖਿਅਤ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਾਂ ਮੁੱਖ ਮੀਨੂ ’ਤੇ ਵਾਪਸ ਜਾਓ।</string>
+    <string name="sign_document_error_save_failed_title">ਰੱਖਿਅਤ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="sign_document_error_open_failed">PDF ਖੋਲ੍ਹਣ ਲਈ ਕੋਈ ਐਪ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="sign_document_hide_tools">ਟੂਲ ਲੁਕਾਓ</string>
+    <string name="sign_document_show_tools">ਟੂਲ ਦਿਖਾਓ</string>
+    <string name="sign_document_zoom_in">ਜ਼ੂਮ ਇਨ ਕਰੋ</string>
+    <string name="sign_document_zoom_out">ਜ਼ੂਮ ਆਊਟ ਕਰੋ</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">ਜ਼ੂਮ ਰੀਸੈੱਟ ਕਰੋ</string>
+    <string name="sign_document_saving">ਦਸਤਖਤ ਕੀਤਾ ਦਸਤਾਵੇਜ਼ ਰੱਖਿਅਤ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…</string>
+    <string name="sign_document_saved_title">ਦਸਤਖਤ ਕੀਤਾ ਦਸਤਾਵੇਜ਼ ਰੱਖਿਅਤ ਹੋ ਗਿਆ</string>
+    <string name="sign_document_saved_message">ਤੁਹਾਡੇ ਦਸਤਖਤਾਂ ਵਾਲਾ ਦਸਤਾਵੇਜ਼ ਰੱਖਿਅਤ ਹੋ ਗਿਆ ਹੈ।</string>
+    <string name="sign_document_open_signed">ਦਸਤਖਤ ਕੀਤਾ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹੋ</string>
+    <string name="sign_document_share_signed">ਦਸਤਾਵੇਜ਼ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="sign_document_back_to_menu">ਮੁੱਖ ਮੀਨੂ ’ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ</string>
+    <string name="legal_info_back_description">ਮੁੱਖ ਮੀਨੂ ’ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="legal_app_display_name">Firmo - PDF ’ਤੇ ਦਸਤਖਤ</string>
+    <string name="legal_about_section">ਐਪ ਬਾਰੇ</string>
+    <string name="legal_about_summary">ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ PDF ਦਸਤਾਵੇਜ਼ ਦੇਖਣ ਅਤੇ ਉਨ੍ਹਾਂ ’ਤੇ ਦਸਤਖਤ ਕਰਨ ਲਈ ਐਪ। ਤੁਹਾਡੀਆਂ ਫ਼ਾਈਲਾਂ ਅਤੇ ਦਸਤਖਤ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ’ਤੇ ਰੱਖਿਅਤ ਹੁੰਦੇ ਹਨ।</string>
+    <string name="legal_notice_section">ਕਾਨੂੰਨੀ ਨੋਟਿਸ ਅਤੇ ਪਰਦੇਦਾਰੀ</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">ਵਰਤੀਆਂ ਗਈਆਂ ਲਾਇਬ੍ਰੇਰੀਆਂ</string>
+    <string name="legal_tabs_description">ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ ਦੇ ਸੈਕਸ਼ਨ</string>
+    <string name="legal_tab_about">ਐਪ ਬਾਰੇ</string>
+    <string name="legal_tab_notice">ਨੋਟਿਸ ਅਤੇ ਪਰਦੇਦਾਰੀ</string>
+    <string name="legal_detail_back_description">ਕਾਨੂੰਨੀ ਜਾਣਕਾਰੀ ’ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="legal_app_tagline">ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਹੱਥ ਨਾਲ ਬਣਿਆ ਦਸਤਖਤ</string>
+    <string name="legal_purpose_title">ਮਕਸਦ ਅਤੇ ਕੰਮ ਕਰਨ ਦਾ ਤਰੀਕਾ</string>
+    <string name="legal_purpose_body_1">%1$s ਇੱਕ ਐਪ ਹੈ, ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂ ਵਰਤੋਂਕਾਰ ਖਾਤੇ ਤੋਂ ਬਿਨਾਂ ਸਿੱਧਾ ਆਪਣੇ ਡੀਵਾਈਸ ’ਤੇ PDF ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹ, ਜਾਂਚ ਅਤੇ ਉਨ੍ਹਾਂ ’ਤੇ ਦਸਤਖਤ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="legal_purpose_body_2">ਤੁਸੀਂ ਆਪਣੇ ਦਸਤਖਤ ਬਣਾ ਸਕਦੇ ਹੋ, ਉਨ੍ਹਾਂ ਨੂੰ ਆਪਣੀ ਸਥਾਨਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਰੱਖਿਅਤ ਕਰ ਸਕਦੇ ਹੋ, ਮਨਪਸੰਦ ਨੂੰ ਨਿਸ਼ਾਨਬੱਧ ਕਰਕੇ ਤੁਰੰਤ ਲੱਭ ਸਕਦੇ ਹੋ ਅਤੇ ਅੰਤਿਮ PDF ਨੂੰ ਰੱਖਿਅਤ ਜਾਂ ਸਾਂਝਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਦਸਤਾਵੇਜ਼ ਦੇ ਕਿਸੇ ਵੀ ਪੰਨੇ ’ਤੇ ਰੱਖ ਸਕਦੇ ਹੋ।</string>
+    <string name="legal_tech_title">ਤਕਨੀਕੀ ਵੇਰਵੇ</string>
+    <string name="legal_tech_version">ਸਥਾਪਤ ਵਰਜਨ</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">ਸਿਸਟਮ</string>
+    <string name="legal_tech_compatibility">ਅਨੁਕੂਲਤਾ</string>
+    <string name="legal_tech_storage">ਸਟੋਰੇਜ</string>
+    <string name="legal_tech_storage_value">ਸਿਰਫ਼ ਡੀਵਾਈਸ ’ਤੇ</string>
+    <string name="legal_tech_last_update">ਆਖਰੀ ਅੱਪਡੇਟ</string>
+    <string name="legal_notice_1_title">1. ਪਰਦੇਦਾਰੀ</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. ਦਸਤਖਤ ਦੀ ਵੈਧਤਾ</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਸਥਾਨਕ ਫ਼ਾਈਲਾਂ</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. ਸੰਪਰਕ ਅਤੇ ਸਹਾਇਤਾ</string>
+    <string name="legal_notice_contact_body">ਇਸ ਕਾਨੂੰਨੀ ਨੋਟਿਸ ਬਾਰੇ ਸਵਾਲਾਂ ਜਾਂ ਤਕਨੀਕੀ ਸਮੱਸਿਆਵਾਂ ਲਈ ਐਪ ਦੇ ਡਿਵੈਲਪਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।</string>
+
+    <string name="library_compose_multiplatform">ਕਈ ਪਲੇਟਫ਼ਾਰਮਾਂ ਲਈ ਵਰਤੋਂਕਾਰ ਇੰਟਰਫ਼ੇਸ</string>
+    <string name="library_kotlin">ਐਪ ਦੀ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ</string>
+    <string name="library_kotlinx_coroutines">ਇੰਟਰਫ਼ੇਸ ਨੂੰ ਰੋਕੇ ਬਿਨਾਂ ਬੈਕਗ੍ਰਾਊਂਡ ਕੰਮ</string>
+    <string name="library_kotlinx_serialization">ਲਕੀਰਾਂ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ ਦੀ ਸਥਿਤੀ ਰੱਖਿਅਤ ਕਰਨਾ</string>
+    <string name="library_kotlinx_datetime">ਦਸਤਖਤ ਬਣਾਉਣ ਅਤੇ ਆਖਰੀ ਵਰਤੋਂ ਦੀਆਂ ਤਾਰੀਖਾਂ</string>
+    <string name="library_lifecycle">ViewModel ਅਤੇ ਸਕ੍ਰੀਨਾਂ ਦਾ ਜੀਵਨ ਚੱਕਰ</string>
+    <string name="library_navigation3">ਸਕ੍ਰੀਨਾਂ ਵਿਚਕਾਰ ਨੈਵੀਗੇਸ਼ਨ</string>
+    <string name="library_koin">ਨਿਰਭਰਤਾ ਇੰਜੈਕਸ਼ਨ</string>
+    <string name="library_room">ਦਸਤਖਤਾਂ ਦਾ ਸਥਾਨਕ ਡਾਟਾਬੇਸ</string>
+    <string name="library_sqlite">ਐਪ ਵਿੱਚ ਸ਼ਾਮਲ SQLite ਇੰਜਣ</string>
+    <string name="library_filekit">ਫ਼ਾਈਲਾਂ ਚੁਣਨਾ, ਰੱਖਿਅਤ ਕਰਨਾ ਅਤੇ ਸਾਂਝਾ ਕਰਨਾ</string>
+    <string name="library_compose_unstyled">ਖਿਸਕਣ ਵਾਲੇ ਟੂਲ ਪੈਨਲ</string>
+    <string name="library_activity_compose">Android ਨਾਲ ਇੰਟਰਫ਼ੇਸ ਦਾ ਏਕੀਕਰਨ</string>
+    <string name="library_pdfbox_android">ਦਸਤਖਤ ਜੋੜਨਾ ਅਤੇ PDF ਰੱਖਿਅਤ ਕਰਨਾ</string>
+    <string name="library_pdfbox">ਪੰਨੇ ਰੈਂਡਰ ਕਰਨਾ ਅਤੇ ਦਸਤਖਤ ਜੋੜਨਾ</string>
+
+    <string name="coming_soon_message">ਜਲਦ ਆ ਰਿਹਾ ਹੈ</string>
+</resources>

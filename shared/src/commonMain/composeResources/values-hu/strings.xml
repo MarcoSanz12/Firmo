@@ -1,0 +1,165 @@
+<!-- Hungarian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">hu</string>
+
+    <string name="action_back">Vissza</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="action_delete">Törlés</string>
+    <string name="action_close">Bezárás</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Írj alá PDF-dokumentumokat azonnal, közvetlenül az eszközödön.</string>
+    <string name="home_sign_document_title">Dokumentum aláírása</string>
+    <string name="home_sign_document_subtitle">Válassz egy PDF-et az eszközről</string>
+    <string name="home_my_signatures_title">Aláírásaim</string>
+    <string name="home_my_signatures_subtitle">Mentett aláírások (%1$d)</string>
+    <string name="home_legal_info_description">Jogi információk és könyvtárak</string>
+
+    <string name="my_signatures_title">Aláírásaim</string>
+    <string name="my_signatures_new">Új</string>
+    <string name="my_signatures_new_description">Új aláírás</string>
+    <string name="my_signatures_hint">Koppints egy aláírásra a szerkesztéséhez. Tartsd lenyomva, ha többet szeretnél kijelölni.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d kijelölve</item>
+        <item quantity="other">%1$d kijelölve</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Kijelölés megszüntetése</string>
+    <string name="my_signatures_favorite_selected">Hozzáadás a kedvencekhez vagy eltávolítás</string>
+    <string name="my_signatures_delete_selected">Kijelöltek törlése</string>
+    <string name="my_signatures_back_description">Vissza a főmenübe</string>
+    <string name="my_signatures_empty_title">Még nincsenek aláírásaid</string>
+    <string name="my_signatures_empty_message">Hozd létre az első aláírásodat, hogy használhasd dokumentumok aláírásakor.</string>
+    <string name="my_signatures_empty_action">Aláírás létrehozása</string>
+
+    <string name="signature_default_name">%1$d. aláírás</string>
+    <string name="signature_favorite_badge">Kedvenc</string>
+    <string name="signature_last_used">Utoljára használva: %1$s</string>
+    <string name="signature_created">Létrehozva: %1$s</string>
+    <string name="signature_delete_description">%1$s törlése</string>
+    <string name="signature_edit">Aláírás szerkesztése</string>
+    <string name="signature_select">Kijelölés</string>
+    <string name="signature_deselect">Eltávolítás a kijelölésből</string>
+    <string name="signature_preview_description">%1$s előnézete</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Törlöd az aláírást?</item>
+        <item quantity="other">Törölsz %1$d aláírást?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Ez az aláírás véglegesen törlődik az eszközödről.</item>
+        <item quantity="other">Ezek az aláírások véglegesen törlődnek az eszközödről.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Új aláírás</string>
+    <string name="draw_signature_name_label">Aláírás neve</string>
+    <string name="draw_signature_subtitle">Válassz színt vagy radírt, és rajzold meg az aláírásodat.</string>
+    <string name="draw_signature_ink_colors">Vonal színe</string>
+    <string name="draw_signature_ink_default">Fő szín</string>
+    <string name="draw_signature_ink_blue">Kék</string>
+    <string name="draw_signature_ink_red">Piros</string>
+    <string name="draw_signature_eraser">Radír</string>
+    <string name="draw_signature_clear">Összes törlése</string>
+    <string name="draw_signature_baseline">Aláírás alapvonala</string>
+    <string name="draw_signature_pad_description">Aláírás rajzolási területe</string>
+    <string name="draw_signature_save">Aláírás mentése</string>
+
+    <string name="sign_document_title">Dokumentum aláírása</string>
+    <string name="sign_document_back_description">Vissza a főmenübe</string>
+    <string name="sign_document_change">Csere</string>
+    <string name="sign_document_page">%1$d. / %2$d oldal</string>
+    <string name="sign_document_previous_page">Előző oldal</string>
+    <string name="sign_document_next_page">Következő oldal</string>
+    <string name="sign_document_page_description">A dokumentum %1$d. oldala</string>
+    <string name="sign_document_empty_title">Válaszd ki az aláírandó PDF-et</string>
+    <string name="sign_document_empty_message">Helyezd el az aláírásaidat a dokumentumon, majd mozgasd, forgasd és méretezd át őket. Ha végeztél, mentsd vagy oszd meg.</string>
+    <string name="sign_document_pick">PDF kiválasztása</string>
+    <string name="sign_document_drop_hint">Ide is húzhatsz egy PDF-et.</string>
+    <string name="sign_document_drop_release">Engedd el a PDF megnyitásához</string>
+    <string name="sign_document_hint">Húzd a mozgatáshoz. Csippentéssel vagy a sarokfogantyúval forgathatod és átméretezheted.</string>
+    <string name="sign_document_add_signature">Aláírás hozzáadása</string>
+    <string name="sign_document_add_new_signature">Új aláírás hozzáadása</string>
+    <string name="sign_document_picker_title">Válassz aláírást</string>
+    <string name="sign_document_picker_empty">Még nincs mentett aláírásod.</string>
+    <string name="sign_document_place_signature">Elhelyezés az oldalon</string>
+    <string name="sign_document_placed_signature">Elhelyezett aláírás</string>
+    <string name="sign_document_delete_placement">Aláírás eltávolítása az oldalról</string>
+    <string name="sign_document_transform_handle">Forgatás és átméretezés</string>
+    <string name="sign_document_save">Mentés</string>
+    <string name="sign_document_save_pdf">PDF mentése</string>
+    <string name="sign_document_share">Megosztás</string>
+    <string name="sign_document_discard_title">Elveted az aláírásokat?</string>
+    <string name="sign_document_discard_message">A dokumentumon elhelyezett aláírások nincsenek mentve, és elvesznek.</string>
+    <string name="sign_document_discard_confirm">Elvetés</string>
+    <string name="sign_document_error_title">Hiba történt</string>
+    <string name="sign_document_error_invalid_pdf">Nem sikerült megnyitni a PDF-et. Lehet, hogy sérült vagy jelszóval védett.</string>
+    <string name="sign_document_error_save_failed">Nem sikerült menteni az aláírt dokumentumot. Próbáld újra, vagy térj vissza a főmenübe.</string>
+    <string name="sign_document_error_save_failed_title">Sikertelen mentés</string>
+    <string name="sign_document_error_open_failed">Nincs olyan alkalmazás, amely meg tudná nyitni a PDF-et.</string>
+    <string name="sign_document_hide_tools">Eszközök elrejtése</string>
+    <string name="sign_document_show_tools">Eszközök megjelenítése</string>
+    <string name="sign_document_zoom_in">Nagyítás</string>
+    <string name="sign_document_zoom_out">Kicsinyítés</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Nagyítás visszaállítása</string>
+    <string name="sign_document_saving">Aláírt dokumentum mentése…</string>
+    <string name="sign_document_saved_title">Az aláírt dokumentum mentve</string>
+    <string name="sign_document_saved_message">Az aláírásaidat tartalmazó dokumentum mentése sikerült.</string>
+    <string name="sign_document_open_signed">Aláírt dokumentum megnyitása</string>
+    <string name="sign_document_share_signed">Dokumentum megosztása</string>
+    <string name="sign_document_back_to_menu">Vissza a főmenübe</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Jogi információk</string>
+    <string name="legal_info_back_description">Vissza a főmenübe</string>
+    <string name="legal_app_display_name">Firmo - PDF aláírása</string>
+    <string name="legal_about_section">Az alkalmazásról</string>
+    <string name="legal_about_summary">Alkalmazás PDF-dokumentumok internetkapcsolat nélküli megtekintéséhez és aláírásához. A fájljaid és az aláírásaid is kizárólag az eszközödön tárolódnak.</string>
+    <string name="legal_notice_section">Jogi nyilatkozat és adatvédelem</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Felhasznált könyvtárak</string>
+    <string name="legal_tabs_description">A jogi információk részei</string>
+    <string name="legal_tab_about">Az alkalmazásról</string>
+    <string name="legal_tab_notice">Nyilatkozat és adatvédelem</string>
+    <string name="legal_detail_back_description">Vissza a Jogi információkhoz</string>
+    <string name="legal_app_tagline">Kézzel rajzolt aláírás, offline</string>
+    <string name="legal_purpose_title">Cél és működés</string>
+    <string name="legal_purpose_body_1">A %1$s egy alkalmazás, amellyel PDF-dokumentumokat nyithatsz meg, tekinthetsz át és írhatsz alá közvetlenül az eszközödön, internetkapcsolat és felhasználói fiók nélkül.</string>
+    <string name="legal_purpose_body_2">Megrajzolhatod az aláírásaidat, elmentheted őket a helyi könyvtáradba, megjelölheted a kedvenceidet, hogy azonnal megtaláld őket, és a dokumentum bármelyik oldalára elhelyezheted őket, mielőtt mentenéd vagy megosztanád a végleges PDF-et.</string>
+    <string name="legal_tech_title">Műszaki részletek</string>
+    <string name="legal_tech_version">Telepített verzió</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Rendszer</string>
+    <string name="legal_tech_compatibility">Kompatibilitás</string>
+    <string name="legal_tech_storage">Tárolás</string>
+    <string name="legal_tech_storage_value">Csak az eszközön</string>
+    <string name="legal_tech_last_update">Utolsó frissítés</string>
+    <string name="legal_notice_1_title">1. Adatvédelem</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Az aláírás érvényessége</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Engedélyek és helyi fájlok</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kapcsolat és támogatás</string>
+    <string name="legal_notice_contact_body">Ha kérdésed van ezzel a jogi nyilatkozattal kapcsolatban, vagy műszaki problémába ütközöl, fordulj az alkalmazás fejlesztőjéhez.</string>
+
+    <string name="library_compose_multiplatform">Többplatformos felhasználói felület</string>
+    <string name="library_kotlin">Az alkalmazás programozási nyelve</string>
+    <string name="library_kotlinx_coroutines">Háttérfeladatok a felület blokkolása nélkül</string>
+    <string name="library_kotlinx_serialization">A vonalak és a navigációs állapot mentése</string>
+    <string name="library_kotlinx_datetime">Az aláírások létrehozási és utolsó használati dátuma</string>
+    <string name="library_lifecycle">ViewModelek és a képernyők életciklusa</string>
+    <string name="library_navigation3">Navigáció a képernyők között</string>
+    <string name="library_koin">Függőséginjektálás</string>
+    <string name="library_room">Az aláírások helyi adatbázisa</string>
+    <string name="library_sqlite">Az alkalmazásba épített SQLite-motor</string>
+    <string name="library_filekit">Fájlok kiválasztása, mentése és megosztása</string>
+    <string name="library_compose_unstyled">Kihúzható eszközpanelek</string>
+    <string name="library_activity_compose">A felület integrálása az Androiddal</string>
+    <string name="library_pdfbox_android">Aláírások beágyazása és a PDF mentése</string>
+    <string name="library_pdfbox">Oldalak megjelenítése és aláírások beágyazása</string>
+
+    <string name="coming_soon_message">Hamarosan</string>
+</resources>

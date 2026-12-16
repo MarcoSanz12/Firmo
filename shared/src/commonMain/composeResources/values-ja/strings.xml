@@ -1,0 +1,162 @@
+<!-- Japanese (polite form). Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">ja</string>
+
+    <string name="action_back">戻る</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_delete">削除</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">PDF 文書にデバイス上ですぐに署名できます。</string>
+    <string name="home_sign_document_title">文書に署名</string>
+    <string name="home_sign_document_subtitle">デバイスから PDF を選択</string>
+    <string name="home_my_signatures_title">マイ署名</string>
+    <string name="home_my_signatures_subtitle">保存済みの署名を表示（%1$d）</string>
+    <string name="home_legal_info_description">法的情報とライブラリ</string>
+
+    <string name="my_signatures_title">マイ署名</string>
+    <string name="my_signatures_new">新規</string>
+    <string name="my_signatures_new_description">新しい署名</string>
+    <string name="my_signatures_hint">署名をタップすると編集できます。長押しすると複数選択できます。</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="other">%1$d 件選択中</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">選択を解除</string>
+    <string name="my_signatures_favorite_selected">お気に入りに追加または解除</string>
+    <string name="my_signatures_delete_selected">選択した項目を削除</string>
+    <string name="my_signatures_back_description">メインメニューに戻る</string>
+    <string name="my_signatures_empty_title">署名はまだありません</string>
+    <string name="my_signatures_empty_message">最初の署名を作成すると、文書に署名するときに使用できます。</string>
+    <string name="my_signatures_empty_action">署名を作成</string>
+
+    <string name="signature_default_name">署名 %1$d</string>
+    <string name="signature_favorite_badge">お気に入り</string>
+    <string name="signature_last_used">最終使用日: %1$s</string>
+    <string name="signature_created">作成日: %1$s</string>
+    <string name="signature_delete_description">%1$s を削除</string>
+    <string name="signature_edit">署名を編集</string>
+    <string name="signature_select">選択</string>
+    <string name="signature_deselect">選択から外す</string>
+    <string name="signature_preview_description">%1$s のプレビュー</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="other">%1$d 件の署名を削除しますか？</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="other">選択した署名はデバイスから完全に削除されます。</item>
+    </plurals>
+
+    <string name="draw_signature_title">新しい署名</string>
+    <string name="draw_signature_name_label">署名の名前</string>
+    <string name="draw_signature_subtitle">色または消しゴムを選んで、署名を書いてください。</string>
+    <string name="draw_signature_ink_colors">線の色</string>
+    <string name="draw_signature_ink_default">メインカラー</string>
+    <string name="draw_signature_ink_blue">青</string>
+    <string name="draw_signature_ink_red">赤</string>
+    <string name="draw_signature_eraser">消しゴム</string>
+    <string name="draw_signature_clear">すべて消去</string>
+    <string name="draw_signature_baseline">署名のベースライン</string>
+    <string name="draw_signature_pad_description">署名の描画エリア</string>
+    <string name="draw_signature_save">署名を保存</string>
+
+    <string name="sign_document_title">文書に署名</string>
+    <string name="sign_document_back_description">メインメニューに戻る</string>
+    <string name="sign_document_change">変更</string>
+    <string name="sign_document_page">%1$d / %2$d ページ</string>
+    <string name="sign_document_previous_page">前のページ</string>
+    <string name="sign_document_next_page">次のページ</string>
+    <string name="sign_document_page_description">文書の %1$d ページ目</string>
+    <string name="sign_document_empty_title">署名する PDF を選択</string>
+    <string name="sign_document_empty_message">文書に署名を配置して、移動、回転、サイズ変更を行います。完了したら保存または共有してください。</string>
+    <string name="sign_document_pick">PDF を選択</string>
+    <string name="sign_document_drop_hint">ここに PDF をドロップすることもできます。</string>
+    <string name="sign_document_drop_release">離すと PDF が開きます</string>
+    <string name="sign_document_hint">ドラッグで移動します。ピンチ操作または角のハンドルで回転とサイズ変更ができます。</string>
+    <string name="sign_document_add_signature">署名を追加</string>
+    <string name="sign_document_add_new_signature">新しい署名を追加</string>
+    <string name="sign_document_picker_title">署名を選択</string>
+    <string name="sign_document_picker_empty">保存済みの署名はまだありません。</string>
+    <string name="sign_document_place_signature">ページに配置</string>
+    <string name="sign_document_placed_signature">配置した署名</string>
+    <string name="sign_document_delete_placement">ページから署名を削除</string>
+    <string name="sign_document_transform_handle">回転とサイズ変更</string>
+    <string name="sign_document_save">保存</string>
+    <string name="sign_document_save_pdf">PDF を保存</string>
+    <string name="sign_document_share">共有</string>
+    <string name="sign_document_discard_title">署名を破棄しますか？</string>
+    <string name="sign_document_discard_message">この文書に配置した署名は保存されていないため、失われます。</string>
+    <string name="sign_document_discard_confirm">破棄</string>
+    <string name="sign_document_error_title">問題が発生しました</string>
+    <string name="sign_document_error_invalid_pdf">PDF を開けませんでした。ファイルが破損しているか、パスワードで保護されている可能性があります。</string>
+    <string name="sign_document_error_save_failed">署名済みの文書を保存できませんでした。もう一度お試しいただくか、メインメニューに戻ってください。</string>
+    <string name="sign_document_error_save_failed_title">保存できませんでした</string>
+    <string name="sign_document_error_open_failed">PDF を開けるアプリがありません。</string>
+    <string name="sign_document_hide_tools">ツールを非表示</string>
+    <string name="sign_document_show_tools">ツールを表示</string>
+    <string name="sign_document_zoom_in">拡大</string>
+    <string name="sign_document_zoom_out">縮小</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">ズームをリセット</string>
+    <string name="sign_document_saving">署名済みの文書を保存しています…</string>
+    <string name="sign_document_saved_title">署名済みの文書を保存しました</string>
+    <string name="sign_document_saved_message">署名を含む文書を保存しました。</string>
+    <string name="sign_document_open_signed">署名済みの文書を開く</string>
+    <string name="sign_document_share_signed">文書を共有</string>
+    <string name="sign_document_back_to_menu">メインメニューに戻る</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">法的情報</string>
+    <string name="legal_info_back_description">メインメニューに戻る</string>
+    <string name="legal_app_display_name">Firmo - PDF に署名</string>
+    <string name="legal_about_section">このアプリについて</string>
+    <string name="legal_about_summary">オフラインで PDF 文書を表示して署名できるアプリです。ファイルも署名も、お使いのデバイスにのみ保存されます。</string>
+    <string name="legal_notice_section">法的通知とプライバシー</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">使用しているライブラリ</string>
+    <string name="legal_tabs_description">法的情報のセクション</string>
+    <string name="legal_tab_about">アプリについて</string>
+    <string name="legal_tab_notice">通知とプライバシー</string>
+    <string name="legal_detail_back_description">法的情報に戻る</string>
+    <string name="legal_app_tagline">オフラインの手書き署名</string>
+    <string name="legal_purpose_title">目的と仕組み</string>
+    <string name="legal_purpose_body_1">%1$s は、インターネット接続やユーザー アカウントなしで、デバイス上で直接 PDF 文書を開いて確認し、署名できるアプリです。</string>
+    <string name="legal_purpose_body_2">署名を手書きしてローカルのライブラリに保存し、お気に入りに登録してすぐに見つけられるようにできます。最終的な PDF を保存または共有する前に、文書の任意のページに署名を配置できます。</string>
+    <string name="legal_tech_title">技術情報</string>
+    <string name="legal_tech_version">インストール済みのバージョン</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">システム</string>
+    <string name="legal_tech_compatibility">対応環境</string>
+    <string name="legal_tech_storage">保存先</string>
+    <string name="legal_tech_storage_value">デバイス内のみ</string>
+    <string name="legal_tech_last_update">最終更新</string>
+    <string name="legal_notice_1_title">1. プライバシー</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. 署名の有効性</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. 権限とローカル ファイル</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. お問い合わせとサポート</string>
+    <string name="legal_notice_contact_body">この法的通知に関するご質問や技術的な問題については、アプリの開発者にお問い合わせください。</string>
+
+    <string name="library_compose_multiplatform">クロスプラットフォームのユーザー インターフェース</string>
+    <string name="library_kotlin">アプリのプログラミング言語</string>
+    <string name="library_kotlinx_coroutines">画面を止めずに行うバックグラウンド処理</string>
+    <string name="library_kotlinx_serialization">筆跡とナビゲーション状態の保存</string>
+    <string name="library_kotlinx_datetime">署名の作成日と最終使用日</string>
+    <string name="library_lifecycle">ViewModel と画面のライフサイクル</string>
+    <string name="library_navigation3">画面間のナビゲーション</string>
+    <string name="library_koin">依存性の注入</string>
+    <string name="library_room">署名のローカル データベース</string>
+    <string name="library_sqlite">アプリに同梱された SQLite エンジン</string>
+    <string name="library_filekit">ファイルの選択、保存、共有</string>
+    <string name="library_compose_unstyled">スライド式のツールパネル</string>
+    <string name="library_activity_compose">インターフェースと Android の統合</string>
+    <string name="library_pdfbox_android">署名の埋め込みと PDF の保存</string>
+    <string name="library_pdfbox">ページのレンダリングと署名の埋め込み</string>
+
+    <string name="coming_soon_message">近日公開</string>
+</resources>

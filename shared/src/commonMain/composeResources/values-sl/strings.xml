@@ -1,0 +1,171 @@
+<!-- Slovenian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">sl</string>
+
+    <string name="action_back">Nazaj</string>
+    <string name="action_cancel">Prekliči</string>
+    <string name="action_delete">Izbriši</string>
+    <string name="action_close">Zapri</string>
+    <string name="action_ok">V redu</string>
+
+    <string name="home_tagline">Podpisujte dokumente PDF takoj, neposredno v svoji napravi.</string>
+    <string name="home_sign_document_title">Podpiši dokument</string>
+    <string name="home_sign_document_subtitle">Izberite PDF v napravi</string>
+    <string name="home_my_signatures_title">Moji podpisi</string>
+    <string name="home_my_signatures_subtitle">Shranjeni podpisi (%1$d)</string>
+    <string name="home_legal_info_description">Pravne informacije in knjižnice</string>
+
+    <string name="my_signatures_title">Moji podpisi</string>
+    <string name="my_signatures_new">Nov</string>
+    <string name="my_signatures_new_description">Nov podpis</string>
+    <string name="my_signatures_hint">Dotaknite se podpisa, da ga uredite. Pridržite, da jih izberete več.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">Izbrano: %1$d</item>
+        <item quantity="two">Izbrano: %1$d</item>
+        <item quantity="few">Izbrano: %1$d</item>
+        <item quantity="other">Izbrano: %1$d</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Prekliči izbor</string>
+    <string name="my_signatures_favorite_selected">Dodaj med priljubljene ali odstrani</string>
+    <string name="my_signatures_delete_selected">Izbriši izbrane</string>
+    <string name="my_signatures_back_description">Nazaj v glavni meni</string>
+    <string name="my_signatures_empty_title">Še nimate podpisov</string>
+    <string name="my_signatures_empty_message">Ustvarite svoj prvi podpis, da ga boste lahko uporabljali pri podpisovanju dokumentov.</string>
+    <string name="my_signatures_empty_action">Ustvari podpis</string>
+
+    <string name="signature_default_name">Podpis %1$d</string>
+    <string name="signature_favorite_badge">Priljubljen</string>
+    <string name="signature_last_used">Zadnja uporaba: %1$s</string>
+    <string name="signature_created">Ustvarjen: %1$s</string>
+    <string name="signature_delete_description">Izbriši %1$s</string>
+    <string name="signature_edit">Uredi podpis</string>
+    <string name="signature_select">Izberi</string>
+    <string name="signature_deselect">Odstrani iz izbora</string>
+    <string name="signature_preview_description">Predogled: %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Želite izbrisati %1$d podpis?</item>
+        <item quantity="two">Želite izbrisati %1$d podpisa?</item>
+        <item quantity="few">Želite izbrisati %1$d podpise?</item>
+        <item quantity="other">Želite izbrisati %1$d podpisov?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Podpis bo trajno izbrisan iz naprave.</item>
+        <item quantity="two">Podpisa bosta trajno izbrisana iz naprave.</item>
+        <item quantity="few">Podpisi bodo trajno izbrisani iz naprave.</item>
+        <item quantity="other">Podpisi bodo trajno izbrisani iz naprave.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nov podpis</string>
+    <string name="draw_signature_name_label">Ime podpisa</string>
+    <string name="draw_signature_subtitle">Izberite barvo ali radirko in narišite svoj podpis.</string>
+    <string name="draw_signature_ink_colors">Barva poteze</string>
+    <string name="draw_signature_ink_default">Glavna barva</string>
+    <string name="draw_signature_ink_blue">Modra</string>
+    <string name="draw_signature_ink_red">Rdeča</string>
+    <string name="draw_signature_eraser">Radirka</string>
+    <string name="draw_signature_clear">Počisti vse</string>
+    <string name="draw_signature_baseline">Osnovna črta podpisa</string>
+    <string name="draw_signature_pad_description">Območje za risanje podpisa</string>
+    <string name="draw_signature_save">Shrani podpis</string>
+
+    <string name="sign_document_title">Podpiši dokument</string>
+    <string name="sign_document_back_description">Nazaj v glavni meni</string>
+    <string name="sign_document_change">Zamenjaj</string>
+    <string name="sign_document_page">Stran %1$d od %2$d</string>
+    <string name="sign_document_previous_page">Prejšnja stran</string>
+    <string name="sign_document_next_page">Naslednja stran</string>
+    <string name="sign_document_page_description">Stran %1$d dokumenta</string>
+    <string name="sign_document_empty_title">Izberite PDF za podpis</string>
+    <string name="sign_document_empty_message">Postavite podpise na dokument, nato jih premikajte, sukajte in jim spreminjajte velikost. Na koncu ga shranite ali delite.</string>
+    <string name="sign_document_pick">Izberi PDF</string>
+    <string name="sign_document_drop_hint">PDF lahko tudi povlečete sem.</string>
+    <string name="sign_document_drop_release">Spustite, da odprete PDF</string>
+    <string name="sign_document_hint">Povlecite za premik. Uščipnite ali uporabite ročico v kotu za sukanje in spreminjanje velikosti.</string>
+    <string name="sign_document_add_signature">Dodaj podpis</string>
+    <string name="sign_document_add_new_signature">Dodaj nov podpis</string>
+    <string name="sign_document_picker_title">Izberite podpis</string>
+    <string name="sign_document_picker_empty">Še nimate shranjenih podpisov.</string>
+    <string name="sign_document_place_signature">Postavi na stran</string>
+    <string name="sign_document_placed_signature">Postavljen podpis</string>
+    <string name="sign_document_delete_placement">Odstrani podpis s strani</string>
+    <string name="sign_document_transform_handle">Zasukaj in spremeni velikost</string>
+    <string name="sign_document_save">Shrani</string>
+    <string name="sign_document_save_pdf">Shrani PDF</string>
+    <string name="sign_document_share">Deli</string>
+    <string name="sign_document_discard_title">Želite zavreči podpise?</string>
+    <string name="sign_document_discard_message">Podpisi, postavljeni na ta dokument, niso shranjeni in bodo izgubljeni.</string>
+    <string name="sign_document_discard_confirm">Zavrzi</string>
+    <string name="sign_document_error_title">Prišlo je do napake</string>
+    <string name="sign_document_error_invalid_pdf">PDF-ja ni bilo mogoče odpreti. Morda je poškodovan ali zaščiten z geslom.</string>
+    <string name="sign_document_error_save_failed">Podpisanega dokumenta ni bilo mogoče shraniti. Poskusite znova ali se vrnite v glavni meni.</string>
+    <string name="sign_document_error_save_failed_title">Shranjevanje ni uspelo</string>
+    <string name="sign_document_error_open_failed">Na voljo ni nobene aplikacije za odpiranje PDF-ja.</string>
+    <string name="sign_document_hide_tools">Skrij orodja</string>
+    <string name="sign_document_show_tools">Pokaži orodja</string>
+    <string name="sign_document_zoom_in">Povečaj</string>
+    <string name="sign_document_zoom_out">Pomanjšaj</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Ponastavi povečavo</string>
+    <string name="sign_document_saving">Shranjevanje podpisanega dokumenta …</string>
+    <string name="sign_document_saved_title">Podpisani dokument je shranjen</string>
+    <string name="sign_document_saved_message">Dokument z vašimi podpisi je bil uspešno shranjen.</string>
+    <string name="sign_document_open_signed">Odpri podpisani dokument</string>
+    <string name="sign_document_share_signed">Deli dokument</string>
+    <string name="sign_document_back_to_menu">Nazaj v glavni meni</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Pravne informacije</string>
+    <string name="legal_info_back_description">Nazaj v glavni meni</string>
+    <string name="legal_app_display_name">Firmo - Podpisovanje PDF</string>
+    <string name="legal_about_section">O aplikaciji</string>
+    <string name="legal_about_summary">Aplikacija za ogled in podpisovanje dokumentov PDF brez povezave. Vaše datoteke in podpisi so shranjeni samo v vaši napravi.</string>
+    <string name="legal_notice_section">Pravno obvestilo in zasebnost</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Uporabljene knjižnice</string>
+    <string name="legal_tabs_description">Razdelki pravnih informacij</string>
+    <string name="legal_tab_about">O aplikaciji</string>
+    <string name="legal_tab_notice">Obvestilo in zasebnost</string>
+    <string name="legal_detail_back_description">Nazaj na Pravne informacije</string>
+    <string name="legal_app_tagline">Lastnoročni podpis brez povezave</string>
+    <string name="legal_purpose_title">Namen in delovanje</string>
+    <string name="legal_purpose_body_1">%1$s je aplikacija za odpiranje, pregledovanje in podpisovanje dokumentov PDF neposredno v vaši napravi, brez internetne povezave in uporabniških računov.</string>
+    <string name="legal_purpose_body_2">Podpise lahko narišete, jih shranite v lokalno knjižnico, priljubljene označite, da jih takoj najdete, in jih postavite na katero koli stran dokumenta, preden shranite ali delite končni PDF.</string>
+    <string name="legal_tech_title">Tehnične podrobnosti</string>
+    <string name="legal_tech_version">Nameščena različica</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistem</string>
+    <string name="legal_tech_compatibility">Združljivost</string>
+    <string name="legal_tech_storage">Shramba</string>
+    <string name="legal_tech_storage_value">Samo v napravi</string>
+    <string name="legal_tech_last_update">Zadnja posodobitev</string>
+    <string name="legal_notice_1_title">1. Zasebnost</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Veljavnost podpisa</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Dovoljenja in lokalne datoteke</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Stik in podpora</string>
+    <string name="legal_notice_contact_body">Za vprašanja o tem pravnem obvestilu ali tehnične težave se obrnite na razvijalca aplikacije.</string>
+
+    <string name="library_compose_multiplatform">Večplatformski uporabniški vmesnik</string>
+    <string name="library_kotlin">Programski jezik aplikacije</string>
+    <string name="library_kotlinx_coroutines">Opravila v ozadju brez blokiranja vmesnika</string>
+    <string name="library_kotlinx_serialization">Shranjevanje potez in stanja navigacije</string>
+    <string name="library_kotlinx_datetime">Datumi ustvarjanja in zadnje uporabe podpisov</string>
+    <string name="library_lifecycle">ViewModeli in življenjski cikel zaslonov</string>
+    <string name="library_navigation3">Premikanje med zasloni</string>
+    <string name="library_koin">Vstavljanje odvisnosti</string>
+    <string name="library_room">Lokalna zbirka podatkov podpisov</string>
+    <string name="library_sqlite">Pogon SQLite, vključen v aplikacijo</string>
+    <string name="library_filekit">Izbiranje, shranjevanje in deljenje datotek</string>
+    <string name="library_compose_unstyled">Izvlečne plošče z orodji</string>
+    <string name="library_activity_compose">Povezava vmesnika s sistemom Android</string>
+    <string name="library_pdfbox_android">Vstavljanje podpisov in shranjevanje PDF-ja</string>
+    <string name="library_pdfbox">Upodabljanje strani in vstavljanje podpisov</string>
+
+    <string name="coming_soon_message">Kmalu</string>
+</resources>

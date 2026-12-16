@@ -1,0 +1,165 @@
+<!-- Danish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">da</string>
+
+    <string name="action_back">Tilbage</string>
+    <string name="action_cancel">Annuller</string>
+    <string name="action_delete">Slet</string>
+    <string name="action_close">Luk</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Underskriv PDF-dokumenter med det samme direkte på din enhed.</string>
+    <string name="home_sign_document_title">Underskriv dokument</string>
+    <string name="home_sign_document_subtitle">Vælg en PDF på enheden</string>
+    <string name="home_my_signatures_title">Mine underskrifter</string>
+    <string name="home_my_signatures_subtitle">Se gemte underskrifter (%1$d)</string>
+    <string name="home_legal_info_description">Juridiske oplysninger og biblioteker</string>
+
+    <string name="my_signatures_title">Mine underskrifter</string>
+    <string name="my_signatures_new">Ny</string>
+    <string name="my_signatures_new_description">Ny underskrift</string>
+    <string name="my_signatures_hint">Tryk på en underskrift for at redigere den. Hold fingeren nede for at vælge flere.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d valgt</item>
+        <item quantity="other">%1$d valgt</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Annuller valg</string>
+    <string name="my_signatures_favorite_selected">Føj til eller fjern fra favoritter</string>
+    <string name="my_signatures_delete_selected">Slet valgte</string>
+    <string name="my_signatures_back_description">Tilbage til hovedmenuen</string>
+    <string name="my_signatures_empty_title">Ingen underskrifter endnu</string>
+    <string name="my_signatures_empty_message">Opret din første underskrift, så du kan bruge den, når du underskriver dokumenter.</string>
+    <string name="my_signatures_empty_action">Opret underskrift</string>
+
+    <string name="signature_default_name">Underskrift %1$d</string>
+    <string name="signature_favorite_badge">Favorit</string>
+    <string name="signature_last_used">Sidst brugt: %1$s</string>
+    <string name="signature_created">Oprettet: %1$s</string>
+    <string name="signature_delete_description">Slet %1$s</string>
+    <string name="signature_edit">Rediger underskrift</string>
+    <string name="signature_select">Vælg</string>
+    <string name="signature_deselect">Fjern fra valg</string>
+    <string name="signature_preview_description">Forhåndsvisning af %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Vil du slette underskriften?</item>
+        <item quantity="other">Vil du slette %1$d underskrifter?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Denne underskrift slettes permanent fra din enhed.</item>
+        <item quantity="other">Disse underskrifter slettes permanent fra din enhed.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Ny underskrift</string>
+    <string name="draw_signature_name_label">Underskriftens navn</string>
+    <string name="draw_signature_subtitle">Vælg en farve eller viskelæderet, og tegn din underskrift.</string>
+    <string name="draw_signature_ink_colors">Stregfarve</string>
+    <string name="draw_signature_ink_default">Hovedfarve</string>
+    <string name="draw_signature_ink_blue">Blå</string>
+    <string name="draw_signature_ink_red">Rød</string>
+    <string name="draw_signature_eraser">Viskelæder</string>
+    <string name="draw_signature_clear">Ryd alt</string>
+    <string name="draw_signature_baseline">Underskriftens grundlinje</string>
+    <string name="draw_signature_pad_description">Tegneområde til underskriften</string>
+    <string name="draw_signature_save">Gem underskrift</string>
+
+    <string name="sign_document_title">Underskriv dokument</string>
+    <string name="sign_document_back_description">Tilbage til hovedmenuen</string>
+    <string name="sign_document_change">Skift</string>
+    <string name="sign_document_page">Side %1$d af %2$d</string>
+    <string name="sign_document_previous_page">Forrige side</string>
+    <string name="sign_document_next_page">Næste side</string>
+    <string name="sign_document_page_description">Side %1$d i dokumentet</string>
+    <string name="sign_document_empty_title">Vælg en PDF, du vil underskrive</string>
+    <string name="sign_document_empty_message">Placer dine underskrifter på dokumentet, og flyt, roter og skalér dem. Gem eller del det, når du er færdig.</string>
+    <string name="sign_document_pick">Vælg PDF</string>
+    <string name="sign_document_drop_hint">Du kan også trække en PDF hertil.</string>
+    <string name="sign_document_drop_release">Slip for at åbne PDF’en</string>
+    <string name="sign_document_hint">Træk for at flytte. Knib eller brug hjørnehåndtaget for at rotere og ændre størrelse.</string>
+    <string name="sign_document_add_signature">Tilføj underskrift</string>
+    <string name="sign_document_add_new_signature">Tilføj ny underskrift</string>
+    <string name="sign_document_picker_title">Vælg en underskrift</string>
+    <string name="sign_document_picker_empty">Du har ingen gemte underskrifter endnu.</string>
+    <string name="sign_document_place_signature">Placer på siden</string>
+    <string name="sign_document_placed_signature">Placeret underskrift</string>
+    <string name="sign_document_delete_placement">Fjern underskrift fra siden</string>
+    <string name="sign_document_transform_handle">Roter og skift størrelse</string>
+    <string name="sign_document_save">Gem</string>
+    <string name="sign_document_save_pdf">Gem PDF</string>
+    <string name="sign_document_share">Del</string>
+    <string name="sign_document_discard_title">Vil du kassere underskrifterne?</string>
+    <string name="sign_document_discard_message">Underskrifterne på dette dokument er ikke gemt og vil gå tabt.</string>
+    <string name="sign_document_discard_confirm">Kassér</string>
+    <string name="sign_document_error_title">Noget gik galt</string>
+    <string name="sign_document_error_invalid_pdf">PDF’en kunne ikke åbnes. Den kan være beskadiget eller beskyttet med adgangskode.</string>
+    <string name="sign_document_error_save_failed">Det underskrevne dokument kunne ikke gemmes. Prøv igen, eller gå tilbage til hovedmenuen.</string>
+    <string name="sign_document_error_save_failed_title">Kunne ikke gemme</string>
+    <string name="sign_document_error_open_failed">Der er ingen app, der kan åbne PDF’en.</string>
+    <string name="sign_document_hide_tools">Skjul værktøjer</string>
+    <string name="sign_document_show_tools">Vis værktøjer</string>
+    <string name="sign_document_zoom_in">Zoom ind</string>
+    <string name="sign_document_zoom_out">Zoom ud</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Nulstil zoom</string>
+    <string name="sign_document_saving">Gemmer underskrevet dokument…</string>
+    <string name="sign_document_saved_title">Underskrevet dokument gemt</string>
+    <string name="sign_document_saved_message">Dokumentet med dine underskrifter er gemt.</string>
+    <string name="sign_document_open_signed">Åbn underskrevet dokument</string>
+    <string name="sign_document_share_signed">Del dokument</string>
+    <string name="sign_document_back_to_menu">Tilbage til hovedmenuen</string>
+    <string name="file_size_kb">%1$s kB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Juridiske oplysninger</string>
+    <string name="legal_info_back_description">Tilbage til hovedmenuen</string>
+    <string name="legal_app_display_name">Firmo - Underskriv PDF</string>
+    <string name="legal_about_section">Om appen</string>
+    <string name="legal_about_summary">App til at se og underskrive PDF-dokumenter uden internet. Både dine filer og dine underskrifter gemmes kun på din enhed.</string>
+    <string name="legal_notice_section">Juridisk meddelelse og privatliv</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Anvendte biblioteker</string>
+    <string name="legal_tabs_description">Afsnit med juridiske oplysninger</string>
+    <string name="legal_tab_about">Om appen</string>
+    <string name="legal_tab_notice">Meddelelse og privatliv</string>
+    <string name="legal_detail_back_description">Tilbage til Juridiske oplysninger</string>
+    <string name="legal_app_tagline">Håndskreven underskrift uden internet</string>
+    <string name="legal_purpose_title">Formål og funktion</string>
+    <string name="legal_purpose_body_1">%1$s er en app til at åbne, gennemse og underskrive PDF-dokumenter direkte på din enhed, uden internetforbindelse eller brugerkonti.</string>
+    <string name="legal_purpose_body_2">Du kan tegne dine underskrifter, gemme dem i dit lokale bibliotek, markere favoritter, så du finder dem med det samme, og placere dem på en hvilken som helst side i dokumentet, før du gemmer eller deler den endelige PDF.</string>
+    <string name="legal_tech_title">Tekniske oplysninger</string>
+    <string name="legal_tech_version">Installeret version</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">System</string>
+    <string name="legal_tech_compatibility">Kompatibilitet</string>
+    <string name="legal_tech_storage">Lagring</string>
+    <string name="legal_tech_storage_value">Kun på enheden</string>
+    <string name="legal_tech_last_update">Senest opdateret</string>
+    <string name="legal_notice_1_title">1. Privatliv</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Underskriftens gyldighed</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Tilladelser og lokale filer</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kontakt og support</string>
+    <string name="legal_notice_contact_body">Kontakt appens udvikler, hvis du har spørgsmål til denne juridiske meddelelse eller tekniske problemer.</string>
+
+    <string name="library_compose_multiplatform">Brugerflade på tværs af platforme</string>
+    <string name="library_kotlin">Appens programmeringssprog</string>
+    <string name="library_kotlinx_coroutines">Baggrundsopgaver uden at blokere brugerfladen</string>
+    <string name="library_kotlinx_serialization">Lagring af streger og navigationstilstand</string>
+    <string name="library_kotlinx_datetime">Oprettelses- og brugsdatoer for underskrifter</string>
+    <string name="library_lifecycle">ViewModels og skærmenes livscyklus</string>
+    <string name="library_navigation3">Navigation mellem skærme</string>
+    <string name="library_koin">Afhængighedsinjektion</string>
+    <string name="library_room">Lokal database med underskrifter</string>
+    <string name="library_sqlite">SQLite-motor indbygget i appen</string>
+    <string name="library_filekit">Valg, lagring og deling af filer</string>
+    <string name="library_compose_unstyled">Udtrækkelige værktøjspaneler</string>
+    <string name="library_activity_compose">Integration af brugerfladen med Android</string>
+    <string name="library_pdfbox_android">Indsætning af underskrifter og lagring af PDF’en</string>
+    <string name="library_pdfbox">Visning af sider og indsætning af underskrifter</string>
+
+    <string name="coming_soon_message">Kommer snart</string>
+</resources>

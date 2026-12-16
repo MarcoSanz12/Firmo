@@ -1,0 +1,169 @@
+<!-- Slovak. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">sk</string>
+
+    <string name="action_back">Späť</string>
+    <string name="action_cancel">Zrušiť</string>
+    <string name="action_delete">Odstrániť</string>
+    <string name="action_close">Zavrieť</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Podpisujte dokumenty PDF okamžite priamo vo svojom zariadení.</string>
+    <string name="home_sign_document_title">Podpísať dokument</string>
+    <string name="home_sign_document_subtitle">Vyberte PDF zo zariadenia</string>
+    <string name="home_my_signatures_title">Moje podpisy</string>
+    <string name="home_my_signatures_subtitle">Zobraziť uložené podpisy (%1$d)</string>
+    <string name="home_legal_info_description">Právne informácie a knižnice</string>
+
+    <string name="my_signatures_title">Moje podpisy</string>
+    <string name="my_signatures_new">Nový</string>
+    <string name="my_signatures_new_description">Nový podpis</string>
+    <string name="my_signatures_hint">Klepnutím na podpis ho upravíte. Pridržaním vyberiete viac podpisov.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">Vybrané: %1$d</item>
+        <item quantity="few">Vybrané: %1$d</item>
+        <item quantity="many">Vybrané: %1$d</item>
+        <item quantity="other">Vybrané: %1$d</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Zrušiť výber</string>
+    <string name="my_signatures_favorite_selected">Pridať do obľúbených alebo odstrániť</string>
+    <string name="my_signatures_delete_selected">Odstrániť vybrané</string>
+    <string name="my_signatures_back_description">Späť do hlavnej ponuky</string>
+    <string name="my_signatures_empty_title">Zatiaľ nemáte žiadne podpisy</string>
+    <string name="my_signatures_empty_message">Vytvorte si prvý podpis a používajte ho pri podpisovaní dokumentov.</string>
+    <string name="my_signatures_empty_action">Vytvoriť podpis</string>
+
+    <string name="signature_default_name">Podpis %1$d</string>
+    <string name="signature_favorite_badge">Obľúbený</string>
+    <string name="signature_last_used">Naposledy použité: %1$s</string>
+    <string name="signature_created">Vytvorené: %1$s</string>
+    <string name="signature_delete_description">Odstrániť %1$s</string>
+    <string name="signature_edit">Upraviť podpis</string>
+    <string name="signature_select">Vybrať</string>
+    <string name="signature_deselect">Odstrániť z výberu</string>
+    <string name="signature_preview_description">Ukážka: %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Odstrániť podpis?</item>
+        <item quantity="few">Odstrániť %1$d podpisy?</item>
+        <item quantity="many">Odstrániť %1$d podpisu?</item>
+        <item quantity="other">Odstrániť %1$d podpisov?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Tento podpis sa natrvalo odstráni zo zariadenia.</item>
+        <item quantity="other">Tieto podpisy sa natrvalo odstránia zo zariadenia.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nový podpis</string>
+    <string name="draw_signature_name_label">Názov podpisu</string>
+    <string name="draw_signature_subtitle">Vyberte farbu alebo gumu a nakreslite svoj podpis.</string>
+    <string name="draw_signature_ink_colors">Farba ťahu</string>
+    <string name="draw_signature_ink_default">Hlavná farba</string>
+    <string name="draw_signature_ink_blue">Modrá</string>
+    <string name="draw_signature_ink_red">Červená</string>
+    <string name="draw_signature_eraser">Guma</string>
+    <string name="draw_signature_clear">Vymazať všetko</string>
+    <string name="draw_signature_baseline">Základná čiara podpisu</string>
+    <string name="draw_signature_pad_description">Plocha na kreslenie podpisu</string>
+    <string name="draw_signature_save">Uložiť podpis</string>
+
+    <string name="sign_document_title">Podpísať dokument</string>
+    <string name="sign_document_back_description">Späť do hlavnej ponuky</string>
+    <string name="sign_document_change">Zmeniť</string>
+    <string name="sign_document_page">Strana %1$d z %2$d</string>
+    <string name="sign_document_previous_page">Predchádzajúca strana</string>
+    <string name="sign_document_next_page">Ďalšia strana</string>
+    <string name="sign_document_page_description">Strana %1$d dokumentu</string>
+    <string name="sign_document_empty_title">Vyberte PDF na podpísanie</string>
+    <string name="sign_document_empty_message">Umiestnite podpisy do dokumentu a potom ich presúvajte, otáčajte a meňte ich veľkosť. Nakoniec dokument uložte alebo zdieľajte.</string>
+    <string name="sign_document_pick">Vybrať PDF</string>
+    <string name="sign_document_drop_hint">PDF sem môžete aj presunúť.</string>
+    <string name="sign_document_drop_release">Pustením otvoríte PDF</string>
+    <string name="sign_document_hint">Presúvajte potiahnutím. Stiahnutím prstov alebo rohovým úchytom otáčate a meníte veľkosť.</string>
+    <string name="sign_document_add_signature">Pridať podpis</string>
+    <string name="sign_document_add_new_signature">Pridať nový podpis</string>
+    <string name="sign_document_picker_title">Vyberte podpis</string>
+    <string name="sign_document_picker_empty">Zatiaľ nemáte žiadne uložené podpisy.</string>
+    <string name="sign_document_place_signature">Umiestniť na stranu</string>
+    <string name="sign_document_placed_signature">Umiestnený podpis</string>
+    <string name="sign_document_delete_placement">Odstrániť podpis zo strany</string>
+    <string name="sign_document_transform_handle">Otočiť a zmeniť veľkosť</string>
+    <string name="sign_document_save">Uložiť</string>
+    <string name="sign_document_save_pdf">Uložiť PDF</string>
+    <string name="sign_document_share">Zdieľať</string>
+    <string name="sign_document_discard_title">Zahodiť podpisy?</string>
+    <string name="sign_document_discard_message">Podpisy umiestnené v tomto dokumente neboli uložené a stratia sa.</string>
+    <string name="sign_document_discard_confirm">Zahodiť</string>
+    <string name="sign_document_error_title">Niečo sa pokazilo</string>
+    <string name="sign_document_error_invalid_pdf">PDF sa nepodarilo otvoriť. Môže byť poškodené alebo chránené heslom.</string>
+    <string name="sign_document_error_save_failed">Podpísaný dokument sa nepodarilo uložiť. Skúste to znova alebo sa vráťte do hlavnej ponuky.</string>
+    <string name="sign_document_error_save_failed_title">Uloženie zlyhalo</string>
+    <string name="sign_document_error_open_failed">Nie je k dispozícii žiadna aplikácia na otvorenie PDF.</string>
+    <string name="sign_document_hide_tools">Skryť nástroje</string>
+    <string name="sign_document_show_tools">Zobraziť nástroje</string>
+    <string name="sign_document_zoom_in">Priblížiť</string>
+    <string name="sign_document_zoom_out">Oddialiť</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Obnoviť priblíženie</string>
+    <string name="sign_document_saving">Ukladá sa podpísaný dokument…</string>
+    <string name="sign_document_saved_title">Podpísaný dokument bol uložený</string>
+    <string name="sign_document_saved_message">Dokument s vašimi podpismi bol úspešne uložený.</string>
+    <string name="sign_document_open_signed">Otvoriť podpísaný dokument</string>
+    <string name="sign_document_share_signed">Zdieľať dokument</string>
+    <string name="sign_document_back_to_menu">Späť do hlavnej ponuky</string>
+    <string name="file_size_kb">%1$s kB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Právne informácie</string>
+    <string name="legal_info_back_description">Späť do hlavnej ponuky</string>
+    <string name="legal_app_display_name">Firmo - Podpisovanie PDF</string>
+    <string name="legal_about_section">O aplikácii</string>
+    <string name="legal_about_summary">Aplikácia na zobrazovanie a podpisovanie dokumentov PDF bez pripojenia na internet. Vaše súbory aj podpisy sa ukladajú iba vo vašom zariadení.</string>
+    <string name="legal_notice_section">Právne upozornenie a ochrana súkromia</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Použité knižnice</string>
+    <string name="legal_tabs_description">Sekcie právnych informácií</string>
+    <string name="legal_tab_about">O aplikácii</string>
+    <string name="legal_tab_notice">Upozornenie a súkromie</string>
+    <string name="legal_detail_back_description">Späť na Právne informácie</string>
+    <string name="legal_app_tagline">Vlastnoručný podpis bez pripojenia</string>
+    <string name="legal_purpose_title">Účel a fungovanie</string>
+    <string name="legal_purpose_body_1">%1$s je aplikácia na otváranie, kontrolu a podpisovanie dokumentov PDF priamo vo vašom zariadení, bez pripojenia na internet a bez používateľských účtov.</string>
+    <string name="legal_purpose_body_2">Podpisy si môžete nakresliť, uložiť do miestnej knižnice, obľúbené si označiť, aby ste ich hneď našli, a umiestniť ich na ľubovoľnú stranu dokumentu predtým, ako výsledné PDF uložíte alebo zdieľate.</string>
+    <string name="legal_tech_title">Technické údaje</string>
+    <string name="legal_tech_version">Nainštalovaná verzia</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Systém</string>
+    <string name="legal_tech_compatibility">Kompatibilita</string>
+    <string name="legal_tech_storage">Úložisko</string>
+    <string name="legal_tech_storage_value">Iba v zariadení</string>
+    <string name="legal_tech_last_update">Posledná aktualizácia</string>
+    <string name="legal_notice_1_title">1. Ochrana súkromia</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Platnosť podpisu</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Povolenia a miestne súbory</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kontakt a podpora</string>
+    <string name="legal_notice_contact_body">S otázkami k tomuto právnemu upozorneniu alebo s technickými problémami sa obráťte na vývojára aplikácie.</string>
+
+    <string name="library_compose_multiplatform">Multiplatformové používateľské rozhranie</string>
+    <string name="library_kotlin">Programovací jazyk aplikácie</string>
+    <string name="library_kotlinx_coroutines">Úlohy na pozadí bez blokovania rozhrania</string>
+    <string name="library_kotlinx_serialization">Ukladanie ťahov a stavu navigácie</string>
+    <string name="library_kotlinx_datetime">Dátumy vytvorenia a posledného použitia podpisov</string>
+    <string name="library_lifecycle">ViewModely a životný cyklus obrazoviek</string>
+    <string name="library_navigation3">Navigácia medzi obrazovkami</string>
+    <string name="library_koin">Vkladanie závislostí</string>
+    <string name="library_room">Miestna databáza podpisov</string>
+    <string name="library_sqlite">Databázový stroj SQLite pribalený k aplikácii</string>
+    <string name="library_filekit">Výber, ukladanie a zdieľanie súborov</string>
+    <string name="library_compose_unstyled">Vysúvacie panely nástrojov</string>
+    <string name="library_activity_compose">Integrácia rozhrania so systémom Android</string>
+    <string name="library_pdfbox_android">Vkladanie podpisov a ukladanie PDF</string>
+    <string name="library_pdfbox">Vykresľovanie strán a vkladanie podpisov</string>
+
+    <string name="coming_soon_message">Už čoskoro</string>
+</resources>

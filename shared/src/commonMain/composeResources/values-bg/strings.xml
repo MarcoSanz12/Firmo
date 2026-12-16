@@ -1,0 +1,165 @@
+<!-- Bulgarian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">bg</string>
+
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Отказ</string>
+    <string name="action_delete">Изтриване</string>
+    <string name="action_close">Затваряне</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Подписвайте PDF документи мигновено от устройството си.</string>
+    <string name="home_sign_document_title">Подписване на документ</string>
+    <string name="home_sign_document_subtitle">Изберете PDF от устройството</string>
+    <string name="home_my_signatures_title">Моите подписи</string>
+    <string name="home_my_signatures_subtitle">Запазени подписи (%1$d)</string>
+    <string name="home_legal_info_description">Правна информация и библиотеки</string>
+
+    <string name="my_signatures_title">Моите подписи</string>
+    <string name="my_signatures_new">Нов</string>
+    <string name="my_signatures_new_description">Нов подпис</string>
+    <string name="my_signatures_hint">Докоснете подпис, за да го редактирате. Задръжте, за да изберете няколко.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d избран</item>
+        <item quantity="other">%1$d избрани</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Отмяна на избора</string>
+    <string name="my_signatures_favorite_selected">Добавяне или премахване от любими</string>
+    <string name="my_signatures_delete_selected">Изтриване на избраните</string>
+    <string name="my_signatures_back_description">Назад към главното меню</string>
+    <string name="my_signatures_empty_title">Все още нямате подписи</string>
+    <string name="my_signatures_empty_message">Създайте първия си подпис, за да го използвате при подписване на документи.</string>
+    <string name="my_signatures_empty_action">Създаване на подпис</string>
+
+    <string name="signature_default_name">Подпис %1$d</string>
+    <string name="signature_favorite_badge">Любим</string>
+    <string name="signature_last_used">Последно използване: %1$s</string>
+    <string name="signature_created">Създаден: %1$s</string>
+    <string name="signature_delete_description">Изтриване на %1$s</string>
+    <string name="signature_edit">Редактиране на подписа</string>
+    <string name="signature_select">Избиране</string>
+    <string name="signature_deselect">Премахване от избора</string>
+    <string name="signature_preview_description">Визуализация на %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Да се изтрие ли подписът?</item>
+        <item quantity="other">Да се изтрият ли %1$d подписа?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Този подпис ще бъде изтрит окончателно от устройството ви.</item>
+        <item quantity="other">Тези подписи ще бъдат изтрити окончателно от устройството ви.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Нов подпис</string>
+    <string name="draw_signature_name_label">Име на подписа</string>
+    <string name="draw_signature_subtitle">Изберете цвят или гумата и нарисувайте подписа си.</string>
+    <string name="draw_signature_ink_colors">Цвят на линията</string>
+    <string name="draw_signature_ink_default">Основен цвят</string>
+    <string name="draw_signature_ink_blue">Син</string>
+    <string name="draw_signature_ink_red">Червен</string>
+    <string name="draw_signature_eraser">Гума</string>
+    <string name="draw_signature_clear">Изчистване на всичко</string>
+    <string name="draw_signature_baseline">Базова линия на подписа</string>
+    <string name="draw_signature_pad_description">Област за рисуване на подписа</string>
+    <string name="draw_signature_save">Запазване на подписа</string>
+
+    <string name="sign_document_title">Подписване на документ</string>
+    <string name="sign_document_back_description">Назад към главното меню</string>
+    <string name="sign_document_change">Промяна</string>
+    <string name="sign_document_page">Страница %1$d от %2$d</string>
+    <string name="sign_document_previous_page">Предишна страница</string>
+    <string name="sign_document_next_page">Следваща страница</string>
+    <string name="sign_document_page_description">Страница %1$d от документа</string>
+    <string name="sign_document_empty_title">Изберете PDF за подписване</string>
+    <string name="sign_document_empty_message">Поставете подписите си върху документа, след което ги премествайте, завъртайте и преоразмерявайте. Накрая го запазете или споделете.</string>
+    <string name="sign_document_pick">Избиране на PDF</string>
+    <string name="sign_document_drop_hint">Можете и да пуснете PDF файл тук.</string>
+    <string name="sign_document_drop_release">Пуснете, за да отворите PDF файла</string>
+    <string name="sign_document_hint">Плъзнете, за да преместите. Съберете пръсти или използвайте ъгловия манипулатор, за да завъртите и преоразмерите.</string>
+    <string name="sign_document_add_signature">Добавяне на подпис</string>
+    <string name="sign_document_add_new_signature">Добавяне на нов подпис</string>
+    <string name="sign_document_picker_title">Изберете подпис</string>
+    <string name="sign_document_picker_empty">Все още нямате запазени подписи.</string>
+    <string name="sign_document_place_signature">Поставяне на страницата</string>
+    <string name="sign_document_placed_signature">Поставен подпис</string>
+    <string name="sign_document_delete_placement">Премахване на подписа от страницата</string>
+    <string name="sign_document_transform_handle">Завъртане и преоразмеряване</string>
+    <string name="sign_document_save">Запазване</string>
+    <string name="sign_document_save_pdf">Запазване на PDF</string>
+    <string name="sign_document_share">Споделяне</string>
+    <string name="sign_document_discard_title">Да се отхвърлят ли подписите?</string>
+    <string name="sign_document_discard_message">Подписите, поставени в този документ, не са запазени и ще бъдат загубени.</string>
+    <string name="sign_document_discard_confirm">Отхвърляне</string>
+    <string name="sign_document_error_title">Нещо се обърка</string>
+    <string name="sign_document_error_invalid_pdf">PDF файлът не можа да се отвори. Може да е повреден или защитен с парола.</string>
+    <string name="sign_document_error_save_failed">Подписаният документ не можа да се запази. Опитайте отново или се върнете в главното меню.</string>
+    <string name="sign_document_error_save_failed_title">Неуспешно запазване</string>
+    <string name="sign_document_error_open_failed">Няма приложение, което да отвори PDF файла.</string>
+    <string name="sign_document_hide_tools">Скриване на инструментите</string>
+    <string name="sign_document_show_tools">Показване на инструментите</string>
+    <string name="sign_document_zoom_in">Увеличаване</string>
+    <string name="sign_document_zoom_out">Намаляване</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Нулиране на мащаба</string>
+    <string name="sign_document_saving">Подписаният документ се запазва…</string>
+    <string name="sign_document_saved_title">Подписаният документ е запазен</string>
+    <string name="sign_document_saved_message">Документът с вашите подписи е запазен успешно.</string>
+    <string name="sign_document_open_signed">Отваряне на подписания документ</string>
+    <string name="sign_document_share_signed">Споделяне на документа</string>
+    <string name="sign_document_back_to_menu">Назад към главното меню</string>
+    <string name="file_size_kb">%1$s КБ</string>
+    <string name="file_size_mb">%1$s МБ</string>
+
+    <string name="legal_info_title">Правна информация</string>
+    <string name="legal_info_back_description">Назад към главното меню</string>
+    <string name="legal_app_display_name">Firmo - Подписване на PDF</string>
+    <string name="legal_about_section">За приложението</string>
+    <string name="legal_about_summary">Приложение за преглед и подписване на PDF документи без интернет. Както файловете, така и подписите ви се съхраняват само на устройството ви.</string>
+    <string name="legal_notice_section">Правно известие и поверителност</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Използвани библиотеки</string>
+    <string name="legal_tabs_description">Раздели на правната информация</string>
+    <string name="legal_tab_about">За приложението</string>
+    <string name="legal_tab_notice">Известие и поверителност</string>
+    <string name="legal_detail_back_description">Назад към Правна информация</string>
+    <string name="legal_app_tagline">Саморъчен подпис без интернет</string>
+    <string name="legal_purpose_title">Предназначение и начин на работа</string>
+    <string name="legal_purpose_body_1">%1$s е приложение за отваряне, преглед и подписване на PDF документи директно от устройството ви, без интернет връзка и без потребителски акаунти.</string>
+    <string name="legal_purpose_body_2">Можете да рисувате подписите си, да ги запазвате в локалната си библиотека, да отбелязвате любимите си, за да ги намирате веднага, и да ги поставяте на всяка страница от документа, преди да запазите или споделите крайния PDF.</string>
+    <string name="legal_tech_title">Технически подробности</string>
+    <string name="legal_tech_version">Инсталирана версия</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Система</string>
+    <string name="legal_tech_compatibility">Съвместимост</string>
+    <string name="legal_tech_storage">Съхранение</string>
+    <string name="legal_tech_storage_value">Само на устройството</string>
+    <string name="legal_tech_last_update">Последна актуализация</string>
+    <string name="legal_notice_1_title">1. Поверителност</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Валидност на подписа</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Разрешения и локални файлове</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Контакт и поддръжка</string>
+    <string name="legal_notice_contact_body">При въпроси относно това правно известие или технически проблеми се свържете с разработчика на приложението.</string>
+
+    <string name="library_compose_multiplatform">Многоплатформен потребителски интерфейс</string>
+    <string name="library_kotlin">Езикът за програмиране на приложението</string>
+    <string name="library_kotlinx_coroutines">Фонови задачи без блокиране на интерфейса</string>
+    <string name="library_kotlinx_serialization">Запазване на щрихите и състоянието на навигацията</string>
+    <string name="library_kotlinx_datetime">Дати на създаване и последно използване на подписите</string>
+    <string name="library_lifecycle">ViewModel и жизнен цикъл на екраните</string>
+    <string name="library_navigation3">Навигация между екраните</string>
+    <string name="library_koin">Инжектиране на зависимости</string>
+    <string name="library_room">Локална база данни с подписи</string>
+    <string name="library_sqlite">Вграден в приложението механизъм SQLite</string>
+    <string name="library_filekit">Избиране, запазване и споделяне на файлове</string>
+    <string name="library_compose_unstyled">Плъзгащи се панели с инструменти</string>
+    <string name="library_activity_compose">Интеграция на интерфейса с Android</string>
+    <string name="library_pdfbox_android">Вграждане на подписите и запазване на PDF файла</string>
+    <string name="library_pdfbox">Изобразяване на страниците и вграждане на подписите</string>
+
+    <string name="coming_soon_message">Очаквайте скоро</string>
+</resources>

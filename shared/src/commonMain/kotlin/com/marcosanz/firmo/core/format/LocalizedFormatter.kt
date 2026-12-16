@@ -31,13 +31,21 @@ internal expect fun localizedFormatter(languageTag: String): LocalizedFormatter
  *
  * Formats follow the language of the resources actually used (`format_locale` in each
  * `values-xx/strings.xml`), not blindly the device: on a device in a language the app doesn't
- * translate, texts fall back to English, and so do dates, instead of mixing languages. When the
- * device language is the one shown, its region is kept (en-US vs en-GB, pt-BR vs pt-PT…).
+ * translate, texts fall back to English, and so do dates, instead of mixing languages.
+ *
+ * - A bare language (`en`, `de`): when the device speaks it, its region is kept (en-US vs en-GB).
+ * - A specific variant (`pt-BR`, `zh-Hans`, `sr-Latn`): used as is, because the folder serves every
+ *   variant of the language with that one (a Cyrillic Serbian device still reads Latin texts, so
+ *   its dates must be Latin too).
  */
 @Composable
 fun rememberLocalizedFormatter(): LocalizedFormatter {
     val resourcesTag = stringResource(Res.string.format_locale)
     val device = LocalLocale.current
-    val tag = if (device.language == resourcesTag.substringBefore('-')) device.toLanguageTag() else resourcesTag
+    val tag = when {
+        '-' in resourcesTag -> resourcesTag
+        device.language == resourcesTag -> device.toLanguageTag()
+        else -> resourcesTag
+    }
     return remember(tag) { localizedFormatter(tag) }
 }

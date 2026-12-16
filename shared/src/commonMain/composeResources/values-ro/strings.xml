@@ -1,0 +1,168 @@
+<!-- Romanian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">ro</string>
+
+    <string name="action_back">Înapoi</string>
+    <string name="action_cancel">Anulați</string>
+    <string name="action_delete">Ștergeți</string>
+    <string name="action_close">Închideți</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Semnați documente PDF instantaneu, direct de pe dispozitiv.</string>
+    <string name="home_sign_document_title">Semnați un document</string>
+    <string name="home_sign_document_subtitle">Alegeți un PDF de pe dispozitiv</string>
+    <string name="home_my_signatures_title">Semnăturile mele</string>
+    <string name="home_my_signatures_subtitle">Vedeți semnăturile salvate (%1$d)</string>
+    <string name="home_legal_info_description">Informații legale și biblioteci</string>
+
+    <string name="my_signatures_title">Semnăturile mele</string>
+    <string name="my_signatures_new">Nouă</string>
+    <string name="my_signatures_new_description">Semnătură nouă</string>
+    <string name="my_signatures_hint">Atingeți o semnătură pentru a o edita. Atingeți lung pentru a selecta mai multe.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d selectată</item>
+        <item quantity="few">%1$d selectate</item>
+        <item quantity="other">%1$d selectate</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Anulați selecția</string>
+    <string name="my_signatures_favorite_selected">Adăugați la favorite sau eliminați</string>
+    <string name="my_signatures_delete_selected">Ștergeți selecția</string>
+    <string name="my_signatures_back_description">Înapoi la meniul principal</string>
+    <string name="my_signatures_empty_title">Nu aveți încă semnături</string>
+    <string name="my_signatures_empty_message">Creați prima semnătură pentru a o folosi când semnați documente.</string>
+    <string name="my_signatures_empty_action">Creați o semnătură</string>
+
+    <string name="signature_default_name">Semnătura %1$d</string>
+    <string name="signature_favorite_badge">Favorită</string>
+    <string name="signature_last_used">Ultima utilizare: %1$s</string>
+    <string name="signature_created">Creată: %1$s</string>
+    <string name="signature_delete_description">Ștergeți %1$s</string>
+    <string name="signature_edit">Editați semnătura</string>
+    <string name="signature_select">Selectați</string>
+    <string name="signature_deselect">Eliminați din selecție</string>
+    <string name="signature_preview_description">Previzualizare %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Ștergeți semnătura?</item>
+        <item quantity="few">Ștergeți %1$d semnături?</item>
+        <item quantity="other">Ștergeți %1$d de semnături?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Această semnătură va fi ștearsă definitiv de pe dispozitiv.</item>
+        <item quantity="few">Aceste semnături vor fi șterse definitiv de pe dispozitiv.</item>
+        <item quantity="other">Aceste semnături vor fi șterse definitiv de pe dispozitiv.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Semnătură nouă</string>
+    <string name="draw_signature_name_label">Numele semnăturii</string>
+    <string name="draw_signature_subtitle">Alegeți o culoare sau radiera și desenați semnătura.</string>
+    <string name="draw_signature_ink_colors">Culoarea liniei</string>
+    <string name="draw_signature_ink_default">Culoare principală</string>
+    <string name="draw_signature_ink_blue">Albastru</string>
+    <string name="draw_signature_ink_red">Roșu</string>
+    <string name="draw_signature_eraser">Radieră</string>
+    <string name="draw_signature_clear">Ștergeți tot</string>
+    <string name="draw_signature_baseline">Linia de bază a semnăturii</string>
+    <string name="draw_signature_pad_description">Zona de desenare a semnăturii</string>
+    <string name="draw_signature_save">Salvați semnătura</string>
+
+    <string name="sign_document_title">Semnați un document</string>
+    <string name="sign_document_back_description">Înapoi la meniul principal</string>
+    <string name="sign_document_change">Schimbați</string>
+    <string name="sign_document_page">Pagina %1$d din %2$d</string>
+    <string name="sign_document_previous_page">Pagina anterioară</string>
+    <string name="sign_document_next_page">Pagina următoare</string>
+    <string name="sign_document_page_description">Pagina %1$d a documentului</string>
+    <string name="sign_document_empty_title">Alegeți un PDF de semnat</string>
+    <string name="sign_document_empty_message">Plasați semnăturile pe document, apoi mutați-le, rotiți-le și redimensionați-le. La final, salvați-l sau trimiteți-l.</string>
+    <string name="sign_document_pick">Alegeți PDF</string>
+    <string name="sign_document_drop_hint">Puteți și să trageți un PDF aici.</string>
+    <string name="sign_document_drop_release">Eliberați pentru a deschide PDF-ul</string>
+    <string name="sign_document_hint">Trageți pentru a muta. Ciupiți sau folosiți mânerul din colț pentru a roti și redimensiona.</string>
+    <string name="sign_document_add_signature">Adăugați o semnătură</string>
+    <string name="sign_document_add_new_signature">Adăugați o semnătură nouă</string>
+    <string name="sign_document_picker_title">Alegeți o semnătură</string>
+    <string name="sign_document_picker_empty">Nu aveți încă semnături salvate.</string>
+    <string name="sign_document_place_signature">Plasați pe pagină</string>
+    <string name="sign_document_placed_signature">Semnătură plasată</string>
+    <string name="sign_document_delete_placement">Eliminați semnătura de pe pagină</string>
+    <string name="sign_document_transform_handle">Rotiți și redimensionați</string>
+    <string name="sign_document_save">Salvați</string>
+    <string name="sign_document_save_pdf">Salvați PDF-ul</string>
+    <string name="sign_document_share">Trimiteți</string>
+    <string name="sign_document_discard_title">Renunțați la semnături?</string>
+    <string name="sign_document_discard_message">Semnăturile plasate pe acest document nu au fost salvate și se vor pierde.</string>
+    <string name="sign_document_discard_confirm">Renunțați</string>
+    <string name="sign_document_error_title">A apărut o problemă</string>
+    <string name="sign_document_error_invalid_pdf">PDF-ul nu a putut fi deschis. Poate fi deteriorat sau protejat cu parolă.</string>
+    <string name="sign_document_error_save_failed">Documentul semnat nu a putut fi salvat. Încercați din nou sau reveniți la meniul principal.</string>
+    <string name="sign_document_error_save_failed_title">Nu s-a putut salva</string>
+    <string name="sign_document_error_open_failed">Nu există nicio aplicație care să poată deschide PDF-ul.</string>
+    <string name="sign_document_hide_tools">Ascundeți instrumentele</string>
+    <string name="sign_document_show_tools">Afișați instrumentele</string>
+    <string name="sign_document_zoom_in">Măriți</string>
+    <string name="sign_document_zoom_out">Micșorați</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Resetați zoomul</string>
+    <string name="sign_document_saving">Se salvează documentul semnat…</string>
+    <string name="sign_document_saved_title">Documentul semnat a fost salvat</string>
+    <string name="sign_document_saved_message">Documentul cu semnăturile dvs. a fost salvat.</string>
+    <string name="sign_document_open_signed">Deschideți documentul semnat</string>
+    <string name="sign_document_share_signed">Trimiteți documentul</string>
+    <string name="sign_document_back_to_menu">Înapoi la meniul principal</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Informații legale</string>
+    <string name="legal_info_back_description">Înapoi la meniul principal</string>
+    <string name="legal_app_display_name">Firmo - Semnare PDF</string>
+    <string name="legal_about_section">Despre aplicație</string>
+    <string name="legal_about_summary">Aplicație pentru vizualizarea și semnarea documentelor PDF fără conexiune la internet. Atât fișierele, cât și semnăturile dvs. sunt stocate doar pe dispozitiv.</string>
+    <string name="legal_notice_section">Notă legală și confidențialitate</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Biblioteci utilizate</string>
+    <string name="legal_tabs_description">Secțiunile informațiilor legale</string>
+    <string name="legal_tab_about">Despre aplicație</string>
+    <string name="legal_tab_notice">Notă și confidențialitate</string>
+    <string name="legal_detail_back_description">Înapoi la Informații legale</string>
+    <string name="legal_app_tagline">Semnătură olografă fără internet</string>
+    <string name="legal_purpose_title">Scop și funcționare</string>
+    <string name="legal_purpose_body_1">%1$s este o aplicație pentru deschiderea, revizuirea și semnarea documentelor PDF direct de pe dispozitiv, fără conexiune la internet și fără conturi de utilizator.</string>
+    <string name="legal_purpose_body_2">Puteți să vă desenați semnăturile, să le salvați în biblioteca locală, să le marcați pe cele favorite pentru a le găsi imediat și să le plasați pe orice pagină a documentului înainte de a salva sau a trimite PDF-ul final.</string>
+    <string name="legal_tech_title">Detalii tehnice</string>
+    <string name="legal_tech_version">Versiunea instalată</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistem</string>
+    <string name="legal_tech_compatibility">Compatibilitate</string>
+    <string name="legal_tech_storage">Stocare</string>
+    <string name="legal_tech_storage_value">Doar pe dispozitiv</string>
+    <string name="legal_tech_last_update">Ultima actualizare</string>
+    <string name="legal_notice_1_title">1. Confidențialitate</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Valabilitatea semnăturii</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Permisiuni și fișiere locale</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Contact și asistență</string>
+    <string name="legal_notice_contact_body">Pentru întrebări despre această notă legală sau probleme tehnice, contactați dezvoltatorul aplicației.</string>
+
+    <string name="library_compose_multiplatform">Interfață de utilizator multiplatformă</string>
+    <string name="library_kotlin">Limbajul de programare al aplicației</string>
+    <string name="library_kotlinx_coroutines">Sarcini în fundal fără a bloca interfața</string>
+    <string name="library_kotlinx_serialization">Salvarea liniilor și a stării de navigare</string>
+    <string name="library_kotlinx_datetime">Datele de creare și de ultimă utilizare ale semnăturilor</string>
+    <string name="library_lifecycle">ViewModel-uri și ciclul de viață al ecranelor</string>
+    <string name="library_navigation3">Navigarea între ecrane</string>
+    <string name="library_koin">Injectarea dependențelor</string>
+    <string name="library_room">Baza de date locală a semnăturilor</string>
+    <string name="library_sqlite">Motor SQLite inclus în aplicație</string>
+    <string name="library_filekit">Alegerea, salvarea și trimiterea fișierelor</string>
+    <string name="library_compose_unstyled">Panouri de instrumente glisante</string>
+    <string name="library_activity_compose">Integrarea interfeței cu Android</string>
+    <string name="library_pdfbox_android">Inserarea semnăturilor și salvarea PDF-ului</string>
+    <string name="library_pdfbox">Randarea paginilor și inserarea semnăturilor</string>
+
+    <string name="coming_soon_message">În curând</string>
+</resources>

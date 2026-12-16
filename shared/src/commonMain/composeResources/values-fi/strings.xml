@@ -1,0 +1,165 @@
+<!-- Finnish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">fi</string>
+
+    <string name="action_back">Takaisin</string>
+    <string name="action_cancel">Peruuta</string>
+    <string name="action_delete">Poista</string>
+    <string name="action_close">Sulje</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Allekirjoita PDF-asiakirjoja heti laitteellasi.</string>
+    <string name="home_sign_document_title">Allekirjoita asiakirja</string>
+    <string name="home_sign_document_subtitle">Valitse PDF laitteelta</string>
+    <string name="home_my_signatures_title">Omat allekirjoitukset</string>
+    <string name="home_my_signatures_subtitle">Näytä tallennetut allekirjoitukset (%1$d)</string>
+    <string name="home_legal_info_description">Oikeudelliset tiedot ja kirjastot</string>
+
+    <string name="my_signatures_title">Omat allekirjoitukset</string>
+    <string name="my_signatures_new">Uusi</string>
+    <string name="my_signatures_new_description">Uusi allekirjoitus</string>
+    <string name="my_signatures_hint">Muokkaa allekirjoitusta napauttamalla sitä. Valitse useita painamalla pitkään.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d valittu</item>
+        <item quantity="other">%1$d valittu</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Peruuta valinta</string>
+    <string name="my_signatures_favorite_selected">Lisää suosikkeihin tai poista suosikeista</string>
+    <string name="my_signatures_delete_selected">Poista valitut</string>
+    <string name="my_signatures_back_description">Takaisin päävalikkoon</string>
+    <string name="my_signatures_empty_title">Ei vielä allekirjoituksia</string>
+    <string name="my_signatures_empty_message">Luo ensimmäinen allekirjoituksesi, niin voit käyttää sitä asiakirjojen allekirjoittamiseen.</string>
+    <string name="my_signatures_empty_action">Luo allekirjoitus</string>
+
+    <string name="signature_default_name">Allekirjoitus %1$d</string>
+    <string name="signature_favorite_badge">Suosikki</string>
+    <string name="signature_last_used">Viimeksi käytetty: %1$s</string>
+    <string name="signature_created">Luotu: %1$s</string>
+    <string name="signature_delete_description">Poista %1$s</string>
+    <string name="signature_edit">Muokkaa allekirjoitusta</string>
+    <string name="signature_select">Valitse</string>
+    <string name="signature_deselect">Poista valinnasta</string>
+    <string name="signature_preview_description">Esikatselu: %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Poistetaanko allekirjoitus?</item>
+        <item quantity="other">Poistetaanko %1$d allekirjoitusta?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Allekirjoitus poistetaan laitteeltasi pysyvästi.</item>
+        <item quantity="other">Allekirjoitukset poistetaan laitteeltasi pysyvästi.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Uusi allekirjoitus</string>
+    <string name="draw_signature_name_label">Allekirjoituksen nimi</string>
+    <string name="draw_signature_subtitle">Valitse väri tai pyyhekumi ja piirrä allekirjoituksesi.</string>
+    <string name="draw_signature_ink_colors">Viivan väri</string>
+    <string name="draw_signature_ink_default">Pääväri</string>
+    <string name="draw_signature_ink_blue">Sininen</string>
+    <string name="draw_signature_ink_red">Punainen</string>
+    <string name="draw_signature_eraser">Pyyhekumi</string>
+    <string name="draw_signature_clear">Tyhjennä kaikki</string>
+    <string name="draw_signature_baseline">Allekirjoituksen perusviiva</string>
+    <string name="draw_signature_pad_description">Allekirjoituksen piirtoalue</string>
+    <string name="draw_signature_save">Tallenna allekirjoitus</string>
+
+    <string name="sign_document_title">Allekirjoita asiakirja</string>
+    <string name="sign_document_back_description">Takaisin päävalikkoon</string>
+    <string name="sign_document_change">Vaihda</string>
+    <string name="sign_document_page">Sivu %1$d/%2$d</string>
+    <string name="sign_document_previous_page">Edellinen sivu</string>
+    <string name="sign_document_next_page">Seuraava sivu</string>
+    <string name="sign_document_page_description">Asiakirjan sivu %1$d</string>
+    <string name="sign_document_empty_title">Valitse allekirjoitettava PDF</string>
+    <string name="sign_document_empty_message">Sijoita allekirjoituksesi asiakirjaan ja siirrä, kierrä ja muuta niiden kokoa. Tallenna tai jaa asiakirja, kun olet valmis.</string>
+    <string name="sign_document_pick">Valitse PDF</string>
+    <string name="sign_document_drop_hint">Voit myös pudottaa PDF-tiedoston tähän.</string>
+    <string name="sign_document_drop_release">Avaa PDF päästämällä irti</string>
+    <string name="sign_document_hint">Siirrä vetämällä. Kierrä ja muuta kokoa nipistämällä tai kulmakahvalla.</string>
+    <string name="sign_document_add_signature">Lisää allekirjoitus</string>
+    <string name="sign_document_add_new_signature">Lisää uusi allekirjoitus</string>
+    <string name="sign_document_picker_title">Valitse allekirjoitus</string>
+    <string name="sign_document_picker_empty">Sinulla ei ole vielä tallennettuja allekirjoituksia.</string>
+    <string name="sign_document_place_signature">Sijoita sivulle</string>
+    <string name="sign_document_placed_signature">Sijoitettu allekirjoitus</string>
+    <string name="sign_document_delete_placement">Poista allekirjoitus sivulta</string>
+    <string name="sign_document_transform_handle">Kierrä ja muuta kokoa</string>
+    <string name="sign_document_save">Tallenna</string>
+    <string name="sign_document_save_pdf">Tallenna PDF</string>
+    <string name="sign_document_share">Jaa</string>
+    <string name="sign_document_discard_title">Hylätäänkö allekirjoitukset?</string>
+    <string name="sign_document_discard_message">Tähän asiakirjaan sijoitettuja allekirjoituksia ei ole tallennettu, ja ne menetetään.</string>
+    <string name="sign_document_discard_confirm">Hylkää</string>
+    <string name="sign_document_error_title">Jokin meni vikaan</string>
+    <string name="sign_document_error_invalid_pdf">PDF-tiedostoa ei voitu avata. Se voi olla vioittunut tai salasanalla suojattu.</string>
+    <string name="sign_document_error_save_failed">Allekirjoitettua asiakirjaa ei voitu tallentaa. Yritä uudelleen tai palaa päävalikkoon.</string>
+    <string name="sign_document_error_save_failed_title">Tallennus epäonnistui</string>
+    <string name="sign_document_error_open_failed">PDF-tiedoston avaamiseen ei ole sovellusta.</string>
+    <string name="sign_document_hide_tools">Piilota työkalut</string>
+    <string name="sign_document_show_tools">Näytä työkalut</string>
+    <string name="sign_document_zoom_in">Lähennä</string>
+    <string name="sign_document_zoom_out">Loitonna</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Palauta zoomaus</string>
+    <string name="sign_document_saving">Tallennetaan allekirjoitettua asiakirjaa…</string>
+    <string name="sign_document_saved_title">Allekirjoitettu asiakirja tallennettu</string>
+    <string name="sign_document_saved_message">Allekirjoituksesi sisältävä asiakirja on tallennettu.</string>
+    <string name="sign_document_open_signed">Avaa allekirjoitettu asiakirja</string>
+    <string name="sign_document_share_signed">Jaa asiakirja</string>
+    <string name="sign_document_back_to_menu">Takaisin päävalikkoon</string>
+    <string name="file_size_kb">%1$s kt</string>
+    <string name="file_size_mb">%1$s Mt</string>
+
+    <string name="legal_info_title">Oikeudelliset tiedot</string>
+    <string name="legal_info_back_description">Takaisin päävalikkoon</string>
+    <string name="legal_app_display_name">Firmo - Allekirjoita PDF</string>
+    <string name="legal_about_section">Tietoja sovelluksesta</string>
+    <string name="legal_about_summary">Sovellus PDF-asiakirjojen katseluun ja allekirjoittamiseen ilman verkkoyhteyttä. Tiedostosi ja allekirjoituksesi tallennetaan vain laitteellesi.</string>
+    <string name="legal_notice_section">Oikeudellinen huomautus ja tietosuoja</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Käytetyt kirjastot</string>
+    <string name="legal_tabs_description">Oikeudellisten tietojen osiot</string>
+    <string name="legal_tab_about">Tietoja</string>
+    <string name="legal_tab_notice">Huomautus ja tietosuoja</string>
+    <string name="legal_detail_back_description">Takaisin oikeudellisiin tietoihin</string>
+    <string name="legal_app_tagline">Käsin piirretty allekirjoitus ilman verkkoa</string>
+    <string name="legal_purpose_title">Tarkoitus ja toiminta</string>
+    <string name="legal_purpose_body_1">%1$s on sovellus, jolla avaat, tarkistat ja allekirjoitat PDF-asiakirjoja suoraan laitteellasi ilman internetyhteyttä tai käyttäjätilejä.</string>
+    <string name="legal_purpose_body_2">Voit piirtää allekirjoituksesi, tallentaa ne paikalliseen kirjastoosi, merkitä suosikit löytääksesi ne heti ja sijoittaa ne asiakirjan mille tahansa sivulle ennen kuin tallennat tai jaat valmiin PDF-tiedoston.</string>
+    <string name="legal_tech_title">Tekniset tiedot</string>
+    <string name="legal_tech_version">Asennettu versio</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Järjestelmä</string>
+    <string name="legal_tech_compatibility">Yhteensopivuus</string>
+    <string name="legal_tech_storage">Tallennus</string>
+    <string name="legal_tech_storage_value">Vain laitteella</string>
+    <string name="legal_tech_last_update">Viimeisin päivitys</string>
+    <string name="legal_notice_1_title">1. Tietosuoja</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Allekirjoituksen pätevyys</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Käyttöoikeudet ja paikalliset tiedostot</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Yhteystiedot ja tuki</string>
+    <string name="legal_notice_contact_body">Jos sinulla on kysyttävää tästä oikeudellisesta huomautuksesta tai teknisiä ongelmia, ota yhteyttä sovelluksen kehittäjään.</string>
+
+    <string name="library_compose_multiplatform">Monialustainen käyttöliittymä</string>
+    <string name="library_kotlin">Sovelluksen ohjelmointikieli</string>
+    <string name="library_kotlinx_coroutines">Taustatehtävät käyttöliittymää estämättä</string>
+    <string name="library_kotlinx_serialization">Viivojen ja navigoinnin tilan tallennus</string>
+    <string name="library_kotlinx_datetime">Allekirjoitusten luonti- ja käyttöpäivät</string>
+    <string name="library_lifecycle">ViewModelit ja näkymien elinkaari</string>
+    <string name="library_navigation3">Siirtyminen näkymästä toiseen</string>
+    <string name="library_koin">Riippuvuuksien injektointi</string>
+    <string name="library_room">Allekirjoitusten paikallinen tietokanta</string>
+    <string name="library_sqlite">Sovellukseen sisältyvä SQLite-moottori</string>
+    <string name="library_filekit">Tiedostojen valinta, tallennus ja jakaminen</string>
+    <string name="library_compose_unstyled">Liukuvat työkalupaneelit</string>
+    <string name="library_activity_compose">Käyttöliittymän integrointi Androidiin</string>
+    <string name="library_pdfbox_android">Allekirjoitusten upotus ja PDF:n tallennus</string>
+    <string name="library_pdfbox">Sivujen piirto ja allekirjoitusten upotus</string>
+
+    <string name="coming_soon_message">Tulossa pian</string>
+</resources>

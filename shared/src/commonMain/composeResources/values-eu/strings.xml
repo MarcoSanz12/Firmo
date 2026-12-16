@@ -1,0 +1,165 @@
+<!-- Basque. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">eu</string>
+
+    <string name="action_back">Itzuli</string>
+    <string name="action_cancel">Utzi</string>
+    <string name="action_delete">Ezabatu</string>
+    <string name="action_close">Itxi</string>
+    <string name="action_ok">Ados</string>
+
+    <string name="home_tagline">Sinatu PDF dokumentuak berehala zure gailutik.</string>
+    <string name="home_sign_document_title">Sinatu dokumentua</string>
+    <string name="home_sign_document_subtitle">Aukeratu gailuko PDF bat</string>
+    <string name="home_my_signatures_title">Nire sinadurak</string>
+    <string name="home_my_signatures_subtitle">Ikusi gordetako sinadurak (%1$d)</string>
+    <string name="home_legal_info_description">Lege-informazioa eta liburutegiak</string>
+
+    <string name="my_signatures_title">Nire sinadurak</string>
+    <string name="my_signatures_new">Berria</string>
+    <string name="my_signatures_new_description">Sinadura berria</string>
+    <string name="my_signatures_hint">Sakatu sinadura bat editatzeko. Eduki sakatuta batzuk hautatzeko.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d hautatuta</item>
+        <item quantity="other">%1$d hautatuta</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Utzi hautapena</string>
+    <string name="my_signatures_favorite_selected">Markatu edo kendu gogokoetatik</string>
+    <string name="my_signatures_delete_selected">Ezabatu hautatutakoak</string>
+    <string name="my_signatures_back_description">Itzuli menu nagusira</string>
+    <string name="my_signatures_empty_title">Oraindik ez duzu sinadurarik</string>
+    <string name="my_signatures_empty_message">Sortu zure lehen sinadura dokumentuak sinatzean erabiltzeko.</string>
+    <string name="my_signatures_empty_action">Sortu sinadura</string>
+
+    <string name="signature_default_name">%1$d. sinadura</string>
+    <string name="signature_favorite_badge">Gogokoa</string>
+    <string name="signature_last_used">Azken erabilera: %1$s</string>
+    <string name="signature_created">Sortze-data: %1$s</string>
+    <string name="signature_delete_description">Ezabatu %1$s</string>
+    <string name="signature_edit">Editatu sinadura</string>
+    <string name="signature_select">Hautatu</string>
+    <string name="signature_deselect">Kendu hautapenetik</string>
+    <string name="signature_preview_description">%1$s sinaduraren aurrebista</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Sinadura ezabatu nahi duzu?</item>
+        <item quantity="other">%1$d sinadura ezabatu nahi dituzu?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Sinadura hau betiko ezabatuko da zure gailutik.</item>
+        <item quantity="other">Sinadura hauek betiko ezabatuko dira zure gailutik.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Sinadura berria</string>
+    <string name="draw_signature_name_label">Sinaduraren izena</string>
+    <string name="draw_signature_subtitle">Aukeratu kolore bat edo borragoma, eta marraztu zure sinadura.</string>
+    <string name="draw_signature_ink_colors">Trazuaren kolorea</string>
+    <string name="draw_signature_ink_default">Kolore nagusia</string>
+    <string name="draw_signature_ink_blue">Urdina</string>
+    <string name="draw_signature_ink_red">Gorria</string>
+    <string name="draw_signature_eraser">Borragoma</string>
+    <string name="draw_signature_clear">Garbitu dena</string>
+    <string name="draw_signature_baseline">Sinaduraren oinarri-lerroa</string>
+    <string name="draw_signature_pad_description">Sinadura marrazteko eremua</string>
+    <string name="draw_signature_save">Gorde sinadura</string>
+
+    <string name="sign_document_title">Sinatu dokumentua</string>
+    <string name="sign_document_back_description">Itzuli menu nagusira</string>
+    <string name="sign_document_change">Aldatu</string>
+    <string name="sign_document_page">%1$d/%2$d orria</string>
+    <string name="sign_document_previous_page">Aurreko orria</string>
+    <string name="sign_document_next_page">Hurrengo orria</string>
+    <string name="sign_document_page_description">Dokumentuaren %1$d. orria</string>
+    <string name="sign_document_empty_title">Aukeratu sinatzeko PDF bat</string>
+    <string name="sign_document_empty_message">Jarri zure sinadurak dokumentuan, eta mugitu, biratu eta aldatu haien tamaina. Amaitzean, gorde edo partekatu.</string>
+    <string name="sign_document_pick">Aukeratu PDFa</string>
+    <string name="sign_document_drop_hint">PDF bat hona arrastatu ere egin dezakezu.</string>
+    <string name="sign_document_drop_release">Askatu PDFa irekitzeko</string>
+    <string name="sign_document_hint">Arrastatu mugitzeko. Atximurtu edo erabili izkinako heldulekua biratzeko eta tamaina aldatzeko.</string>
+    <string name="sign_document_add_signature">Gehitu sinadura</string>
+    <string name="sign_document_add_new_signature">Gehitu sinadura berria</string>
+    <string name="sign_document_picker_title">Aukeratu sinadura bat</string>
+    <string name="sign_document_picker_empty">Oraindik ez duzu sinadurarik gordeta.</string>
+    <string name="sign_document_place_signature">Jarri orrian</string>
+    <string name="sign_document_placed_signature">Jarritako sinadura</string>
+    <string name="sign_document_delete_placement">Kendu sinadura orritik</string>
+    <string name="sign_document_transform_handle">Biratu eta aldatu tamaina</string>
+    <string name="sign_document_save">Gorde</string>
+    <string name="sign_document_save_pdf">Gorde PDFa</string>
+    <string name="sign_document_share">Partekatu</string>
+    <string name="sign_document_discard_title">Sinadurak baztertu nahi dituzu?</string>
+    <string name="sign_document_discard_message">Dokumentu honetan jarritako sinadurak ez dira gorde, eta galdu egingo dira.</string>
+    <string name="sign_document_discard_confirm">Baztertu</string>
+    <string name="sign_document_error_title">Arazo bat izan da</string>
+    <string name="sign_document_error_invalid_pdf">Ezin izan da PDFa ireki. Baliteke hondatuta egotea edo pasahitzez babestuta egotea.</string>
+    <string name="sign_document_error_save_failed">Ezin izan da sinatutako dokumentua gorde. Saiatu berriro edo itzuli menu nagusira.</string>
+    <string name="sign_document_error_save_failed_title">Ezin izan da gorde</string>
+    <string name="sign_document_error_open_failed">Ez dago PDFa irekitzeko aplikaziorik.</string>
+    <string name="sign_document_hide_tools">Ezkutatu tresnak</string>
+    <string name="sign_document_show_tools">Erakutsi tresnak</string>
+    <string name="sign_document_zoom_in">Handiagotu</string>
+    <string name="sign_document_zoom_out">Txikiagotu</string>
+    <string name="sign_document_zoom_level">% %1$d</string>
+    <string name="sign_document_zoom_reset">Berrezarri zooma</string>
+    <string name="sign_document_saving">Sinatutako dokumentua gordetzen…</string>
+    <string name="sign_document_saved_title">Sinatutako dokumentua gorde da</string>
+    <string name="sign_document_saved_message">Zure sinadurak dituen dokumentua behar bezala gorde da.</string>
+    <string name="sign_document_open_signed">Ireki sinatutako dokumentua</string>
+    <string name="sign_document_share_signed">Partekatu dokumentua</string>
+    <string name="sign_document_back_to_menu">Itzuli menu nagusira</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Lege-informazioa</string>
+    <string name="legal_info_back_description">Itzuli menu nagusira</string>
+    <string name="legal_app_display_name">Firmo - Sinatu PDFak</string>
+    <string name="legal_about_section">Aplikazioari buruz</string>
+    <string name="legal_about_summary">PDF dokumentuak konexiorik gabe ikusteko eta sinatzeko aplikazioa. Zure fitxategiak eta sinadurak zure gailuan bakarrik gordetzen dira.</string>
+    <string name="legal_notice_section">Lege-oharra eta pribatutasuna</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Erabilitako liburutegiak</string>
+    <string name="legal_tabs_description">Lege-informazioaren atalak</string>
+    <string name="legal_tab_about">Aplikazioari buruz</string>
+    <string name="legal_tab_notice">Oharra eta pribatutasuna</string>
+    <string name="legal_detail_back_description">Itzuli lege-informaziora</string>
+    <string name="legal_app_tagline">Eskuzko sinadura, konexiorik gabe</string>
+    <string name="legal_purpose_title">Helburua eta funtzionamendua</string>
+    <string name="legal_purpose_body_1">%1$s PDF dokumentuak zure gailutik bertatik irekitzeko, berrikusteko eta sinatzeko aplikazioa da, interneteko konexiorik eta erabiltzaile-konturik gabe.</string>
+    <string name="legal_purpose_body_2">Zure sinadurak marraztu, tokiko liburutegian gorde, gogokoenak markatu berehala aurkitzeko, eta dokumentuko edozein orritan jar ditzakezu azken PDFa gorde edo partekatu aurretik.</string>
+    <string name="legal_tech_title">Xehetasun teknikoak</string>
+    <string name="legal_tech_version">Instalatutako bertsioa</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistema</string>
+    <string name="legal_tech_compatibility">Bateragarritasuna</string>
+    <string name="legal_tech_storage">Biltegiratzea</string>
+    <string name="legal_tech_storage_value">Gailuan bakarrik</string>
+    <string name="legal_tech_last_update">Azken eguneratzea</string>
+    <string name="legal_notice_1_title">1. Pribatutasuna</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Sinaduraren baliozkotasuna</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Baimenak eta tokiko fitxategiak</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Harremana eta laguntza</string>
+    <string name="legal_notice_contact_body">Lege-ohar honi buruzko galderak edo arazo teknikoak badituzu, jarri harremanetan aplikazioaren garatzailearekin.</string>
+
+    <string name="library_compose_multiplatform">Plataforma anitzeko erabiltzaile-interfazea</string>
+    <string name="library_kotlin">Aplikazioaren programazio-lengoaia</string>
+    <string name="library_kotlinx_coroutines">Atzeko planoko lanak, interfazea blokeatu gabe</string>
+    <string name="library_kotlinx_serialization">Trazuak eta nabigazio-egoera gordetzea</string>
+    <string name="library_kotlinx_datetime">Sinaduren sortze- eta azken erabilera-datak</string>
+    <string name="library_lifecycle">ViewModel-ak eta pantailen bizi-zikloa</string>
+    <string name="library_navigation3">Pantailen arteko nabigazioa</string>
+    <string name="library_koin">Mendekotasunen injekzioa</string>
+    <string name="library_room">Sinaduren tokiko datu-basea</string>
+    <string name="library_sqlite">Aplikazioan txertatutako SQLite motorra</string>
+    <string name="library_filekit">Fitxategiak aukeratzea, gordetzea eta partekatzea</string>
+    <string name="library_compose_unstyled">Tresna-panel irristagarriak</string>
+    <string name="library_activity_compose">Interfazearen integrazioa Android-ekin</string>
+    <string name="library_pdfbox_android">Sinadurak txertatzea eta PDFa gordetzea</string>
+    <string name="library_pdfbox">Orriak errendatzea eta sinadurak txertatzea</string>
+
+    <string name="coming_soon_message">Laster</string>
+</resources>

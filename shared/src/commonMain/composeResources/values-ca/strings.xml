@@ -1,0 +1,165 @@
+<!-- Catalan. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">ca</string>
+
+    <string name="action_back">Tornar</string>
+    <string name="action_cancel">Cancel·la</string>
+    <string name="action_delete">Suprimeix</string>
+    <string name="action_close">Tanca</string>
+    <string name="action_ok">D’acord</string>
+
+    <string name="home_tagline">Signa documents PDF a l’instant des del teu dispositiu.</string>
+    <string name="home_sign_document_title">Signar document</string>
+    <string name="home_sign_document_subtitle">Tria un PDF del dispositiu</string>
+    <string name="home_my_signatures_title">Les meves signatures</string>
+    <string name="home_my_signatures_subtitle">Mostra les signatures desades (%1$d)</string>
+    <string name="home_legal_info_description">Informació legal i biblioteques</string>
+
+    <string name="my_signatures_title">Les meves signatures</string>
+    <string name="my_signatures_new">Nova</string>
+    <string name="my_signatures_new_description">Nova signatura</string>
+    <string name="my_signatures_hint">Toca una signatura per editar-la. Mantén-la premuda per seleccionar-ne diverses.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionades</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Cancel·la la selecció</string>
+    <string name="my_signatures_favorite_selected">Marca o desmarca com a preferides</string>
+    <string name="my_signatures_delete_selected">Suprimeix les seleccionades</string>
+    <string name="my_signatures_back_description">Torna al menú principal</string>
+    <string name="my_signatures_empty_title">Encara no tens signatures</string>
+    <string name="my_signatures_empty_message">Crea la teva primera signatura per fer-la servir quan signis documents.</string>
+    <string name="my_signatures_empty_action">Crea una signatura</string>
+
+    <string name="signature_default_name">Signatura %1$d</string>
+    <string name="signature_favorite_badge">Preferida</string>
+    <string name="signature_last_used">Últim ús: %1$s</string>
+    <string name="signature_created">Creada: %1$s</string>
+    <string name="signature_delete_description">Suprimeix %1$s</string>
+    <string name="signature_edit">Edita la signatura</string>
+    <string name="signature_select">Selecciona</string>
+    <string name="signature_deselect">Treu de la selecció</string>
+    <string name="signature_preview_description">Previsualització de %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Vols suprimir la signatura?</item>
+        <item quantity="other">Vols suprimir %1$d signatures?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Aquesta signatura s’esborrarà del teu dispositiu de manera permanent.</item>
+        <item quantity="other">Aquestes signatures s’esborraran del teu dispositiu de manera permanent.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nova signatura</string>
+    <string name="draw_signature_name_label">Nom de la signatura</string>
+    <string name="draw_signature_subtitle">Tria un color o la goma i traça la teva signatura.</string>
+    <string name="draw_signature_ink_colors">Color del traç</string>
+    <string name="draw_signature_ink_default">Color principal</string>
+    <string name="draw_signature_ink_blue">Blau</string>
+    <string name="draw_signature_ink_red">Vermell</string>
+    <string name="draw_signature_eraser">Goma</string>
+    <string name="draw_signature_clear">Esborra-ho tot</string>
+    <string name="draw_signature_baseline">Línia base de la signatura</string>
+    <string name="draw_signature_pad_description">Àrea de dibuix de la signatura</string>
+    <string name="draw_signature_save">Desa la signatura</string>
+
+    <string name="sign_document_title">Signar document</string>
+    <string name="sign_document_back_description">Torna al menú principal</string>
+    <string name="sign_document_change">Canvia</string>
+    <string name="sign_document_page">Pàgina %1$d de %2$d</string>
+    <string name="sign_document_previous_page">Pàgina anterior</string>
+    <string name="sign_document_next_page">Pàgina següent</string>
+    <string name="sign_document_page_description">Pàgina %1$d del document</string>
+    <string name="sign_document_empty_title">Tria un PDF per signar</string>
+    <string name="sign_document_empty_message">Col·loca les teves signatures al document i després mou-les, gira-les i canvia’n la mida. Quan acabis, desa’l o comparteix-lo.</string>
+    <string name="sign_document_pick">Tria un PDF</string>
+    <string name="sign_document_drop_hint">També pots deixar anar un PDF aquí.</string>
+    <string name="sign_document_drop_release">Deixa’l anar per obrir el PDF</string>
+    <string name="sign_document_hint">Arrossega per moure. Pessiga o fes servir el control de la cantonada per girar i canviar la mida.</string>
+    <string name="sign_document_add_signature">Afegeix una signatura</string>
+    <string name="sign_document_add_new_signature">Afegeix una signatura nova</string>
+    <string name="sign_document_picker_title">Tria una signatura</string>
+    <string name="sign_document_picker_empty">Encara no tens cap signatura desada.</string>
+    <string name="sign_document_place_signature">Col·loca a la pàgina</string>
+    <string name="sign_document_placed_signature">Signatura col·locada</string>
+    <string name="sign_document_delete_placement">Treu la signatura de la pàgina</string>
+    <string name="sign_document_transform_handle">Gira i canvia la mida</string>
+    <string name="sign_document_save">Desa</string>
+    <string name="sign_document_save_pdf">Desa el PDF</string>
+    <string name="sign_document_share">Comparteix</string>
+    <string name="sign_document_discard_title">Vols descartar les signatures?</string>
+    <string name="sign_document_discard_message">Les signatures col·locades en aquest document no s’han desat i es perdran.</string>
+    <string name="sign_document_discard_confirm">Descarta</string>
+    <string name="sign_document_error_title">Alguna cosa ha fallat</string>
+    <string name="sign_document_error_invalid_pdf">No s’ha pogut obrir el PDF. Pot ser que estigui malmès o protegit amb contrasenya.</string>
+    <string name="sign_document_error_save_failed">No s’ha pogut desar el document signat. Torna-ho a provar o torna al menú principal.</string>
+    <string name="sign_document_error_save_failed_title">No s’ha pogut desar</string>
+    <string name="sign_document_error_open_failed">No hi ha cap aplicació disponible per obrir el PDF.</string>
+    <string name="sign_document_hide_tools">Amaga les eines</string>
+    <string name="sign_document_show_tools">Mostra les eines</string>
+    <string name="sign_document_zoom_in">Amplia</string>
+    <string name="sign_document_zoom_out">Redueix</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Restableix el zoom</string>
+    <string name="sign_document_saving">S’està desant el document signat…</string>
+    <string name="sign_document_saved_title">Document signat desat</string>
+    <string name="sign_document_saved_message">El document amb les teves signatures s’ha desat correctament.</string>
+    <string name="sign_document_open_signed">Obre el document signat</string>
+    <string name="sign_document_share_signed">Comparteix el document</string>
+    <string name="sign_document_back_to_menu">Torna al menú principal</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Informació legal</string>
+    <string name="legal_info_back_description">Torna al menú principal</string>
+    <string name="legal_app_display_name">Firmo - Signar PDF</string>
+    <string name="legal_about_section">Quant a l’aplicació</string>
+    <string name="legal_about_summary">Aplicació per veure i signar documents PDF sense connexió. Tant els teus fitxers com les teves signatures es desen només al teu dispositiu.</string>
+    <string name="legal_notice_section">Avís legal i privadesa</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Biblioteques utilitzades</string>
+    <string name="legal_tabs_description">Seccions de la informació legal</string>
+    <string name="legal_tab_about">Quant a l’app</string>
+    <string name="legal_tab_notice">Avís i privadesa</string>
+    <string name="legal_detail_back_description">Torna a Informació legal</string>
+    <string name="legal_app_tagline">Signatura manuscrita sense connexió</string>
+    <string name="legal_purpose_title">Finalitat i funcionament</string>
+    <string name="legal_purpose_body_1">%1$s és una aplicació per obrir, revisar i signar documents PDF directament des del teu dispositiu, sense connexió a internet ni comptes d’usuari.</string>
+    <string name="legal_purpose_body_2">Pots dibuixar les teves signatures, desar-les a la teva biblioteca local, marcar les preferides per trobar-les a l’instant i col·locar-les a qualsevol pàgina del document abans de desar o compartir el PDF final.</string>
+    <string name="legal_tech_title">Detalls tècnics</string>
+    <string name="legal_tech_version">Versió instal·lada</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistema</string>
+    <string name="legal_tech_compatibility">Compatibilitat</string>
+    <string name="legal_tech_storage">Emmagatzematge</string>
+    <string name="legal_tech_storage_value">Només al dispositiu</string>
+    <string name="legal_tech_last_update">Última actualització</string>
+    <string name="legal_notice_1_title">1. Privadesa</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Validesa de la signatura</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Permisos i fitxers locals</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Contacte i assistència</string>
+    <string name="legal_notice_contact_body">Per a consultes sobre aquest avís legal o incidències tècniques, posa’t en contacte amb el desenvolupador de l’aplicació.</string>
+
+    <string name="library_compose_multiplatform">Interfície d’usuari multiplataforma</string>
+    <string name="library_kotlin">Llenguatge de programació de l’aplicació</string>
+    <string name="library_kotlinx_coroutines">Tasques en segon pla sense bloquejar la interfície</string>
+    <string name="library_kotlinx_serialization">Desament dels traços i de l’estat de navegació</string>
+    <string name="library_kotlinx_datetime">Dates de creació i d’últim ús de les signatures</string>
+    <string name="library_lifecycle">ViewModels i cicle de vida de les pantalles</string>
+    <string name="library_navigation3">Navegació entre pantalles</string>
+    <string name="library_koin">Injecció de dependències</string>
+    <string name="library_room">Base de dades local de signatures</string>
+    <string name="library_sqlite">Motor SQLite inclòs a l’aplicació</string>
+    <string name="library_filekit">Triar, desar i compartir fitxers</string>
+    <string name="library_compose_unstyled">Panells d’eines lliscants</string>
+    <string name="library_activity_compose">Integració de la interfície amb Android</string>
+    <string name="library_pdfbox_android">Incrustació de signatures i desament del PDF</string>
+    <string name="library_pdfbox">Renderització de pàgines i incrustació de signatures</string>
+
+    <string name="coming_soon_message">Properament</string>
+</resources>

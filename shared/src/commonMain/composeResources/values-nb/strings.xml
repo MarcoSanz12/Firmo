@@ -1,0 +1,165 @@
+<!-- Norwegian Bokmål. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">nb</string>
+
+    <string name="action_back">Tilbake</string>
+    <string name="action_cancel">Avbryt</string>
+    <string name="action_delete">Slett</string>
+    <string name="action_close">Lukk</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Signer PDF-dokumenter umiddelbart fra enheten din.</string>
+    <string name="home_sign_document_title">Signer dokument</string>
+    <string name="home_sign_document_subtitle">Velg en PDF på enheten</string>
+    <string name="home_my_signatures_title">Mine signaturer</string>
+    <string name="home_my_signatures_subtitle">Se lagrede signaturer (%1$d)</string>
+    <string name="home_legal_info_description">Juridisk informasjon og biblioteker</string>
+
+    <string name="my_signatures_title">Mine signaturer</string>
+    <string name="my_signatures_new">Ny</string>
+    <string name="my_signatures_new_description">Ny signatur</string>
+    <string name="my_signatures_hint">Trykk på en signatur for å redigere den. Trykk og hold for å velge flere.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d valgt</item>
+        <item quantity="other">%1$d valgt</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Avbryt valg</string>
+    <string name="my_signatures_favorite_selected">Legg til eller fjern favoritter</string>
+    <string name="my_signatures_delete_selected">Slett valgte</string>
+    <string name="my_signatures_back_description">Tilbake til hovedmenyen</string>
+    <string name="my_signatures_empty_title">Ingen signaturer ennå</string>
+    <string name="my_signatures_empty_message">Lag din første signatur for å bruke den når du signerer dokumenter.</string>
+    <string name="my_signatures_empty_action">Lag signatur</string>
+
+    <string name="signature_default_name">Signatur %1$d</string>
+    <string name="signature_favorite_badge">Favoritt</string>
+    <string name="signature_last_used">Sist brukt: %1$s</string>
+    <string name="signature_created">Opprettet: %1$s</string>
+    <string name="signature_delete_description">Slett %1$s</string>
+    <string name="signature_edit">Rediger signatur</string>
+    <string name="signature_select">Velg</string>
+    <string name="signature_deselect">Fjern fra utvalget</string>
+    <string name="signature_preview_description">Forhåndsvisning av %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Vil du slette signaturen?</item>
+        <item quantity="other">Vil du slette %1$d signaturer?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Denne signaturen slettes permanent fra enheten din.</item>
+        <item quantity="other">Disse signaturene slettes permanent fra enheten din.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Ny signatur</string>
+    <string name="draw_signature_name_label">Navn på signaturen</string>
+    <string name="draw_signature_subtitle">Velg en farge eller viskelæret, og tegn signaturen din.</string>
+    <string name="draw_signature_ink_colors">Strekfarge</string>
+    <string name="draw_signature_ink_default">Hovedfarge</string>
+    <string name="draw_signature_ink_blue">Blå</string>
+    <string name="draw_signature_ink_red">Rød</string>
+    <string name="draw_signature_eraser">Viskelær</string>
+    <string name="draw_signature_clear">Fjern alt</string>
+    <string name="draw_signature_baseline">Grunnlinje for signaturen</string>
+    <string name="draw_signature_pad_description">Tegneområde for signaturen</string>
+    <string name="draw_signature_save">Lagre signatur</string>
+
+    <string name="sign_document_title">Signer dokument</string>
+    <string name="sign_document_back_description">Tilbake til hovedmenyen</string>
+    <string name="sign_document_change">Bytt</string>
+    <string name="sign_document_page">Side %1$d av %2$d</string>
+    <string name="sign_document_previous_page">Forrige side</string>
+    <string name="sign_document_next_page">Neste side</string>
+    <string name="sign_document_page_description">Side %1$d i dokumentet</string>
+    <string name="sign_document_empty_title">Velg en PDF du vil signere</string>
+    <string name="sign_document_empty_message">Plasser signaturene dine på dokumentet, og flytt, roter og endre størrelsen på dem. Lagre eller del det når du er ferdig.</string>
+    <string name="sign_document_pick">Velg PDF</string>
+    <string name="sign_document_drop_hint">Du kan også slippe en PDF her.</string>
+    <string name="sign_document_drop_release">Slipp for å åpne PDF-en</string>
+    <string name="sign_document_hint">Dra for å flytte. Klyp eller bruk hjørnehåndtaket for å rotere og endre størrelse.</string>
+    <string name="sign_document_add_signature">Legg til signatur</string>
+    <string name="sign_document_add_new_signature">Legg til ny signatur</string>
+    <string name="sign_document_picker_title">Velg en signatur</string>
+    <string name="sign_document_picker_empty">Du har ingen lagrede signaturer ennå.</string>
+    <string name="sign_document_place_signature">Plasser på siden</string>
+    <string name="sign_document_placed_signature">Plassert signatur</string>
+    <string name="sign_document_delete_placement">Fjern signaturen fra siden</string>
+    <string name="sign_document_transform_handle">Roter og endre størrelse</string>
+    <string name="sign_document_save">Lagre</string>
+    <string name="sign_document_save_pdf">Lagre PDF</string>
+    <string name="sign_document_share">Del</string>
+    <string name="sign_document_discard_title">Vil du forkaste signaturene?</string>
+    <string name="sign_document_discard_message">Signaturene på dette dokumentet er ikke lagret og vil gå tapt.</string>
+    <string name="sign_document_discard_confirm">Forkast</string>
+    <string name="sign_document_error_title">Noe gikk galt</string>
+    <string name="sign_document_error_invalid_pdf">Kunne ikke åpne PDF-en. Den kan være skadet eller passordbeskyttet.</string>
+    <string name="sign_document_error_save_failed">Kunne ikke lagre det signerte dokumentet. Prøv igjen eller gå tilbake til hovedmenyen.</string>
+    <string name="sign_document_error_save_failed_title">Kunne ikke lagre</string>
+    <string name="sign_document_error_open_failed">Det finnes ingen app som kan åpne PDF-en.</string>
+    <string name="sign_document_hide_tools">Skjul verktøy</string>
+    <string name="sign_document_show_tools">Vis verktøy</string>
+    <string name="sign_document_zoom_in">Zoom inn</string>
+    <string name="sign_document_zoom_out">Zoom ut</string>
+    <string name="sign_document_zoom_level">%1$d %</string>
+    <string name="sign_document_zoom_reset">Tilbakestill zoom</string>
+    <string name="sign_document_saving">Lagrer signert dokument …</string>
+    <string name="sign_document_saved_title">Signert dokument lagret</string>
+    <string name="sign_document_saved_message">Dokumentet med signaturene dine er lagret.</string>
+    <string name="sign_document_open_signed">Åpne signert dokument</string>
+    <string name="sign_document_share_signed">Del dokument</string>
+    <string name="sign_document_back_to_menu">Tilbake til hovedmenyen</string>
+    <string name="file_size_kb">%1$s kB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Juridisk informasjon</string>
+    <string name="legal_info_back_description">Tilbake til hovedmenyen</string>
+    <string name="legal_app_display_name">Firmo - Signer PDF</string>
+    <string name="legal_about_section">Om appen</string>
+    <string name="legal_about_summary">App for å vise og signere PDF-dokumenter uten nett. Både filene og signaturene dine lagres kun på enheten din.</string>
+    <string name="legal_notice_section">Juridisk merknad og personvern</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Brukte biblioteker</string>
+    <string name="legal_tabs_description">Deler av den juridiske informasjonen</string>
+    <string name="legal_tab_about">Om appen</string>
+    <string name="legal_tab_notice">Merknad og personvern</string>
+    <string name="legal_detail_back_description">Tilbake til Juridisk informasjon</string>
+    <string name="legal_app_tagline">Håndskrevet signatur uten nett</string>
+    <string name="legal_purpose_title">Formål og virkemåte</string>
+    <string name="legal_purpose_body_1">%1$s er en app for å åpne, gjennomgå og signere PDF-dokumenter direkte på enheten din, uten internettilkobling eller brukerkontoer.</string>
+    <string name="legal_purpose_body_2">Du kan tegne signaturene dine, lagre dem i det lokale biblioteket ditt, merke favoritter for å finne dem raskt og plassere dem på hvilken som helst side i dokumentet før du lagrer eller deler den ferdige PDF-en.</string>
+    <string name="legal_tech_title">Tekniske detaljer</string>
+    <string name="legal_tech_version">Installert versjon</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">System</string>
+    <string name="legal_tech_compatibility">Kompatibilitet</string>
+    <string name="legal_tech_storage">Lagring</string>
+    <string name="legal_tech_storage_value">Kun på enheten</string>
+    <string name="legal_tech_last_update">Sist oppdatert</string>
+    <string name="legal_notice_1_title">1. Personvern</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Signaturens gyldighet</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Tillatelser og lokale filer</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kontakt og støtte</string>
+    <string name="legal_notice_contact_body">Kontakt utvikleren av appen hvis du har spørsmål om denne juridiske merknaden eller tekniske problemer.</string>
+
+    <string name="library_compose_multiplatform">Brukergrensesnitt på tvers av plattformer</string>
+    <string name="library_kotlin">Appens programmeringsspråk</string>
+    <string name="library_kotlinx_coroutines">Bakgrunnsoppgaver uten å blokkere grensesnittet</string>
+    <string name="library_kotlinx_serialization">Lagring av streker og navigasjonstilstand</string>
+    <string name="library_kotlinx_datetime">Opprettelses- og bruksdatoer for signaturer</string>
+    <string name="library_lifecycle">ViewModels og skjermenes livssyklus</string>
+    <string name="library_navigation3">Navigasjon mellom skjermer</string>
+    <string name="library_koin">Avhengighetsinjeksjon</string>
+    <string name="library_room">Lokal database med signaturer</string>
+    <string name="library_sqlite">SQLite-motor inkludert i appen</string>
+    <string name="library_filekit">Velge, lagre og dele filer</string>
+    <string name="library_compose_unstyled">Uttrekkbare verktøypaneler</string>
+    <string name="library_activity_compose">Integrasjon av grensesnittet med Android</string>
+    <string name="library_pdfbox_android">Innsetting av signaturer og lagring av PDF-en</string>
+    <string name="library_pdfbox">Gjengivelse av sider og innsetting av signaturer</string>
+
+    <string name="coming_soon_message">Kommer snart</string>
+</resources>

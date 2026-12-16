@@ -1,0 +1,166 @@
+<!-- Portuguese (Brazilian, served to every Portuguese variant). Same keys as values/strings.xml;
+     the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">pt-BR</string>
+
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_close">Fechar</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Assine documentos PDF na hora, direto do seu dispositivo.</string>
+    <string name="home_sign_document_title">Assinar documento</string>
+    <string name="home_sign_document_subtitle">Escolha um PDF do dispositivo</string>
+    <string name="home_my_signatures_title">Minhas assinaturas</string>
+    <string name="home_my_signatures_subtitle">Ver assinaturas salvas (%1$d)</string>
+    <string name="home_legal_info_description">Informações legais e bibliotecas</string>
+
+    <string name="my_signatures_title">Minhas assinaturas</string>
+    <string name="my_signatures_new">Nova</string>
+    <string name="my_signatures_new_description">Nova assinatura</string>
+    <string name="my_signatures_hint">Toque em uma assinatura para editá-la. Toque e mantenha pressionado para selecionar várias.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d selecionada</item>
+        <item quantity="other">%1$d selecionadas</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Cancelar seleção</string>
+    <string name="my_signatures_favorite_selected">Adicionar ou remover dos favoritos</string>
+    <string name="my_signatures_delete_selected">Excluir selecionadas</string>
+    <string name="my_signatures_back_description">Voltar ao menu principal</string>
+    <string name="my_signatures_empty_title">Você ainda não tem assinaturas</string>
+    <string name="my_signatures_empty_message">Crie sua primeira assinatura para usá-la ao assinar documentos.</string>
+    <string name="my_signatures_empty_action">Criar assinatura</string>
+
+    <string name="signature_default_name">Assinatura %1$d</string>
+    <string name="signature_favorite_badge">Favorita</string>
+    <string name="signature_last_used">Último uso: %1$s</string>
+    <string name="signature_created">Criada em: %1$s</string>
+    <string name="signature_delete_description">Excluir %1$s</string>
+    <string name="signature_edit">Editar assinatura</string>
+    <string name="signature_select">Selecionar</string>
+    <string name="signature_deselect">Remover da seleção</string>
+    <string name="signature_preview_description">Prévia de %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Excluir assinatura?</item>
+        <item quantity="other">Excluir %1$d assinaturas?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Esta assinatura será excluída permanentemente do seu dispositivo.</item>
+        <item quantity="other">Estas assinaturas serão excluídas permanentemente do seu dispositivo.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nova assinatura</string>
+    <string name="draw_signature_name_label">Nome da assinatura</string>
+    <string name="draw_signature_subtitle">Escolha uma cor ou a borracha e desenhe sua assinatura.</string>
+    <string name="draw_signature_ink_colors">Cor do traço</string>
+    <string name="draw_signature_ink_default">Cor principal</string>
+    <string name="draw_signature_ink_blue">Azul</string>
+    <string name="draw_signature_ink_red">Vermelho</string>
+    <string name="draw_signature_eraser">Borracha</string>
+    <string name="draw_signature_clear">Limpar tudo</string>
+    <string name="draw_signature_baseline">Linha de base da assinatura</string>
+    <string name="draw_signature_pad_description">Área de desenho da assinatura</string>
+    <string name="draw_signature_save">Salvar assinatura</string>
+
+    <string name="sign_document_title">Assinar documento</string>
+    <string name="sign_document_back_description">Voltar ao menu principal</string>
+    <string name="sign_document_change">Trocar</string>
+    <string name="sign_document_page">Página %1$d de %2$d</string>
+    <string name="sign_document_previous_page">Página anterior</string>
+    <string name="sign_document_next_page">Próxima página</string>
+    <string name="sign_document_page_description">Página %1$d do documento</string>
+    <string name="sign_document_empty_title">Escolha um PDF para assinar</string>
+    <string name="sign_document_empty_message">Posicione suas assinaturas no documento e depois mova, gire e redimensione cada uma. Quando terminar, salve ou compartilhe.</string>
+    <string name="sign_document_pick">Escolher PDF</string>
+    <string name="sign_document_drop_hint">Você também pode soltar um PDF aqui.</string>
+    <string name="sign_document_drop_release">Solte para abrir o PDF</string>
+    <string name="sign_document_hint">Arraste para mover. Faça o gesto de pinça ou use a alça do canto para girar e redimensionar.</string>
+    <string name="sign_document_add_signature">Adicionar assinatura</string>
+    <string name="sign_document_add_new_signature">Adicionar nova assinatura</string>
+    <string name="sign_document_picker_title">Escolha uma assinatura</string>
+    <string name="sign_document_picker_empty">Você ainda não tem assinaturas salvas.</string>
+    <string name="sign_document_place_signature">Posicionar na página</string>
+    <string name="sign_document_placed_signature">Assinatura posicionada</string>
+    <string name="sign_document_delete_placement">Remover assinatura da página</string>
+    <string name="sign_document_transform_handle">Girar e redimensionar</string>
+    <string name="sign_document_save">Salvar</string>
+    <string name="sign_document_save_pdf">Salvar PDF</string>
+    <string name="sign_document_share">Compartilhar</string>
+    <string name="sign_document_discard_title">Descartar assinaturas?</string>
+    <string name="sign_document_discard_message">As assinaturas posicionadas neste documento não foram salvas e serão perdidas.</string>
+    <string name="sign_document_discard_confirm">Descartar</string>
+    <string name="sign_document_error_title">Algo deu errado</string>
+    <string name="sign_document_error_invalid_pdf">Não foi possível abrir o PDF. Ele pode estar corrompido ou protegido por senha.</string>
+    <string name="sign_document_error_save_failed">Não foi possível salvar o documento assinado. Tente novamente ou volte ao menu principal.</string>
+    <string name="sign_document_error_save_failed_title">Não foi possível salvar</string>
+    <string name="sign_document_error_open_failed">Nenhum app disponível para abrir o PDF.</string>
+    <string name="sign_document_hide_tools">Ocultar ferramentas</string>
+    <string name="sign_document_show_tools">Mostrar ferramentas</string>
+    <string name="sign_document_zoom_in">Aumentar zoom</string>
+    <string name="sign_document_zoom_out">Diminuir zoom</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Redefinir zoom</string>
+    <string name="sign_document_saving">Salvando documento assinado…</string>
+    <string name="sign_document_saved_title">Documento assinado salvo</string>
+    <string name="sign_document_saved_message">O documento com suas assinaturas foi salvo.</string>
+    <string name="sign_document_open_signed">Abrir documento assinado</string>
+    <string name="sign_document_share_signed">Compartilhar documento</string>
+    <string name="sign_document_back_to_menu">Voltar ao menu principal</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Informações legais</string>
+    <string name="legal_info_back_description">Voltar ao menu principal</string>
+    <string name="legal_app_display_name">Firmo - Assinar PDF</string>
+    <string name="legal_about_section">Sobre o app</string>
+    <string name="legal_about_summary">App para visualizar e assinar documentos PDF sem internet. Seus arquivos e suas assinaturas ficam armazenados apenas no seu dispositivo.</string>
+    <string name="legal_notice_section">Aviso legal e privacidade</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Bibliotecas utilizadas</string>
+    <string name="legal_tabs_description">Seções de informações legais</string>
+    <string name="legal_tab_about">Sobre o app</string>
+    <string name="legal_tab_notice">Aviso e privacidade</string>
+    <string name="legal_detail_back_description">Voltar a Informações legais</string>
+    <string name="legal_app_tagline">Assinatura manuscrita sem internet</string>
+    <string name="legal_purpose_title">Finalidade e funcionamento</string>
+    <string name="legal_purpose_body_1">%1$s é um app para abrir, revisar e assinar documentos PDF direto do seu dispositivo, sem conexão com a internet nem contas de usuário.</string>
+    <string name="legal_purpose_body_2">Você pode desenhar suas assinaturas, salvá-las na sua biblioteca local, marcar as favoritas para encontrá-las na hora e posicioná-las em qualquer página do documento antes de salvar ou compartilhar o PDF final.</string>
+    <string name="legal_tech_title">Detalhes técnicos</string>
+    <string name="legal_tech_version">Versão instalada</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Sistema</string>
+    <string name="legal_tech_compatibility">Compatibilidade</string>
+    <string name="legal_tech_storage">Armazenamento</string>
+    <string name="legal_tech_storage_value">Somente no dispositivo</string>
+    <string name="legal_tech_last_update">Última atualização</string>
+    <string name="legal_notice_1_title">1. Privacidade</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Validade da assinatura</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Permissões e arquivos locais</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Contato e suporte</string>
+    <string name="legal_notice_contact_body">Em caso de dúvidas sobre este aviso legal ou problemas técnicos, entre em contato com o desenvolvedor do app.</string>
+
+    <string name="library_compose_multiplatform">Interface de usuário multiplataforma</string>
+    <string name="library_kotlin">Linguagem de programação do app</string>
+    <string name="library_kotlinx_coroutines">Tarefas em segundo plano sem travar a interface</string>
+    <string name="library_kotlinx_serialization">Salvamento dos traços e do estado de navegação</string>
+    <string name="library_kotlinx_datetime">Datas de criação e último uso das assinaturas</string>
+    <string name="library_lifecycle">ViewModels e ciclo de vida das telas</string>
+    <string name="library_navigation3">Navegação entre telas</string>
+    <string name="library_koin">Injeção de dependências</string>
+    <string name="library_room">Banco de dados local de assinaturas</string>
+    <string name="library_sqlite">Mecanismo SQLite incluído no app</string>
+    <string name="library_filekit">Escolher, salvar e compartilhar arquivos</string>
+    <string name="library_compose_unstyled">Painéis de ferramentas deslizantes</string>
+    <string name="library_activity_compose">Integração da interface com o Android</string>
+    <string name="library_pdfbox_android">Inserção de assinaturas e salvamento do PDF</string>
+    <string name="library_pdfbox">Renderização de páginas e inserção de assinaturas</string>
+
+    <string name="coming_soon_message">Em breve</string>
+</resources>

@@ -1,0 +1,166 @@
+<!-- Persian (right-to-left). Same keys as values/strings.xml; the legal notice bodies stay as
+     placeholder text. Words such as "می‌شود" use a zero-width non-joiner (U+200C). -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">fa</string>
+
+    <string name="action_back">بازگشت</string>
+    <string name="action_cancel">لغو</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_close">بستن</string>
+    <string name="action_ok">تأیید</string>
+
+    <string name="home_tagline">اسناد PDF را فوراً در دستگاه خود امضا کنید.</string>
+    <string name="home_sign_document_title">امضای سند</string>
+    <string name="home_sign_document_subtitle">یک PDF از دستگاه انتخاب کنید</string>
+    <string name="home_my_signatures_title">امضاهای من</string>
+    <string name="home_my_signatures_subtitle">امضاهای ذخیره‌شده (%1$d)</string>
+    <string name="home_legal_info_description">اطلاعات حقوقی و کتابخانه‌ها</string>
+
+    <string name="my_signatures_title">امضاهای من</string>
+    <string name="my_signatures_new">جدید</string>
+    <string name="my_signatures_new_description">امضای جدید</string>
+    <string name="my_signatures_hint">برای ویرایش امضا روی آن ضربه بزنید. برای انتخاب چند امضا، انگشت خود را نگه دارید.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d مورد انتخاب شد</item>
+        <item quantity="other">%1$d مورد انتخاب شد</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">لغو انتخاب</string>
+    <string name="my_signatures_favorite_selected">افزودن به موارد دلخواه یا حذف از آن</string>
+    <string name="my_signatures_delete_selected">حذف موارد انتخاب‌شده</string>
+    <string name="my_signatures_back_description">بازگشت به منوی اصلی</string>
+    <string name="my_signatures_empty_title">هنوز امضایی ندارید</string>
+    <string name="my_signatures_empty_message">اولین امضای خود را بسازید تا هنگام امضای اسناد از آن استفاده کنید.</string>
+    <string name="my_signatures_empty_action">ساخت امضا</string>
+
+    <string name="signature_default_name">امضای %1$d</string>
+    <string name="signature_favorite_badge">دلخواه</string>
+    <string name="signature_last_used">آخرین استفاده: %1$s</string>
+    <string name="signature_created">تاریخ ایجاد: %1$s</string>
+    <string name="signature_delete_description">حذف %1$s</string>
+    <string name="signature_edit">ویرایش امضا</string>
+    <string name="signature_select">انتخاب</string>
+    <string name="signature_deselect">حذف از انتخاب</string>
+    <string name="signature_preview_description">پیش‌نمایش %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">امضا حذف شود؟</item>
+        <item quantity="other">%1$d امضا حذف شود؟</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">این امضا برای همیشه از دستگاه شما حذف می‌شود.</item>
+        <item quantity="other">این امضاها برای همیشه از دستگاه شما حذف می‌شوند.</item>
+    </plurals>
+
+    <string name="draw_signature_title">امضای جدید</string>
+    <string name="draw_signature_name_label">نام امضا</string>
+    <string name="draw_signature_subtitle">یک رنگ یا پاک‌کن انتخاب کنید و امضای خود را بکشید.</string>
+    <string name="draw_signature_ink_colors">رنگ خط</string>
+    <string name="draw_signature_ink_default">رنگ اصلی</string>
+    <string name="draw_signature_ink_blue">آبی</string>
+    <string name="draw_signature_ink_red">قرمز</string>
+    <string name="draw_signature_eraser">پاک‌کن</string>
+    <string name="draw_signature_clear">پاک کردن همه</string>
+    <string name="draw_signature_baseline">خط پایه امضا</string>
+    <string name="draw_signature_pad_description">ناحیه کشیدن امضا</string>
+    <string name="draw_signature_save">ذخیره امضا</string>
+
+    <string name="sign_document_title">امضای سند</string>
+    <string name="sign_document_back_description">بازگشت به منوی اصلی</string>
+    <string name="sign_document_change">تغییر</string>
+    <string name="sign_document_page">صفحه %1$d از %2$d</string>
+    <string name="sign_document_previous_page">صفحه قبلی</string>
+    <string name="sign_document_next_page">صفحه بعدی</string>
+    <string name="sign_document_page_description">صفحه %1$d سند</string>
+    <string name="sign_document_empty_title">یک PDF برای امضا انتخاب کنید</string>
+    <string name="sign_document_empty_message">امضاهای خود را روی سند قرار دهید و سپس آن‌ها را جابه‌جا کنید، بچرخانید و اندازه‌شان را تغییر دهید. در پایان، سند را ذخیره یا هم‌رسانی کنید.</string>
+    <string name="sign_document_pick">انتخاب PDF</string>
+    <string name="sign_document_drop_hint">می‌توانید یک PDF را به اینجا هم بکشید.</string>
+    <string name="sign_document_drop_release">برای باز کردن PDF رها کنید</string>
+    <string name="sign_document_hint">برای جابه‌جایی بکشید. برای چرخاندن و تغییر اندازه، دو انگشت را جمع کنید یا از دستگیره گوشه استفاده کنید.</string>
+    <string name="sign_document_add_signature">افزودن امضا</string>
+    <string name="sign_document_add_new_signature">افزودن امضای جدید</string>
+    <string name="sign_document_picker_title">یک امضا انتخاب کنید</string>
+    <string name="sign_document_picker_empty">هنوز امضای ذخیره‌شده‌ای ندارید.</string>
+    <string name="sign_document_place_signature">قرار دادن در صفحه</string>
+    <string name="sign_document_placed_signature">امضای قرارداده‌شده</string>
+    <string name="sign_document_delete_placement">برداشتن امضا از صفحه</string>
+    <string name="sign_document_transform_handle">چرخاندن و تغییر اندازه</string>
+    <string name="sign_document_save">ذخیره</string>
+    <string name="sign_document_save_pdf">ذخیره PDF</string>
+    <string name="sign_document_share">هم‌رسانی</string>
+    <string name="sign_document_discard_title">امضاها کنار گذاشته شوند؟</string>
+    <string name="sign_document_discard_message">امضاهای قرارداده‌شده در این سند ذخیره نشده‌اند و از بین می‌روند.</string>
+    <string name="sign_document_discard_confirm">کنار گذاشتن</string>
+    <string name="sign_document_error_title">مشکلی پیش آمد</string>
+    <string name="sign_document_error_invalid_pdf">باز کردن PDF ممکن نشد. ممکن است فایل آسیب دیده باشد یا با گذرواژه محافظت شده باشد.</string>
+    <string name="sign_document_error_save_failed">ذخیره سند امضاشده ممکن نشد. دوباره امتحان کنید یا به منوی اصلی برگردید.</string>
+    <string name="sign_document_error_save_failed_title">ذخیره نشد</string>
+    <string name="sign_document_error_open_failed">برنامه‌ای برای باز کردن PDF وجود ندارد.</string>
+    <string name="sign_document_hide_tools">پنهان کردن ابزارها</string>
+    <string name="sign_document_show_tools">نمایش ابزارها</string>
+    <string name="sign_document_zoom_in">بزرگ‌نمایی</string>
+    <string name="sign_document_zoom_out">کوچک‌نمایی</string>
+    <string name="sign_document_zoom_level">%1$d٪</string>
+    <string name="sign_document_zoom_reset">بازنشانی بزرگ‌نمایی</string>
+    <string name="sign_document_saving">در حال ذخیره سند امضاشده…</string>
+    <string name="sign_document_saved_title">سند امضاشده ذخیره شد</string>
+    <string name="sign_document_saved_message">سند حاوی امضاهای شما با موفقیت ذخیره شد.</string>
+    <string name="sign_document_open_signed">باز کردن سند امضاشده</string>
+    <string name="sign_document_share_signed">هم‌رسانی سند</string>
+    <string name="sign_document_back_to_menu">بازگشت به منوی اصلی</string>
+    <string name="file_size_kb">%1$s کیلوبایت</string>
+    <string name="file_size_mb">%1$s مگابایت</string>
+
+    <string name="legal_info_title">اطلاعات حقوقی</string>
+    <string name="legal_info_back_description">بازگشت به منوی اصلی</string>
+    <string name="legal_app_display_name">Firmo - امضای PDF</string>
+    <string name="legal_about_section">درباره برنامه</string>
+    <string name="legal_about_summary">برنامه‌ای برای مشاهده و امضای اسناد PDF بدون اتصال به اینترنت. فایل‌ها و امضاهای شما فقط در دستگاه خودتان ذخیره می‌شوند.</string>
+    <string name="legal_notice_section">اطلاعیه حقوقی و حریم خصوصی</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">کتابخانه‌های استفاده‌شده</string>
+    <string name="legal_tabs_description">بخش‌های اطلاعات حقوقی</string>
+    <string name="legal_tab_about">درباره برنامه</string>
+    <string name="legal_tab_notice">اطلاعیه و حریم خصوصی</string>
+    <string name="legal_detail_back_description">بازگشت به اطلاعات حقوقی</string>
+    <string name="legal_app_tagline">امضای دست‌نویس بدون اینترنت</string>
+    <string name="legal_purpose_title">هدف و نحوه کار</string>
+    <string name="legal_purpose_body_1">%1$s برنامه‌ای برای باز کردن، بررسی و امضای اسناد PDF مستقیماً در دستگاه شماست، بدون نیاز به اتصال اینترنت یا حساب کاربری.</string>
+    <string name="legal_purpose_body_2">می‌توانید امضاهای خود را بکشید، آن‌ها را در کتابخانه محلی ذخیره کنید، موارد دلخواه را علامت بزنید تا فوراً پیدایشان کنید و پیش از ذخیره یا هم‌رسانی PDF نهایی، آن‌ها را در هر صفحه‌ای از سند قرار دهید.</string>
+    <string name="legal_tech_title">جزئیات فنی</string>
+    <string name="legal_tech_version">نسخه نصب‌شده</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">سیستم</string>
+    <string name="legal_tech_compatibility">سازگاری</string>
+    <string name="legal_tech_storage">ذخیره‌سازی</string>
+    <string name="legal_tech_storage_value">فقط در دستگاه</string>
+    <string name="legal_tech_last_update">آخرین به‌روزرسانی</string>
+    <string name="legal_notice_1_title">۱. حریم خصوصی</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">۲. اعتبار امضا</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">۳. مجوزها و فایل‌های محلی</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">۴. تماس و پشتیبانی</string>
+    <string name="legal_notice_contact_body">برای پرسش درباره این اطلاعیه حقوقی یا مشکلات فنی، با توسعه‌دهنده برنامه تماس بگیرید.</string>
+
+    <string name="library_compose_multiplatform">رابط کاربری چندسکویی</string>
+    <string name="library_kotlin">زبان برنامه‌نویسی برنامه</string>
+    <string name="library_kotlinx_coroutines">کارهای پس‌زمینه بدون قفل شدن رابط کاربری</string>
+    <string name="library_kotlinx_serialization">ذخیره خطوط و وضعیت پیمایش</string>
+    <string name="library_kotlinx_datetime">تاریخ ایجاد و آخرین استفاده از امضاها</string>
+    <string name="library_lifecycle">ViewModelها و چرخه عمر صفحه‌ها</string>
+    <string name="library_navigation3">پیمایش بین صفحه‌ها</string>
+    <string name="library_koin">تزریق وابستگی</string>
+    <string name="library_room">پایگاه داده محلی امضاها</string>
+    <string name="library_sqlite">موتور SQLite همراه برنامه</string>
+    <string name="library_filekit">انتخاب، ذخیره و هم‌رسانی فایل‌ها</string>
+    <string name="library_compose_unstyled">پانل‌های ابزار کشویی</string>
+    <string name="library_activity_compose">یکپارچه‌سازی رابط کاربری با Android</string>
+    <string name="library_pdfbox_android">جاسازی امضاها و ذخیره PDF</string>
+    <string name="library_pdfbox">نمایش صفحه‌ها و جاسازی امضاها</string>
+
+    <string name="coming_soon_message">به‌زودی</string>
+</resources>

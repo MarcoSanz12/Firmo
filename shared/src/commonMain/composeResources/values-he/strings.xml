@@ -1,0 +1,170 @@
+<!-- Hebrew (right-to-left). values-iw must stay an identical copy: Android still reports Hebrew as "iw".
+     Same keys as values/strings.xml; the legal notice bodies stay as placeholder text.
+     Gender-neutral wording: instructions use infinitives or plural forms. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">he</string>
+
+    <string name="action_back">חזרה</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_delete">מחיקה</string>
+    <string name="action_close">סגירה</string>
+    <string name="action_ok">אישור</string>
+
+    <string name="home_tagline">חתימה על מסמכי PDF ברגע, ישירות מהמכשיר.</string>
+    <string name="home_sign_document_title">חתימה על מסמך</string>
+    <string name="home_sign_document_subtitle">בחירת קובץ PDF מהמכשיר</string>
+    <string name="home_my_signatures_title">החתימות שלי</string>
+    <string name="home_my_signatures_subtitle">חתימות שמורות (%1$d)</string>
+    <string name="home_legal_info_description">מידע משפטי וספריות</string>
+
+    <string name="my_signatures_title">החתימות שלי</string>
+    <string name="my_signatures_new">חדשה</string>
+    <string name="my_signatures_new_description">חתימה חדשה</string>
+    <string name="my_signatures_hint">הקשה על חתימה פותחת אותה לעריכה. לחיצה ארוכה מאפשרת לבחור כמה חתימות.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">נבחרו: %1$d</item>
+        <item quantity="two">נבחרו: %1$d</item>
+        <item quantity="other">נבחרו: %1$d</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">ביטול הבחירה</string>
+    <string name="my_signatures_favorite_selected">הוספה למועדפים או הסרה מהם</string>
+    <string name="my_signatures_delete_selected">מחיקת הפריטים שנבחרו</string>
+    <string name="my_signatures_back_description">חזרה לתפריט הראשי</string>
+    <string name="my_signatures_empty_title">עדיין אין חתימות</string>
+    <string name="my_signatures_empty_message">אפשר ליצור חתימה ראשונה ולהשתמש בה בחתימה על מסמכים.</string>
+    <string name="my_signatures_empty_action">יצירת חתימה</string>
+
+    <string name="signature_default_name">חתימה %1$d</string>
+    <string name="signature_favorite_badge">מועדפת</string>
+    <string name="signature_last_used">שימוש אחרון: %1$s</string>
+    <string name="signature_created">נוצרה: %1$s</string>
+    <string name="signature_delete_description">מחיקת %1$s</string>
+    <string name="signature_edit">עריכת החתימה</string>
+    <string name="signature_select">בחירה</string>
+    <string name="signature_deselect">הסרה מהבחירה</string>
+    <string name="signature_preview_description">תצוגה מקדימה של %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">למחוק את החתימה?</item>
+        <item quantity="two">למחוק שתי חתימות?</item>
+        <item quantity="other">למחוק %1$d חתימות?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">החתימה תימחק לצמיתות מהמכשיר.</item>
+        <item quantity="two">החתימות יימחקו לצמיתות מהמכשיר.</item>
+        <item quantity="other">החתימות יימחקו לצמיתות מהמכשיר.</item>
+    </plurals>
+
+    <string name="draw_signature_title">חתימה חדשה</string>
+    <string name="draw_signature_name_label">שם החתימה</string>
+    <string name="draw_signature_subtitle">יש לבחור צבע או מחק ולצייר את החתימה.</string>
+    <string name="draw_signature_ink_colors">צבע הקו</string>
+    <string name="draw_signature_ink_default">צבע ראשי</string>
+    <string name="draw_signature_ink_blue">כחול</string>
+    <string name="draw_signature_ink_red">אדום</string>
+    <string name="draw_signature_eraser">מחק</string>
+    <string name="draw_signature_clear">ניקוי הכול</string>
+    <string name="draw_signature_baseline">קו הבסיס של החתימה</string>
+    <string name="draw_signature_pad_description">אזור ציור החתימה</string>
+    <string name="draw_signature_save">שמירת החתימה</string>
+
+    <string name="sign_document_title">חתימה על מסמך</string>
+    <string name="sign_document_back_description">חזרה לתפריט הראשי</string>
+    <string name="sign_document_change">החלפה</string>
+    <string name="sign_document_page">עמוד %1$d מתוך %2$d</string>
+    <string name="sign_document_previous_page">העמוד הקודם</string>
+    <string name="sign_document_next_page">העמוד הבא</string>
+    <string name="sign_document_page_description">עמוד %1$d במסמך</string>
+    <string name="sign_document_empty_title">בחירת קובץ PDF לחתימה</string>
+    <string name="sign_document_empty_message">אפשר למקם את החתימות על המסמך, ואז להזיז, לסובב ולשנות את גודלן. בסיום אפשר לשמור או לשתף.</string>
+    <string name="sign_document_pick">בחירת PDF</string>
+    <string name="sign_document_drop_hint">אפשר גם לגרור לכאן קובץ PDF.</string>
+    <string name="sign_document_drop_release">יש לשחרר כדי לפתוח את ה-PDF</string>
+    <string name="sign_document_hint">גרירה מזיזה את החתימה. צביטה או הידית שבפינה מסובבות ומשנות את הגודל.</string>
+    <string name="sign_document_add_signature">הוספת חתימה</string>
+    <string name="sign_document_add_new_signature">הוספת חתימה חדשה</string>
+    <string name="sign_document_picker_title">בחירת חתימה</string>
+    <string name="sign_document_picker_empty">עדיין אין חתימות שמורות.</string>
+    <string name="sign_document_place_signature">מיקום בעמוד</string>
+    <string name="sign_document_placed_signature">חתימה ממוקמת</string>
+    <string name="sign_document_delete_placement">הסרת החתימה מהעמוד</string>
+    <string name="sign_document_transform_handle">סיבוב ושינוי גודל</string>
+    <string name="sign_document_save">שמירה</string>
+    <string name="sign_document_save_pdf">שמירת PDF</string>
+    <string name="sign_document_share">שיתוף</string>
+    <string name="sign_document_discard_title">לבטל את החתימות?</string>
+    <string name="sign_document_discard_message">החתימות שמוקמו במסמך הזה לא נשמרו ויאבדו.</string>
+    <string name="sign_document_discard_confirm">ביטול השינויים</string>
+    <string name="sign_document_error_title">משהו השתבש</string>
+    <string name="sign_document_error_invalid_pdf">לא ניתן לפתוח את קובץ ה-PDF. ייתכן שהוא פגום או מוגן בסיסמה.</string>
+    <string name="sign_document_error_save_failed">לא ניתן לשמור את המסמך החתום. אפשר לנסות שוב או לחזור לתפריט הראשי.</string>
+    <string name="sign_document_error_save_failed_title">השמירה נכשלה</string>
+    <string name="sign_document_error_open_failed">אין אפליקציה זמינה לפתיחת קובץ ה-PDF.</string>
+    <string name="sign_document_hide_tools">הסתרת הכלים</string>
+    <string name="sign_document_show_tools">הצגת הכלים</string>
+    <string name="sign_document_zoom_in">הגדלה</string>
+    <string name="sign_document_zoom_out">הקטנה</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">איפוס הזום</string>
+    <string name="sign_document_saving">המסמך החתום נשמר…</string>
+    <string name="sign_document_saved_title">המסמך החתום נשמר</string>
+    <string name="sign_document_saved_message">המסמך עם החתימות נשמר בהצלחה.</string>
+    <string name="sign_document_open_signed">פתיחת המסמך החתום</string>
+    <string name="sign_document_share_signed">שיתוף המסמך</string>
+    <string name="sign_document_back_to_menu">חזרה לתפריט הראשי</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">מידע משפטי</string>
+    <string name="legal_info_back_description">חזרה לתפריט הראשי</string>
+    <string name="legal_app_display_name">Firmo - חתימה על PDF</string>
+    <string name="legal_about_section">מידע על האפליקציה</string>
+    <string name="legal_about_summary">אפליקציה לצפייה במסמכי PDF ולחתימה עליהם ללא חיבור לאינטרנט. הקבצים והחתימות נשמרים במכשיר בלבד.</string>
+    <string name="legal_notice_section">הודעה משפטית ופרטיות</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">ספריות בשימוש</string>
+    <string name="legal_tabs_description">חלקי המידע המשפטי</string>
+    <string name="legal_tab_about">על האפליקציה</string>
+    <string name="legal_tab_notice">הודעה ופרטיות</string>
+    <string name="legal_detail_back_description">חזרה למידע המשפטי</string>
+    <string name="legal_app_tagline">חתימה בכתב יד, ללא חיבור</string>
+    <string name="legal_purpose_title">מטרה ואופן פעולה</string>
+    <string name="legal_purpose_body_1">%1$s היא אפליקציה לפתיחה, לבדיקה ולחתימה של מסמכי PDF ישירות מהמכשיר, ללא חיבור לאינטרנט וללא חשבונות משתמש.</string>
+    <string name="legal_purpose_body_2">אפשר לצייר חתימות, לשמור אותן בספרייה המקומית, לסמן מועדפות כדי למצוא אותן מיד ולמקם אותן בכל עמוד במסמך לפני שמירה או שיתוף של קובץ ה-PDF הסופי.</string>
+    <string name="legal_tech_title">פרטים טכניים</string>
+    <string name="legal_tech_version">גרסה מותקנת</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">מערכת</string>
+    <string name="legal_tech_compatibility">תאימות</string>
+    <string name="legal_tech_storage">אחסון</string>
+    <string name="legal_tech_storage_value">במכשיר בלבד</string>
+    <string name="legal_tech_last_update">עדכון אחרון</string>
+    <string name="legal_notice_1_title">1. פרטיות</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. תוקף החתימה</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. הרשאות וקבצים מקומיים</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. יצירת קשר ותמיכה</string>
+    <string name="legal_notice_contact_body">בשאלות על ההודעה המשפטית הזו או בבעיות טכניות, אפשר לפנות למפתח האפליקציה.</string>
+
+    <string name="library_compose_multiplatform">ממשק משתמש חוצה פלטפורמות</string>
+    <string name="library_kotlin">שפת התכנות של האפליקציה</string>
+    <string name="library_kotlinx_coroutines">משימות ברקע בלי לחסום את הממשק</string>
+    <string name="library_kotlinx_serialization">שמירת הקווים ומצב הניווט</string>
+    <string name="library_kotlinx_datetime">תאריכי היצירה והשימוש האחרון בחתימות</string>
+    <string name="library_lifecycle">ViewModels ומחזור החיים של המסכים</string>
+    <string name="library_navigation3">ניווט בין מסכים</string>
+    <string name="library_koin">הזרקת תלויות</string>
+    <string name="library_room">מסד נתונים מקומי של חתימות</string>
+    <string name="library_sqlite">מנוע SQLite המובנה באפליקציה</string>
+    <string name="library_filekit">בחירה, שמירה ושיתוף של קבצים</string>
+    <string name="library_compose_unstyled">חלוניות כלים נשלפות</string>
+    <string name="library_activity_compose">שילוב הממשק עם Android</string>
+    <string name="library_pdfbox_android">הטמעת חתימות ושמירת ה-PDF</string>
+    <string name="library_pdfbox">עיבוד עמודים והטמעת חתימות</string>
+
+    <string name="coming_soon_message">בקרוב</string>
+</resources>

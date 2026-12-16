@@ -1,0 +1,178 @@
+<!-- Arabic (right-to-left, six plural forms). Same keys as values/strings.xml; the legal notice
+     bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">ar</string>
+
+    <string name="action_back">رجوع</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_ok">حسنًا</string>
+
+    <string name="home_tagline">وقّع مستندات PDF فورًا من جهازك.</string>
+    <string name="home_sign_document_title">توقيع مستند</string>
+    <string name="home_sign_document_subtitle">اختر ملف PDF من جهازك</string>
+    <string name="home_my_signatures_title">توقيعاتي</string>
+    <string name="home_my_signatures_subtitle">التوقيعات المحفوظة (%1$d)</string>
+    <string name="home_legal_info_description">المعلومات القانونية والمكتبات</string>
+
+    <string name="my_signatures_title">توقيعاتي</string>
+    <string name="my_signatures_new">جديد</string>
+    <string name="my_signatures_new_description">توقيع جديد</string>
+    <string name="my_signatures_hint">انقر على توقيع لتعديله. اضغط مطولًا لتحديد عدة توقيعات.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="zero">المحدد: %1$d</item>
+        <item quantity="one">المحدد: %1$d</item>
+        <item quantity="two">المحدد: %1$d</item>
+        <item quantity="few">المحدد: %1$d</item>
+        <item quantity="many">المحدد: %1$d</item>
+        <item quantity="other">المحدد: %1$d</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">إلغاء التحديد</string>
+    <string name="my_signatures_favorite_selected">إضافة إلى المفضلة أو إزالة منها</string>
+    <string name="my_signatures_delete_selected">حذف المحدد</string>
+    <string name="my_signatures_back_description">الرجوع إلى القائمة الرئيسية</string>
+    <string name="my_signatures_empty_title">لا توجد توقيعات بعد</string>
+    <string name="my_signatures_empty_message">أنشئ توقيعك الأول لاستخدامه عند توقيع المستندات.</string>
+    <string name="my_signatures_empty_action">إنشاء توقيع</string>
+
+    <string name="signature_default_name">التوقيع %1$d</string>
+    <string name="signature_favorite_badge">مفضّل</string>
+    <string name="signature_last_used">آخر استخدام: %1$s</string>
+    <string name="signature_created">تاريخ الإنشاء: %1$s</string>
+    <string name="signature_delete_description">حذف %1$s</string>
+    <string name="signature_edit">تعديل التوقيع</string>
+    <string name="signature_select">تحديد</string>
+    <string name="signature_deselect">إزالة من التحديد</string>
+    <string name="signature_preview_description">معاينة %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="zero">حذف التوقيعات؟</item>
+        <item quantity="one">حذف التوقيع؟</item>
+        <item quantity="two">حذف التوقيعين؟</item>
+        <item quantity="few">حذف %1$d توقيعات؟</item>
+        <item quantity="many">حذف %1$d توقيعًا؟</item>
+        <item quantity="other">حذف %1$d توقيع؟</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="zero">ستُحذف هذه التوقيعات نهائيًا من جهازك.</item>
+        <item quantity="one">سيُحذف هذا التوقيع نهائيًا من جهازك.</item>
+        <item quantity="two">سيُحذف هذان التوقيعان نهائيًا من جهازك.</item>
+        <item quantity="few">ستُحذف هذه التوقيعات نهائيًا من جهازك.</item>
+        <item quantity="many">ستُحذف هذه التوقيعات نهائيًا من جهازك.</item>
+        <item quantity="other">ستُحذف هذه التوقيعات نهائيًا من جهازك.</item>
+    </plurals>
+
+    <string name="draw_signature_title">توقيع جديد</string>
+    <string name="draw_signature_name_label">اسم التوقيع</string>
+    <string name="draw_signature_subtitle">اختر لونًا أو الممحاة وارسم توقيعك.</string>
+    <string name="draw_signature_ink_colors">لون الخط</string>
+    <string name="draw_signature_ink_default">اللون الرئيسي</string>
+    <string name="draw_signature_ink_blue">أزرق</string>
+    <string name="draw_signature_ink_red">أحمر</string>
+    <string name="draw_signature_eraser">ممحاة</string>
+    <string name="draw_signature_clear">مسح الكل</string>
+    <string name="draw_signature_baseline">خط أساس التوقيع</string>
+    <string name="draw_signature_pad_description">مساحة رسم التوقيع</string>
+    <string name="draw_signature_save">حفظ التوقيع</string>
+
+    <string name="sign_document_title">توقيع مستند</string>
+    <string name="sign_document_back_description">الرجوع إلى القائمة الرئيسية</string>
+    <string name="sign_document_change">تغيير</string>
+    <string name="sign_document_page">الصفحة %1$d من %2$d</string>
+    <string name="sign_document_previous_page">الصفحة السابقة</string>
+    <string name="sign_document_next_page">الصفحة التالية</string>
+    <string name="sign_document_page_description">الصفحة %1$d من المستند</string>
+    <string name="sign_document_empty_title">اختر ملف PDF لتوقيعه</string>
+    <string name="sign_document_empty_message">ضع توقيعاتك على المستند، ثم حرّكها وأدِرها وغيّر حجمها. وعند الانتهاء، احفظه أو شاركه.</string>
+    <string name="sign_document_pick">اختيار ملف PDF</string>
+    <string name="sign_document_drop_hint">يمكنك أيضًا إفلات ملف PDF هنا.</string>
+    <string name="sign_document_drop_release">أفلِت لفتح ملف PDF</string>
+    <string name="sign_document_hint">اسحب للتحريك. استخدم إصبعين أو مقبض الزاوية للتدوير وتغيير الحجم.</string>
+    <string name="sign_document_add_signature">إضافة توقيع</string>
+    <string name="sign_document_add_new_signature">إضافة توقيع جديد</string>
+    <string name="sign_document_picker_title">اختر توقيعًا</string>
+    <string name="sign_document_picker_empty">ليس لديك توقيعات محفوظة بعد.</string>
+    <string name="sign_document_place_signature">وضعه على الصفحة</string>
+    <string name="sign_document_placed_signature">توقيع موضوع</string>
+    <string name="sign_document_delete_placement">إزالة التوقيع من الصفحة</string>
+    <string name="sign_document_transform_handle">تدوير وتغيير الحجم</string>
+    <string name="sign_document_save">حفظ</string>
+    <string name="sign_document_save_pdf">حفظ ملف PDF</string>
+    <string name="sign_document_share">مشاركة</string>
+    <string name="sign_document_discard_title">تجاهل التوقيعات؟</string>
+    <string name="sign_document_discard_message">لم تُحفظ التوقيعات الموضوعة على هذا المستند وستُفقد.</string>
+    <string name="sign_document_discard_confirm">تجاهل</string>
+    <string name="sign_document_error_title">حدث خطأ ما</string>
+    <string name="sign_document_error_invalid_pdf">تعذّر فتح ملف PDF. ربما يكون تالفًا أو محميًا بكلمة مرور.</string>
+    <string name="sign_document_error_save_failed">تعذّر حفظ المستند الموقّع. حاول مرة أخرى أو ارجع إلى القائمة الرئيسية.</string>
+    <string name="sign_document_error_save_failed_title">تعذّر الحفظ</string>
+    <string name="sign_document_error_open_failed">لا يوجد تطبيق متاح لفتح ملف PDF.</string>
+    <string name="sign_document_hide_tools">إخفاء الأدوات</string>
+    <string name="sign_document_show_tools">إظهار الأدوات</string>
+    <string name="sign_document_zoom_in">تكبير</string>
+    <string name="sign_document_zoom_out">تصغير</string>
+    <string name="sign_document_zoom_level">%1$d٪</string>
+    <string name="sign_document_zoom_reset">إعادة ضبط التكبير</string>
+    <string name="sign_document_saving">جارٍ حفظ المستند الموقّع…</string>
+    <string name="sign_document_saved_title">تم حفظ المستند الموقّع</string>
+    <string name="sign_document_saved_message">تم حفظ المستند الذي يحتوي على توقيعاتك بنجاح.</string>
+    <string name="sign_document_open_signed">فتح المستند الموقّع</string>
+    <string name="sign_document_share_signed">مشاركة المستند</string>
+    <string name="sign_document_back_to_menu">الرجوع إلى القائمة الرئيسية</string>
+    <string name="file_size_kb">%1$s كيلوبايت</string>
+    <string name="file_size_mb">%1$s ميغابايت</string>
+
+    <string name="legal_info_title">المعلومات القانونية</string>
+    <string name="legal_info_back_description">الرجوع إلى القائمة الرئيسية</string>
+    <string name="legal_app_display_name">Firmo - توقيع PDF</string>
+    <string name="legal_about_section">حول التطبيق</string>
+    <string name="legal_about_summary">تطبيق لعرض مستندات PDF وتوقيعها دون اتصال بالإنترنت. تُخزَّن ملفاتك وتوقيعاتك على جهازك فقط.</string>
+    <string name="legal_notice_section">الإشعار القانوني والخصوصية</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">المكتبات المستخدمة</string>
+    <string name="legal_tabs_description">أقسام المعلومات القانونية</string>
+    <string name="legal_tab_about">حول التطبيق</string>
+    <string name="legal_tab_notice">الإشعار والخصوصية</string>
+    <string name="legal_detail_back_description">الرجوع إلى المعلومات القانونية</string>
+    <string name="legal_app_tagline">توقيع بخط اليد دون اتصال</string>
+    <string name="legal_purpose_title">الغرض وطريقة العمل</string>
+    <string name="legal_purpose_body_1">%1$s تطبيق لفتح مستندات PDF ومراجعتها وتوقيعها مباشرةً من جهازك، دون اتصال بالإنترنت ودون حسابات مستخدمين.</string>
+    <string name="legal_purpose_body_2">يمكنك رسم توقيعاتك وحفظها في مكتبتك المحلية وتمييز المفضلة منها للعثور عليها فورًا، ثم وضعها على أي صفحة من المستند قبل حفظ ملف PDF النهائي أو مشاركته.</string>
+    <string name="legal_tech_title">التفاصيل التقنية</string>
+    <string name="legal_tech_version">الإصدار المثبّت</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">النظام</string>
+    <string name="legal_tech_compatibility">التوافق</string>
+    <string name="legal_tech_storage">التخزين</string>
+    <string name="legal_tech_storage_value">على الجهاز فقط</string>
+    <string name="legal_tech_last_update">آخر تحديث</string>
+    <string name="legal_notice_1_title">1. الخصوصية</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. صلاحية التوقيع</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. الأذونات والملفات المحلية</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. التواصل والدعم</string>
+    <string name="legal_notice_contact_body">للاستفسار عن هذا الإشعار القانوني أو الإبلاغ عن مشكلات تقنية، تواصل مع مطوّر التطبيق.</string>
+
+    <string name="library_compose_multiplatform">واجهة مستخدم متعددة المنصات</string>
+    <string name="library_kotlin">لغة برمجة التطبيق</string>
+    <string name="library_kotlinx_coroutines">مهام في الخلفية دون تجميد الواجهة</string>
+    <string name="library_kotlinx_serialization">حفظ الخطوط وحالة التنقل</string>
+    <string name="library_kotlinx_datetime">تواريخ إنشاء التوقيعات وآخر استخدام لها</string>
+    <string name="library_lifecycle">ViewModels ودورة حياة الشاشات</string>
+    <string name="library_navigation3">التنقل بين الشاشات</string>
+    <string name="library_koin">حقن التبعيات</string>
+    <string name="library_room">قاعدة بيانات محلية للتوقيعات</string>
+    <string name="library_sqlite">محرك SQLite مضمّن في التطبيق</string>
+    <string name="library_filekit">اختيار الملفات وحفظها ومشاركتها</string>
+    <string name="library_compose_unstyled">لوحات أدوات قابلة للسحب</string>
+    <string name="library_activity_compose">دمج الواجهة مع Android</string>
+    <string name="library_pdfbox_android">تضمين التوقيعات وحفظ ملف PDF</string>
+    <string name="library_pdfbox">عرض الصفحات وتضمين التوقيعات</string>
+
+    <string name="coming_soon_message">قريبًا</string>
+</resources>

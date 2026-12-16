@@ -1,0 +1,171 @@
+<!-- Polish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">pl</string>
+
+    <string name="action_back">Wstecz</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_delete">Usuń</string>
+    <string name="action_close">Zamknij</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Podpisuj dokumenty PDF od razu na swoim urządzeniu.</string>
+    <string name="home_sign_document_title">Podpisz dokument</string>
+    <string name="home_sign_document_subtitle">Wybierz plik PDF z urządzenia</string>
+    <string name="home_my_signatures_title">Moje podpisy</string>
+    <string name="home_my_signatures_subtitle">Zapisane podpisy (%1$d)</string>
+    <string name="home_legal_info_description">Informacje prawne i biblioteki</string>
+
+    <string name="my_signatures_title">Moje podpisy</string>
+    <string name="my_signatures_new">Nowy</string>
+    <string name="my_signatures_new_description">Nowy podpis</string>
+    <string name="my_signatures_hint">Kliknij podpis, aby go edytować. Przytrzymaj, aby zaznaczyć kilka.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">Zaznaczono: %1$d</item>
+        <item quantity="few">Zaznaczono: %1$d</item>
+        <item quantity="many">Zaznaczono: %1$d</item>
+        <item quantity="other">Zaznaczono: %1$d</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Anuluj zaznaczenie</string>
+    <string name="my_signatures_favorite_selected">Dodaj do ulubionych lub usuń z nich</string>
+    <string name="my_signatures_delete_selected">Usuń zaznaczone</string>
+    <string name="my_signatures_back_description">Wróć do menu głównego</string>
+    <string name="my_signatures_empty_title">Nie masz jeszcze podpisów</string>
+    <string name="my_signatures_empty_message">Utwórz swój pierwszy podpis, aby używać go podczas podpisywania dokumentów.</string>
+    <string name="my_signatures_empty_action">Utwórz podpis</string>
+
+    <string name="signature_default_name">Podpis %1$d</string>
+    <string name="signature_favorite_badge">Ulubiony</string>
+    <string name="signature_last_used">Ostatnio użyty: %1$s</string>
+    <string name="signature_created">Utworzono: %1$s</string>
+    <string name="signature_delete_description">Usuń %1$s</string>
+    <string name="signature_edit">Edytuj podpis</string>
+    <string name="signature_select">Zaznacz</string>
+    <string name="signature_deselect">Usuń z zaznaczenia</string>
+    <string name="signature_preview_description">Podgląd: %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Usunąć podpis?</item>
+        <item quantity="few">Usunąć %1$d podpisy?</item>
+        <item quantity="many">Usunąć %1$d podpisów?</item>
+        <item quantity="other">Usunąć %1$d podpisu?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Ten podpis zostanie trwale usunięty z urządzenia.</item>
+        <item quantity="few">Te podpisy zostaną trwale usunięte z urządzenia.</item>
+        <item quantity="many">Te podpisy zostaną trwale usunięte z urządzenia.</item>
+        <item quantity="other">Te podpisy zostaną trwale usunięte z urządzenia.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nowy podpis</string>
+    <string name="draw_signature_name_label">Nazwa podpisu</string>
+    <string name="draw_signature_subtitle">Wybierz kolor lub gumkę i narysuj swój podpis.</string>
+    <string name="draw_signature_ink_colors">Kolor linii</string>
+    <string name="draw_signature_ink_default">Kolor główny</string>
+    <string name="draw_signature_ink_blue">Niebieski</string>
+    <string name="draw_signature_ink_red">Czerwony</string>
+    <string name="draw_signature_eraser">Gumka</string>
+    <string name="draw_signature_clear">Wyczyść wszystko</string>
+    <string name="draw_signature_baseline">Linia bazowa podpisu</string>
+    <string name="draw_signature_pad_description">Obszar rysowania podpisu</string>
+    <string name="draw_signature_save">Zapisz podpis</string>
+
+    <string name="sign_document_title">Podpisz dokument</string>
+    <string name="sign_document_back_description">Wróć do menu głównego</string>
+    <string name="sign_document_change">Zmień</string>
+    <string name="sign_document_page">Strona %1$d z %2$d</string>
+    <string name="sign_document_previous_page">Poprzednia strona</string>
+    <string name="sign_document_next_page">Następna strona</string>
+    <string name="sign_document_page_description">Strona %1$d dokumentu</string>
+    <string name="sign_document_empty_title">Wybierz plik PDF do podpisania</string>
+    <string name="sign_document_empty_message">Umieść podpisy na dokumencie, a potem przesuwaj je, obracaj i zmieniaj ich rozmiar. Na koniec zapisz go lub udostępnij.</string>
+    <string name="sign_document_pick">Wybierz PDF</string>
+    <string name="sign_document_drop_hint">Możesz też upuścić tutaj plik PDF.</string>
+    <string name="sign_document_drop_release">Upuść, aby otworzyć plik PDF</string>
+    <string name="sign_document_hint">Przeciągnij, aby przesunąć. Uszczypnij lub użyj uchwytu w rogu, aby obrócić i zmienić rozmiar.</string>
+    <string name="sign_document_add_signature">Dodaj podpis</string>
+    <string name="sign_document_add_new_signature">Dodaj nowy podpis</string>
+    <string name="sign_document_picker_title">Wybierz podpis</string>
+    <string name="sign_document_picker_empty">Nie masz jeszcze zapisanych podpisów.</string>
+    <string name="sign_document_place_signature">Umieść na stronie</string>
+    <string name="sign_document_placed_signature">Umieszczony podpis</string>
+    <string name="sign_document_delete_placement">Usuń podpis ze strony</string>
+    <string name="sign_document_transform_handle">Obróć i zmień rozmiar</string>
+    <string name="sign_document_save">Zapisz</string>
+    <string name="sign_document_save_pdf">Zapisz PDF</string>
+    <string name="sign_document_share">Udostępnij</string>
+    <string name="sign_document_discard_title">Odrzucić podpisy?</string>
+    <string name="sign_document_discard_message">Podpisy umieszczone na tym dokumencie nie zostały zapisane i zostaną utracone.</string>
+    <string name="sign_document_discard_confirm">Odrzuć</string>
+    <string name="sign_document_error_title">Coś poszło nie tak</string>
+    <string name="sign_document_error_invalid_pdf">Nie udało się otworzyć pliku PDF. Może być uszkodzony lub chroniony hasłem.</string>
+    <string name="sign_document_error_save_failed">Nie udało się zapisać podpisanego dokumentu. Spróbuj ponownie lub wróć do menu głównego.</string>
+    <string name="sign_document_error_save_failed_title">Nie udało się zapisać</string>
+    <string name="sign_document_error_open_failed">Brak aplikacji, która może otworzyć plik PDF.</string>
+    <string name="sign_document_hide_tools">Ukryj narzędzia</string>
+    <string name="sign_document_show_tools">Pokaż narzędzia</string>
+    <string name="sign_document_zoom_in">Powiększ</string>
+    <string name="sign_document_zoom_out">Pomniejsz</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Resetuj powiększenie</string>
+    <string name="sign_document_saving">Zapisywanie podpisanego dokumentu…</string>
+    <string name="sign_document_saved_title">Podpisany dokument został zapisany</string>
+    <string name="sign_document_saved_message">Dokument z Twoimi podpisami został zapisany.</string>
+    <string name="sign_document_open_signed">Otwórz podpisany dokument</string>
+    <string name="sign_document_share_signed">Udostępnij dokument</string>
+    <string name="sign_document_back_to_menu">Wróć do menu głównego</string>
+    <string name="file_size_kb">%1$s KB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Informacje prawne</string>
+    <string name="legal_info_back_description">Wróć do menu głównego</string>
+    <string name="legal_app_display_name">Firmo - Podpisywanie PDF</string>
+    <string name="legal_about_section">O aplikacji</string>
+    <string name="legal_about_summary">Aplikacja do przeglądania i podpisywania dokumentów PDF bez połączenia z internetem. Zarówno Twoje pliki, jak i podpisy są przechowywane wyłącznie na Twoim urządzeniu.</string>
+    <string name="legal_notice_section">Nota prawna i prywatność</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Wykorzystane biblioteki</string>
+    <string name="legal_tabs_description">Sekcje informacji prawnych</string>
+    <string name="legal_tab_about">O aplikacji</string>
+    <string name="legal_tab_notice">Nota i prywatność</string>
+    <string name="legal_detail_back_description">Wróć do Informacji prawnych</string>
+    <string name="legal_app_tagline">Podpis odręczny bez internetu</string>
+    <string name="legal_purpose_title">Cel i działanie</string>
+    <string name="legal_purpose_body_1">%1$s to aplikacja do otwierania, przeglądania i podpisywania dokumentów PDF bezpośrednio na urządzeniu, bez połączenia z internetem i bez kont użytkowników.</string>
+    <string name="legal_purpose_body_2">Możesz rysować swoje podpisy, zapisywać je w lokalnej bibliotece, oznaczać ulubione, aby szybko je znaleźć, i umieszczać je na dowolnej stronie dokumentu przed zapisaniem lub udostępnieniem gotowego pliku PDF.</string>
+    <string name="legal_tech_title">Szczegóły techniczne</string>
+    <string name="legal_tech_version">Zainstalowana wersja</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">System</string>
+    <string name="legal_tech_compatibility">Zgodność</string>
+    <string name="legal_tech_storage">Przechowywanie</string>
+    <string name="legal_tech_storage_value">Tylko na urządzeniu</string>
+    <string name="legal_tech_last_update">Ostatnia aktualizacja</string>
+    <string name="legal_notice_1_title">1. Prywatność</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Ważność podpisu</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Uprawnienia i pliki lokalne</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Kontakt i pomoc</string>
+    <string name="legal_notice_contact_body">W razie pytań dotyczących tej noty prawnej lub problemów technicznych skontaktuj się z twórcą aplikacji.</string>
+
+    <string name="library_compose_multiplatform">Wieloplatformowy interfejs użytkownika</string>
+    <string name="library_kotlin">Język programowania aplikacji</string>
+    <string name="library_kotlinx_coroutines">Zadania w tle bez blokowania interfejsu</string>
+    <string name="library_kotlinx_serialization">Zapisywanie linii i stanu nawigacji</string>
+    <string name="library_kotlinx_datetime">Daty utworzenia i ostatniego użycia podpisów</string>
+    <string name="library_lifecycle">ViewModele i cykl życia ekranów</string>
+    <string name="library_navigation3">Nawigacja między ekranami</string>
+    <string name="library_koin">Wstrzykiwanie zależności</string>
+    <string name="library_room">Lokalna baza danych podpisów</string>
+    <string name="library_sqlite">Silnik SQLite dołączony do aplikacji</string>
+    <string name="library_filekit">Wybieranie, zapisywanie i udostępnianie plików</string>
+    <string name="library_compose_unstyled">Wysuwane panele narzędzi</string>
+    <string name="library_activity_compose">Integracja interfejsu z Androidem</string>
+    <string name="library_pdfbox_android">Osadzanie podpisów i zapisywanie pliku PDF</string>
+    <string name="library_pdfbox">Renderowanie stron i osadzanie podpisów</string>
+
+    <string name="coming_soon_message">Już wkrótce</string>
+</resources>

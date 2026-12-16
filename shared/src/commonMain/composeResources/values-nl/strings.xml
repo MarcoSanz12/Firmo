@@ -1,0 +1,165 @@
+<!-- Dutch. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<resources>
+    <string name="app_name">Firmo</string>
+    <string name="app_version_label">v%1$s</string>
+    <string name="format_locale" translatable="false">nl</string>
+
+    <string name="action_back">Terug</string>
+    <string name="action_cancel">Annuleren</string>
+    <string name="action_delete">Verwijderen</string>
+    <string name="action_close">Sluiten</string>
+    <string name="action_ok">OK</string>
+
+    <string name="home_tagline">Onderteken pdf-documenten direct vanaf je apparaat.</string>
+    <string name="home_sign_document_title">Document ondertekenen</string>
+    <string name="home_sign_document_subtitle">Kies een pdf op je apparaat</string>
+    <string name="home_my_signatures_title">Mijn handtekeningen</string>
+    <string name="home_my_signatures_subtitle">Opgeslagen handtekeningen bekijken (%1$d)</string>
+    <string name="home_legal_info_description">Juridische informatie en bibliotheken</string>
+
+    <string name="my_signatures_title">Mijn handtekeningen</string>
+    <string name="my_signatures_new">Nieuw</string>
+    <string name="my_signatures_new_description">Nieuwe handtekening</string>
+    <string name="my_signatures_hint">Tik op een handtekening om die te bewerken. Houd ingedrukt om er meerdere te selecteren.</string>
+    <plurals name="my_signatures_selected_count">
+        <item quantity="one">%1$d geselecteerd</item>
+        <item quantity="other">%1$d geselecteerd</item>
+    </plurals>
+    <string name="my_signatures_clear_selection">Selectie annuleren</string>
+    <string name="my_signatures_favorite_selected">Toevoegen aan of verwijderen uit favorieten</string>
+    <string name="my_signatures_delete_selected">Selectie verwijderen</string>
+    <string name="my_signatures_back_description">Terug naar het hoofdmenu</string>
+    <string name="my_signatures_empty_title">Nog geen handtekeningen</string>
+    <string name="my_signatures_empty_message">Maak je eerste handtekening om die te gebruiken bij het ondertekenen van documenten.</string>
+    <string name="my_signatures_empty_action">Handtekening maken</string>
+
+    <string name="signature_default_name">Handtekening %1$d</string>
+    <string name="signature_favorite_badge">Favoriet</string>
+    <string name="signature_last_used">Laatst gebruikt: %1$s</string>
+    <string name="signature_created">Gemaakt: %1$s</string>
+    <string name="signature_delete_description">%1$s verwijderen</string>
+    <string name="signature_edit">Handtekening bewerken</string>
+    <string name="signature_select">Selecteren</string>
+    <string name="signature_deselect">Uit selectie verwijderen</string>
+    <string name="signature_preview_description">Voorbeeld van %1$s</string>
+
+    <plurals name="delete_signatures_title">
+        <item quantity="one">Handtekening verwijderen?</item>
+        <item quantity="other">%1$d handtekeningen verwijderen?</item>
+    </plurals>
+    <plurals name="delete_signatures_message">
+        <item quantity="one">Deze handtekening wordt definitief van je apparaat verwijderd.</item>
+        <item quantity="other">Deze handtekeningen worden definitief van je apparaat verwijderd.</item>
+    </plurals>
+
+    <string name="draw_signature_title">Nieuwe handtekening</string>
+    <string name="draw_signature_name_label">Naam van de handtekening</string>
+    <string name="draw_signature_subtitle">Kies een kleur of de gum en teken je handtekening.</string>
+    <string name="draw_signature_ink_colors">Inktkleur</string>
+    <string name="draw_signature_ink_default">Hoofdkleur</string>
+    <string name="draw_signature_ink_blue">Blauw</string>
+    <string name="draw_signature_ink_red">Rood</string>
+    <string name="draw_signature_eraser">Gum</string>
+    <string name="draw_signature_clear">Alles wissen</string>
+    <string name="draw_signature_baseline">Basislijn van de handtekening</string>
+    <string name="draw_signature_pad_description">Tekengebied voor de handtekening</string>
+    <string name="draw_signature_save">Handtekening opslaan</string>
+
+    <string name="sign_document_title">Document ondertekenen</string>
+    <string name="sign_document_back_description">Terug naar het hoofdmenu</string>
+    <string name="sign_document_change">Wijzigen</string>
+    <string name="sign_document_page">Pagina %1$d van %2$d</string>
+    <string name="sign_document_previous_page">Vorige pagina</string>
+    <string name="sign_document_next_page">Volgende pagina</string>
+    <string name="sign_document_page_description">Pagina %1$d van het document</string>
+    <string name="sign_document_empty_title">Kies een pdf om te ondertekenen</string>
+    <string name="sign_document_empty_message">Plaats je handtekeningen op het document en verplaats, draai en vergroot of verklein ze. Sla het daarna op of deel het.</string>
+    <string name="sign_document_pick">Pdf kiezen</string>
+    <string name="sign_document_drop_hint">Je kunt ook een pdf hierheen slepen.</string>
+    <string name="sign_document_drop_release">Laat los om de pdf te openen</string>
+    <string name="sign_document_hint">Sleep om te verplaatsen. Knijp of gebruik de hoekgreep om te draaien en het formaat te wijzigen.</string>
+    <string name="sign_document_add_signature">Handtekening toevoegen</string>
+    <string name="sign_document_add_new_signature">Nieuwe handtekening toevoegen</string>
+    <string name="sign_document_picker_title">Kies een handtekening</string>
+    <string name="sign_document_picker_empty">Je hebt nog geen opgeslagen handtekeningen.</string>
+    <string name="sign_document_place_signature">Op pagina plaatsen</string>
+    <string name="sign_document_placed_signature">Geplaatste handtekening</string>
+    <string name="sign_document_delete_placement">Handtekening van pagina verwijderen</string>
+    <string name="sign_document_transform_handle">Draaien en formaat wijzigen</string>
+    <string name="sign_document_save">Opslaan</string>
+    <string name="sign_document_save_pdf">Pdf opslaan</string>
+    <string name="sign_document_share">Delen</string>
+    <string name="sign_document_discard_title">Handtekeningen weggooien?</string>
+    <string name="sign_document_discard_message">De handtekeningen op dit document zijn niet opgeslagen en gaan verloren.</string>
+    <string name="sign_document_discard_confirm">Weggooien</string>
+    <string name="sign_document_error_title">Er is iets misgegaan</string>
+    <string name="sign_document_error_invalid_pdf">De pdf kan niet worden geopend. Mogelijk is het bestand beschadigd of met een wachtwoord beveiligd.</string>
+    <string name="sign_document_error_save_failed">Het ondertekende document kan niet worden opgeslagen. Probeer het opnieuw of ga terug naar het hoofdmenu.</string>
+    <string name="sign_document_error_save_failed_title">Opslaan mislukt</string>
+    <string name="sign_document_error_open_failed">Er is geen app beschikbaar om de pdf te openen.</string>
+    <string name="sign_document_hide_tools">Hulpmiddelen verbergen</string>
+    <string name="sign_document_show_tools">Hulpmiddelen tonen</string>
+    <string name="sign_document_zoom_in">Inzoomen</string>
+    <string name="sign_document_zoom_out">Uitzoomen</string>
+    <string name="sign_document_zoom_level">%1$d%</string>
+    <string name="sign_document_zoom_reset">Zoom resetten</string>
+    <string name="sign_document_saving">Ondertekend document opslaan…</string>
+    <string name="sign_document_saved_title">Ondertekend document opgeslagen</string>
+    <string name="sign_document_saved_message">Het document met je handtekeningen is opgeslagen.</string>
+    <string name="sign_document_open_signed">Ondertekend document openen</string>
+    <string name="sign_document_share_signed">Document delen</string>
+    <string name="sign_document_back_to_menu">Terug naar het hoofdmenu</string>
+    <string name="file_size_kb">%1$s kB</string>
+    <string name="file_size_mb">%1$s MB</string>
+
+    <string name="legal_info_title">Juridische informatie</string>
+    <string name="legal_info_back_description">Terug naar het hoofdmenu</string>
+    <string name="legal_app_display_name">Firmo - Pdf ondertekenen</string>
+    <string name="legal_about_section">Over de app</string>
+    <string name="legal_about_summary">App om pdf-documenten offline te bekijken en te ondertekenen. Je bestanden en je handtekeningen worden alleen op je apparaat opgeslagen.</string>
+    <string name="legal_notice_section">Juridische kennisgeving en privacy</string>
+    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_libraries_section">Gebruikte bibliotheken</string>
+    <string name="legal_tabs_description">Onderdelen van de juridische informatie</string>
+    <string name="legal_tab_about">Over de app</string>
+    <string name="legal_tab_notice">Kennisgeving en privacy</string>
+    <string name="legal_detail_back_description">Terug naar Juridische informatie</string>
+    <string name="legal_app_tagline">Handgeschreven handtekening, offline</string>
+    <string name="legal_purpose_title">Doel en werking</string>
+    <string name="legal_purpose_body_1">%1$s is een app om pdf-documenten rechtstreeks op je apparaat te openen, te controleren en te ondertekenen, zonder internetverbinding of gebruikersaccounts.</string>
+    <string name="legal_purpose_body_2">Je kunt je handtekeningen tekenen, ze opslaan in je lokale bibliotheek, favorieten markeren om ze direct terug te vinden en ze op elke pagina van het document plaatsen voordat je de definitieve pdf opslaat of deelt.</string>
+    <string name="legal_tech_title">Technische details</string>
+    <string name="legal_tech_version">Geïnstalleerde versie</string>
+    <string name="legal_tech_version_value">%1$s (%2$s)</string>
+    <string name="legal_tech_running_on">Systeem</string>
+    <string name="legal_tech_compatibility">Compatibiliteit</string>
+    <string name="legal_tech_storage">Opslag</string>
+    <string name="legal_tech_storage_value">Alleen op het apparaat</string>
+    <string name="legal_tech_last_update">Laatste update</string>
+    <string name="legal_notice_1_title">1. Privacy</string>
+    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
+    <string name="legal_notice_2_title">2. Geldigheid van de handtekening</string>
+    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
+    <string name="legal_notice_3_title">3. Machtigingen en lokale bestanden</string>
+    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
+    <string name="legal_notice_contact_title">4. Contact en ondersteuning</string>
+    <string name="legal_notice_contact_body">Neem voor vragen over deze juridische kennisgeving of technische problemen contact op met de ontwikkelaar van de app.</string>
+
+    <string name="library_compose_multiplatform">Platformonafhankelijke gebruikersinterface</string>
+    <string name="library_kotlin">Programmeertaal van de app</string>
+    <string name="library_kotlinx_coroutines">Achtergrondtaken zonder de interface te blokkeren</string>
+    <string name="library_kotlinx_serialization">Opslaan van lijnen en navigatiestatus</string>
+    <string name="library_kotlinx_datetime">Aanmaak- en gebruiksdatums van handtekeningen</string>
+    <string name="library_lifecycle">ViewModels en levenscyclus van schermen</string>
+    <string name="library_navigation3">Navigatie tussen schermen</string>
+    <string name="library_koin">Afhankelijkheidsinjectie</string>
+    <string name="library_room">Lokale database met handtekeningen</string>
+    <string name="library_sqlite">SQLite-engine meegeleverd met de app</string>
+    <string name="library_filekit">Bestanden kiezen, opslaan en delen</string>
+    <string name="library_compose_unstyled">Uitschuifbare hulpmiddelpanelen</string>
+    <string name="library_activity_compose">Integratie van de interface met Android</string>
+    <string name="library_pdfbox_android">Handtekeningen invoegen en de pdf opslaan</string>
+    <string name="library_pdfbox">Pagina’s weergeven en handtekeningen invoegen</string>
+
+    <string name="coming_soon_message">Binnenkort beschikbaar</string>
+</resources>
