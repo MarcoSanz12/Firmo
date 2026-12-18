@@ -1,19 +1,36 @@
-# Firmo
+# Firmo - Sign PDF
 
-App para firmar documentos PDF dibujando la firma, hecha con **Compose Multiplatform** para Android, iOS y escritorio.
+[](https://play.google.com/store/apps/details?id=com.marcosanz.firmo)
+[](https://TU-WEB)
+[](LICENSE)
 
-## Estructura
+Firmo is a minimalist, open-source app to draw your signature, place it on any PDF document and save the signed copy directly on your device.
 
-| Módulo | Qué contiene |
-| --- | --- |
-| `shared/` | Código común (UI en Compose, tema y lógica). `commonMain` para todas las plataformas, y `androidMain`, `iosMain` y `jvmMain` para lo específico de cada una. |
-| `androidApp/` | App Android: `MainActivity`, manifiesto y recursos. |
-| `desktopApp/` | App de escritorio (JVM): `main.kt`. |
-| `iosApp/` | Proyecto de Xcode. Integra el framework `Shared` generado por Gradle. |
+It's built with **Compose Multiplatform** and runs on **Android, iOS and Desktop**.
 
-## Cómo ejecutarlo
+<p align="center">
+  <img height="600" alt="Creating a new signature" src="https://github.com/user-attachments/assets/4f0eb72c-107d-4e6e-b40c-eb46ec43eacc" />
+  <img height="600" alt="Signing a document" src="https://github.com/user-attachments/assets/78f136f9-3eef-4e62-8343-484393473d4a" />
+</p>
 
-- **Android:** `./gradlew :androidApp:assembleDebug` o la configuración `androidApp` en Android Studio.
-- **Escritorio:** `./gradlew :desktopApp:run`
-- **iOS:** abre `iosApp/iosApp.xcodeproj` en Xcode y ejecútalo en un simulador. Para usar un dispositivo físico, pon tu `TEAM_ID` en `iosApp/Configuration/Config.xcconfig`.
-- **Tests comunes:** `./gradlew :shared:jvmTest`
+## Features
+
+- ✍️ Draw your signature with your finger and save it for later
+- 📄 Open any PDF and place your signature wherever you want
+- 💾 Save or share the signed copy
+- 🔒 100% offline: no accounts, no ads, no tracking. Your documents never leave your device
+
+## How to run
+
+- **Android:** `./gradlew :androidApp:assembleDebug` or the `androidApp` run configuration in Android Studio.
+- **Desktop:** `./gradlew :desktopApp:run`
+- **iOS:** open `iosApp/iosApp.xcodeproj` in Xcode and run it on a simulator. To use a physical device, set your `TEAM_ID` in `iosApp/Configuration/Config.xcconfig`.
+- **Common tests:** `./gradlew :shared:jvmTest`
+
+## Privacy
+
+Firmo doesn't collect or share any data. See the [privacy policy](https://TU-WEB/en/privacy/).
+
+## License
+
+Released under the [MIT License](LICENSE).
