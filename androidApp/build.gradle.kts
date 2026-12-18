@@ -29,6 +29,13 @@ android {
                 enable = true
             }
         }
+        // Same as release (R8 included) but signed with the debug key, to install and test the
+        // optimized build locally. Never upload it to Play: use `release` for that.
+        create("releaseLocal") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
