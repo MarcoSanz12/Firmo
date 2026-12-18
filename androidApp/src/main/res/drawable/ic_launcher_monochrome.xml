@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon layer (Android 13+): only the ink pen, tinted by the system. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ic_ink_pen (viewport 960) scaled to 44dp and centered. -->
+    <group
+        android:scaleX="0.0458333"
+        android:scaleY="0.0458333"
+        android:translateX="32"
+        android:translateY="32">
+        <group android:translateY="960">
+            <path
+                android:fillColor="#FF000000"
+                android:pathData="m490-527 37 37 217-217-37-37-217 217ZM200-200h37l233-233-37-37-233 233v37Zm355-205L405-555l167-167-29-29-219 219-56-56 218-219q24-24 56.5-24t56.5 24l29 29 50-50q12-12 28.5-12t28.5 12l93 93q12 12 12 28.5T828-678L555-405ZM270-120H120v-150l285-285 150 150-285 285Z" />
+        </group>
+    </group>
+</vector>
