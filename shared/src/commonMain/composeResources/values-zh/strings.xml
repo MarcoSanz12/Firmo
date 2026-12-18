@@ -1,5 +1,4 @@
-<!-- Chinese, Simplified (served to every Chinese variant). Same keys as values/strings.xml;
-     the legal notice bodies stay as placeholder text. -->
+<!-- Chinese, Simplified (served to every Chinese variant). Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -101,6 +100,7 @@
     <string name="sign_document_zoom_out">缩小</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">重置缩放</string>
+    <string name="sign_document_signed_file_suffix">已签署</string>
     <string name="sign_document_saving">正在保存已签署的文档…</string>
     <string name="sign_document_saved_title">已签署的文档已保存</string>
     <string name="sign_document_saved_message">包含你签名的文档已成功保存。</string>
@@ -116,7 +116,7 @@
     <string name="legal_about_section">关于应用</string>
     <string name="legal_about_summary">一款无需联网即可查看和签署 PDF 文档的应用。你的文件和签名仅存储在你的设备上。</string>
     <string name="legal_notice_section">法律声明和隐私</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo 完全离线运行，不会收集或共享任何个人数据。</string>
     <string name="legal_libraries_section">使用的库</string>
     <string name="legal_tabs_description">法律信息栏目</string>
     <string name="legal_tab_about">关于应用</string>
@@ -136,14 +136,28 @@
     <string name="legal_tech_storage">存储</string>
     <string name="legal_tech_storage_value">仅限本设备</string>
     <string name="legal_tech_last_update">最后更新</string>
-    <string name="legal_notice_1_title">1. 隐私</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. 签名的效力</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. 权限和本地文件</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. 联系与支持</string>
-    <string name="legal_notice_contact_body">如对本法律声明有疑问或遇到技术问题，请联系应用开发者。</string>
+    <string name="legal_notice_last_update">最后更新：%1$s</string>
+    <string name="legal_notice_intro">本政策说明由 Marco Sanz Pérez（“我们”）开发的 %1$s 应用（“Firmo”或“本应用”）如何处理信息。</string>
+    <string name="legal_notice_1_title">1. 概述</string>
+    <string name="legal_notice_1_body">Firmo 完全离线运行。我们不会收集、在服务器上存储、出售或共享任何个人数据。本应用没有用户账号，不展示广告，不包含任何分析或跟踪工具，也不会连接互联网。</string>
+    <string name="legal_notice_2_title">2. 本应用处理的信息</string>
+    <string name="legal_notice_2_body">本应用仅处理以下信息，且始终在您的设备上处理：\n\n• 手写签名：您绘制的笔画、颜色、可选名称、是否收藏，以及创建日期和上次使用日期。这些信息保存在应用私有存储空间内的本地数据库中。\n• PDF 文档：仅打开您通过系统文件选择器选择的文件。Firmo 读取文档以显示文档并添加您的签名，但不会在任何服务器上保留副本。签名后的 PDF 会保存到您指定的位置，或分享到您选择的应用。\n\n上述信息均不会发送给我们或任何第三方。</string>
+    <string name="legal_notice_3_title">3. 权限</string>
+    <string name="legal_notice_3_body">Firmo 不请求任何特殊权限。具体而言：\n\n• 不请求互联网访问权限。\n• 不请求对存储空间的完整访问权限：它使用系统文件选择器，只能访问您选择的文档。\n• 不访问相机、麦克风、位置信息、通讯录或设备上的任何其他数据。</string>
+    <string name="legal_notice_4_title">4. 分享文档</string>
+    <string name="legal_notice_4_body">如果您使用分享功能，签名后的 PDF 会通过 Android 分享菜单发送到您选择的应用（电子邮件、即时通讯、云存储等）。此后，该文件的处理方式取决于该应用及其隐私政策。</string>
+    <string name="legal_notice_5_title">5. 备份</string>
+    <string name="legal_notice_5_body">如果您的设备开启了 Android 备份，系统可能会将本应用的数据（例如您保存的签名）包含在您的 Google 账号备份中。该备份由 Google 根据您的设置及其隐私政策进行管理；我们无法访问。您可以在设备设置中关闭备份。</string>
+    <string name="legal_notice_6_title">6. 数据保留与删除</string>
+    <string name="legal_notice_6_body">您的签名会一直保留在设备上，直到您在应用中将其删除。您也可以在 Android 设置（应用 &gt; Firmo &gt; 存储 &gt; 清除数据）中清除 Firmo 的所有数据，或卸载本应用。</string>
+    <string name="legal_notice_7_title">7. 签名的效力</string>
+    <string name="legal_notice_7_body">Firmo 会将您手写签名的图形表示添加到 PDF 中。它不是合格电子签名或高级电子签名，也不包含数字证书。请确认此类签名是否适用于您的预期用途。</string>
+    <string name="legal_notice_8_title">8. 未成年人</string>
+    <string name="legal_notice_8_body">Firmo 不面向 13 岁以下的儿童，也不会收集任何用户（包括未成年人）的数据。</string>
+    <string name="legal_notice_9_title">9. 本政策的变更</string>
+    <string name="legal_notice_9_body">如果本应用处理信息的方式发生变化，我们将更新本政策及其“最后更新”日期。</string>
+    <string name="legal_notice_10_title">10. 联系方式</string>
+    <string name="legal_notice_10_body">如果您对本政策有任何疑问，请发送邮件至：marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">跨平台用户界面</string>
     <string name="library_kotlin">应用的编程语言</string>

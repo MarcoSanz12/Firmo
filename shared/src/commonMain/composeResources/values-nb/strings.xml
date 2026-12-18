@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Zoom ut</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Tilbakestill zoom</string>
+    <string name="sign_document_signed_file_suffix">signert</string>
     <string name="sign_document_saving">Lagrer signert dokument …</string>
     <string name="sign_document_saved_title">Signert dokument lagret</string>
     <string name="sign_document_saved_message">Dokumentet med signaturene dine er lagret.</string>

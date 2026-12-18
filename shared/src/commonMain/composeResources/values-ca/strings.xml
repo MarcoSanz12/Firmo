@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Redueix</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Restableix el zoom</string>
+    <string name="sign_document_signed_file_suffix">signat</string>
     <string name="sign_document_saving">S’està desant el document signat…</string>
     <string name="sign_document_saved_title">Document signat desat</string>
     <string name="sign_document_saved_message">El document amb les teves signatures s’ha desat correctament.</string>

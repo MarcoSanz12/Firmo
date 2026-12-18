@@ -109,6 +109,7 @@
     <string name="sign_document_zoom_out">Зменшити</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Скинути масштаб</string>
+    <string name="sign_document_signed_file_suffix">підписано</string>
     <string name="sign_document_saving">Збереження підписаного документа…</string>
     <string name="sign_document_saved_title">Підписаний документ збережено</string>
     <string name="sign_document_saved_message">Документ із вашими підписами збережено.</string>

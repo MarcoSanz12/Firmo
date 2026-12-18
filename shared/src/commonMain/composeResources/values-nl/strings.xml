@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Uitzoomen</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Zoom resetten</string>
+    <string name="sign_document_signed_file_suffix">ondertekend</string>
     <string name="sign_document_saving">Ondertekend document opslaan…</string>
     <string name="sign_document_saved_title">Ondertekend document opgeslagen</string>
     <string name="sign_document_saved_message">Het document met je handtekeningen is opgeslagen.</string>

@@ -1,4 +1,4 @@
-<!-- Thai. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Thai. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -100,6 +100,7 @@
     <string name="sign_document_zoom_out">ย่อ</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">รีเซ็ตการซูม</string>
+    <string name="sign_document_signed_file_suffix">ลงนามแล้ว</string>
     <string name="sign_document_saving">กำลังบันทึกเอกสารที่ลงนามแล้ว…</string>
     <string name="sign_document_saved_title">บันทึกเอกสารที่ลงนามแล้ว</string>
     <string name="sign_document_saved_message">บันทึกเอกสารที่มีลายเซ็นของคุณเรียบร้อยแล้ว</string>
@@ -115,7 +116,7 @@
     <string name="legal_about_section">เกี่ยวกับแอป</string>
     <string name="legal_about_summary">แอปสำหรับดูและลงนามเอกสาร PDF แบบออฟไลน์ ทั้งไฟล์และลายเซ็นของคุณจะจัดเก็บไว้ในอุปกรณ์ของคุณเท่านั้น</string>
     <string name="legal_notice_section">ประกาศทางกฎหมายและความเป็นส่วนตัว</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo ทำงานแบบออฟไลน์ทั้งหมด และไม่เก็บรวบรวมหรือแชร์ข้อมูลส่วนบุคคลใดๆ</string>
     <string name="legal_libraries_section">ไลบรารีที่ใช้</string>
     <string name="legal_tabs_description">ส่วนต่างๆ ของข้อมูลทางกฎหมาย</string>
     <string name="legal_tab_about">เกี่ยวกับแอป</string>
@@ -135,14 +136,28 @@
     <string name="legal_tech_storage">พื้นที่จัดเก็บ</string>
     <string name="legal_tech_storage_value">ในอุปกรณ์เท่านั้น</string>
     <string name="legal_tech_last_update">อัปเดตล่าสุด</string>
-    <string name="legal_notice_1_title">1. ความเป็นส่วนตัว</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. ความสมบูรณ์ของลายเซ็น</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. สิทธิ์และไฟล์ในเครื่อง</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. การติดต่อและการสนับสนุน</string>
-    <string name="legal_notice_contact_body">หากมีคำถามเกี่ยวกับประกาศทางกฎหมายนี้หรือพบปัญหาทางเทคนิค โปรดติดต่อนักพัฒนาแอป</string>
+    <string name="legal_notice_last_update">อัปเดตล่าสุด: %1$s</string>
+    <string name="legal_notice_intro">นโยบายนี้อธิบายวิธีที่แอป %1$s (“Firmo”, “แอป”) ซึ่งพัฒนาโดย Marco Sanz Pérez (“เรา”) จัดการกับข้อมูล</string>
+    <string name="legal_notice_1_title">1. สรุป</string>
+    <string name="legal_notice_1_body">Firmo ทำงานแบบออฟไลน์ทั้งหมด เราไม่เก็บรวบรวม ไม่จัดเก็บบนเซิร์ฟเวอร์ ไม่ขาย และไม่แชร์ข้อมูลส่วนบุคคลใดๆ แอปไม่มีบัญชีผู้ใช้ ไม่แสดงโฆษณา ไม่มีเครื่องมือวิเคราะห์หรือติดตาม และไม่เชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="legal_notice_2_title">2. ข้อมูลที่แอปจัดการ</string>
+    <string name="legal_notice_2_body">แอปจัดการเฉพาะข้อมูลต่อไปนี้ และจัดการภายในอุปกรณ์ของคุณเสมอ\n\n• ลายเซ็นที่เขียนด้วยมือ: เส้นที่คุณวาด สีของเส้น ชื่อ (ไม่บังคับ) สถานะรายการโปรด และวันที่สร้างและวันที่ใช้ล่าสุด ข้อมูลเหล่านี้จะบันทึกไว้ในฐานข้อมูลภายในพื้นที่เก็บข้อมูลส่วนตัวของแอป\n• เอกสาร PDF: แอปจะเปิดเฉพาะไฟล์ที่คุณเลือกผ่านเครื่องมือเลือกไฟล์ของระบบ Firmo อ่านเอกสารเพื่อแสดงผลและเพิ่มลายเซ็นของคุณ แต่ไม่เก็บสำเนาไว้บนเซิร์ฟเวอร์ใดๆ PDF ที่ลงนามแล้วจะบันทึกไว้ในตำแหน่งที่คุณกำหนดหรือแชร์ไปยังแอปที่คุณเลือก\n\nไม่มีข้อมูลใดๆ เหล่านี้ถูกส่งมาให้เราหรือบุคคลที่สาม</string>
+    <string name="legal_notice_3_title">3. สิทธิ์</string>
+    <string name="legal_notice_3_body">Firmo ไม่ขอสิทธิ์พิเศษใดๆ กล่าวคือ\n\n• ไม่ขอสิทธิ์เข้าถึงอินเทอร์เน็ต\n• ไม่ขอสิทธิ์เข้าถึงพื้นที่เก็บข้อมูลทั้งหมด แต่ใช้เครื่องมือเลือกไฟล์ของระบบ ซึ่งให้สิทธิ์เข้าถึงเฉพาะเอกสารที่คุณเลือก\n• ไม่เข้าถึงกล้อง ไมโครโฟน ตำแหน่ง รายชื่อติดต่อ หรือข้อมูลอื่นใดในอุปกรณ์</string>
+    <string name="legal_notice_4_title">4. การแชร์เอกสาร</string>
+    <string name="legal_notice_4_body">หากคุณใช้ตัวเลือกแชร์ PDF ที่ลงนามแล้วจะส่งไปยังแอปที่คุณเลือก (อีเมล แอปรับส่งข้อความ พื้นที่เก็บข้อมูลบนคลาวด์ ฯลฯ) ผ่านเมนูแชร์ของ Android หลังจากนั้น การจัดการไฟล์จะขึ้นอยู่กับแอปนั้นและนโยบายความเป็นส่วนตัวของแอปนั้นเอง</string>
+    <string name="legal_notice_5_title">5. การสำรองข้อมูล</string>
+    <string name="legal_notice_5_body">หากคุณเปิดการสำรองข้อมูลของ Android ไว้ในอุปกรณ์ ระบบอาจรวมข้อมูลของแอป (เช่น ลายเซ็นที่บันทึกไว้) ไว้ในข้อมูลสำรองของบัญชี Google ของคุณ Google เป็นผู้จัดการข้อมูลสำรองนี้ตามการตั้งค่าของคุณและนโยบายความเป็นส่วนตัวของ Google เราไม่มีสิทธิ์เข้าถึงข้อมูลสำรองดังกล่าว คุณปิดการสำรองข้อมูลได้ในการตั้งค่าของอุปกรณ์</string>
+    <string name="legal_notice_6_title">6. การเก็บรักษาและการลบข้อมูล</string>
+    <string name="legal_notice_6_body">ลายเซ็นของคุณจะอยู่ในอุปกรณ์จนกว่าคุณจะลบออกจากแอป คุณยังลบข้อมูลทั้งหมดของ Firmo ได้จากการตั้งค่า Android (แอป &gt; Firmo &gt; พื้นที่เก็บข้อมูล &gt; ล้างข้อมูล) หรือโดยการถอนการติดตั้งแอป</string>
+    <string name="legal_notice_7_title">7. ความสมบูรณ์ของลายเซ็น</string>
+    <string name="legal_notice_7_body">Firmo เพิ่มภาพกราฟิกของลายเซ็นที่เขียนด้วยมือของคุณลงใน PDF ลายเซ็นนี้ไม่ใช่ลายมือชื่ออิเล็กทรอนิกส์ที่ผ่านการรับรองหรือขั้นสูง และไม่มีใบรับรองดิจิทัล โปรดตรวจสอบว่าลายเซ็นประเภทนี้ใช้ได้ตามวัตถุประสงค์ที่คุณต้องการหรือไม่</string>
+    <string name="legal_notice_8_title">8. ผู้เยาว์</string>
+    <string name="legal_notice_8_body">Firmo ไม่ได้มีไว้สำหรับเด็กอายุต่ำกว่า 13 ปี และไม่เก็บรวบรวมข้อมูลจากผู้ใช้รายใด รวมถึงผู้เยาว์</string>
+    <string name="legal_notice_9_title">9. การเปลี่ยนแปลงนโยบายนี้</string>
+    <string name="legal_notice_9_body">หากวิธีที่แอปจัดการข้อมูลเปลี่ยนแปลงไป เราจะอัปเดตนโยบายนี้และวันที่ “อัปเดตล่าสุด”</string>
+    <string name="legal_notice_10_title">10. ติดต่อ</string>
+    <string name="legal_notice_10_body">หากมีคำถามเกี่ยวกับนโยบายนี้ โปรดเขียนถึงเราที่: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">อินเทอร์เฟซผู้ใช้แบบข้ามแพลตฟอร์ม</string>
     <string name="library_kotlin">ภาษาโปรแกรมของแอป</string>

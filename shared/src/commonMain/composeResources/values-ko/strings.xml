@@ -100,6 +100,7 @@
     <string name="sign_document_zoom_out">축소</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">확대/축소 초기화</string>
+    <string name="sign_document_signed_file_suffix">서명됨</string>
     <string name="sign_document_saving">서명된 문서를 저장하는 중…</string>
     <string name="sign_document_saved_title">서명된 문서가 저장됨</string>
     <string name="sign_document_saved_message">서명이 포함된 문서를 저장했습니다.</string>

@@ -1,5 +1,4 @@
-<!-- Arabic (right-to-left, six plural forms). Same keys as values/strings.xml; the legal notice
-     bodies stay as placeholder text. -->
+<!-- Arabic (right-to-left, six plural forms). Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -116,6 +115,7 @@
     <string name="sign_document_zoom_out">تصغير</string>
     <string name="sign_document_zoom_level">%1$d٪</string>
     <string name="sign_document_zoom_reset">إعادة ضبط التكبير</string>
+    <string name="sign_document_signed_file_suffix">موقّع</string>
     <string name="sign_document_saving">جارٍ حفظ المستند الموقّع…</string>
     <string name="sign_document_saved_title">تم حفظ المستند الموقّع</string>
     <string name="sign_document_saved_message">تم حفظ المستند الذي يحتوي على توقيعاتك بنجاح.</string>
@@ -131,7 +131,7 @@
     <string name="legal_about_section">حول التطبيق</string>
     <string name="legal_about_summary">تطبيق لعرض مستندات PDF وتوقيعها دون اتصال بالإنترنت. تُخزَّن ملفاتك وتوقيعاتك على جهازك فقط.</string>
     <string name="legal_notice_section">الإشعار القانوني والخصوصية</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">يعمل Firmo دون اتصال بالإنترنت بالكامل، ولا يجمع أي بيانات شخصية ولا يشاركها.</string>
     <string name="legal_libraries_section">المكتبات المستخدمة</string>
     <string name="legal_tabs_description">أقسام المعلومات القانونية</string>
     <string name="legal_tab_about">حول التطبيق</string>
@@ -151,14 +151,28 @@
     <string name="legal_tech_storage">التخزين</string>
     <string name="legal_tech_storage_value">على الجهاز فقط</string>
     <string name="legal_tech_last_update">آخر تحديث</string>
-    <string name="legal_notice_1_title">1. الخصوصية</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. صلاحية التوقيع</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. الأذونات والملفات المحلية</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. التواصل والدعم</string>
-    <string name="legal_notice_contact_body">للاستفسار عن هذا الإشعار القانوني أو الإبلاغ عن مشكلات تقنية، تواصل مع مطوّر التطبيق.</string>
+    <string name="legal_notice_last_update">آخر تحديث: %1$s</string>
+    <string name="legal_notice_intro">توضّح هذه السياسة كيفية تعامل تطبيق %1$s («Firmo» أو «التطبيق»)، من تطوير Marco Sanz Pérez («نحن»)، مع المعلومات.</string>
+    <string name="legal_notice_1_title">1. ملخّص</string>
+    <string name="legal_notice_1_body">يعمل Firmo دون اتصال بالإنترنت بالكامل. لا نجمع أي بيانات شخصية ولا نخزّنها على خوادم ولا نبيعها ولا نشاركها. لا يحتوي التطبيق على حسابات مستخدمين، ولا يعرض إعلانات، ولا يتضمّن أدوات تحليل أو تتبّع، ولا يتصل بالإنترنت.</string>
+    <string name="legal_notice_2_title">2. المعلومات التي يتعامل معها التطبيق</string>
+    <string name="legal_notice_2_body">لا يتعامل التطبيق إلا مع المعلومات التالية، ودائمًا داخل جهازك:\n\n• التوقيعات بخط اليد: الخطوط التي ترسمها ولونها واسمها الاختياري وما إذا كانت مفضّلة وتاريخ إنشائها وآخر استخدام لها. تُحفظ في قاعدة بيانات محلية داخل مساحة التخزين الخاصة بالتطبيق.\n• مستندات PDF: لا تُفتح إلا الملفات التي تختارها باستخدام أداة اختيار الملفات في النظام. يقرأ Firmo المستند لعرضه وإضافة توقيعاتك، لكنه لا يحتفظ بنسخ منه على أي خادم. يُحفظ ملف PDF الموقّع في المكان الذي تحدّده أو تتم مشاركته مع التطبيق الذي تختاره.\n\nلا يُرسَل أي من هذه المعلومات إلينا أو إلى أي جهات خارجية.</string>
+    <string name="legal_notice_3_title">3. الأذونات</string>
+    <string name="legal_notice_3_body">لا يطلب Firmo أي أذونات خاصة. وتحديدًا:\n\n• لا يطلب الوصول إلى الإنترنت.\n• لا يطلب وصولًا عامًا إلى مساحة التخزين: يستخدم أداة اختيار الملفات في النظام، التي لا تمنح الوصول إلا إلى المستند الذي تختاره.\n• لا يصل إلى الكاميرا أو الميكروفون أو الموقع الجغرافي أو جهات الاتصال أو أي بيانات أخرى على الجهاز.</string>
+    <string name="legal_notice_4_title">4. مشاركة المستندات</string>
+    <string name="legal_notice_4_body">إذا استخدمت خيار المشاركة، يُرسَل ملف PDF الموقّع إلى التطبيق الذي تختاره (البريد الإلكتروني أو المراسلة أو التخزين السحابي وغيرها) عبر قائمة المشاركة في Android. ومنذ تلك اللحظة، تخضع معالجة الملف لذلك التطبيق ولسياسة الخصوصية الخاصة به.</string>
+    <string name="legal_notice_5_title">5. النسخ الاحتياطية</string>
+    <string name="legal_notice_5_body">إذا كانت ميزة النسخ الاحتياطي في Android مفعّلة على جهازك، فقد يُضمّن النظام بيانات التطبيق (مثل توقيعاتك المحفوظة) في النسخة الاحتياطية لحسابك على Google. تدير Google هذه النسخة وفقًا لإعداداتك وسياسة الخصوصية الخاصة بها، ولا يمكننا الوصول إليها. يمكنك إيقافها من إعدادات جهازك.</string>
+    <string name="legal_notice_6_title">6. الاحتفاظ بالبيانات وحذفها</string>
+    <string name="legal_notice_6_body">تبقى توقيعاتك على الجهاز إلى أن تحذفها من التطبيق. يمكنك أيضًا محو جميع بيانات Firmo من إعدادات Android (التطبيقات &gt; Firmo &gt; مساحة التخزين &gt; محو البيانات) أو بإلغاء تثبيت التطبيق.</string>
+    <string name="legal_notice_7_title">7. صلاحية التوقيع</string>
+    <string name="legal_notice_7_body">يضيف Firmo إلى ملف PDF تمثيلًا رسوميًا لتوقيعك بخط اليد. وهو ليس توقيعًا إلكترونيًا معتمدًا أو متقدّمًا، ولا يتضمّن شهادات رقمية. تحقّق مما إذا كان هذا النوع من التوقيع صالحًا للاستخدام الذي تريده.</string>
+    <string name="legal_notice_8_title">8. القاصرون</string>
+    <string name="legal_notice_8_body">Firmo غير موجَّه إلى الأطفال دون سن 13 عامًا، ولا يجمع بيانات من أي مستخدم، بمن في ذلك القاصرون.</string>
+    <string name="legal_notice_9_title">9. التغييرات على هذه السياسة</string>
+    <string name="legal_notice_9_body">إذا تغيّرت طريقة تعامل التطبيق مع المعلومات، فسنحدّث هذه السياسة وتاريخ «آخر تحديث».</string>
+    <string name="legal_notice_10_title">10. التواصل</string>
+    <string name="legal_notice_10_body">إذا كانت لديك أسئلة حول هذه السياسة، راسلنا على: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">واجهة مستخدم متعددة المنصات</string>
     <string name="library_kotlin">لغة برمجة التطبيق</string>

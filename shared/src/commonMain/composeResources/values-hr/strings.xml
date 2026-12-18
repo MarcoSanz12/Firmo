@@ -106,6 +106,7 @@
     <string name="sign_document_zoom_out">Smanji</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Vrati zumiranje</string>
+    <string name="sign_document_signed_file_suffix">potpisano</string>
     <string name="sign_document_saving">Spremanje potpisanog dokumenta…</string>
     <string name="sign_document_saved_title">Potpisani dokument je spremljen</string>
     <string name="sign_document_saved_message">Dokument s vašim potpisima uspješno je spremljen.</string>

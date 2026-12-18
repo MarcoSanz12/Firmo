@@ -106,6 +106,7 @@
     <string name="sign_document_zoom_out">Micșorați</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Resetați zoomul</string>
+    <string name="sign_document_signed_file_suffix">semnat</string>
     <string name="sign_document_saving">Se salvează documentul semnat…</string>
     <string name="sign_document_saved_title">Documentul semnat a fost salvat</string>
     <string name="sign_document_saved_message">Documentul cu semnăturile dvs. a fost salvat.</string>

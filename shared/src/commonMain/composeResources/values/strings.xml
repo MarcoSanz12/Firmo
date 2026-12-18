@@ -111,6 +111,8 @@
     <string name="sign_document_zoom_out">Zoom out</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Reset zoom</string>
+    <!-- Appended to the signed PDF's file name ("contract_signed.pdf"): one lowercase word, no spaces or symbols. -->
+    <string name="sign_document_signed_file_suffix">signed</string>
     <string name="sign_document_saving">Saving signed document…</string>
     <string name="sign_document_saved_title">Signed document saved</string>
     <string name="sign_document_saved_message">The document with your signatures has been saved.</string>

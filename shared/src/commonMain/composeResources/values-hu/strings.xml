@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Kicsinyítés</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Nagyítás visszaállítása</string>
+    <string name="sign_document_signed_file_suffix">aláírt</string>
     <string name="sign_document_saving">Aláírt dokumentum mentése…</string>
     <string name="sign_document_saved_title">Az aláírt dokumentum mentve</string>
     <string name="sign_document_saved_message">Az aláírásaidat tartalmazó dokumentum mentése sikerült.</string>

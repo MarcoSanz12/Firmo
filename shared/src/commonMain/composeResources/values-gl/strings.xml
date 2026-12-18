@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Afastar</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Restablecer zoom</string>
+    <string name="sign_document_signed_file_suffix">asinado</string>
     <string name="sign_document_saving">Gardando documento asinado…</string>
     <string name="sign_document_saved_title">Documento asinado gardado</string>
     <string name="sign_document_saved_message">O documento coas túas sinaturas gardouse correctamente.</string>

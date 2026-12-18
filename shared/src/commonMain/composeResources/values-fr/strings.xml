@@ -105,6 +105,7 @@
     <string name="sign_document_zoom_out">Zoom arrière</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Réinitialiser le zoom</string>
+    <string name="sign_document_signed_file_suffix">signé</string>
     <string name="sign_document_saving">Enregistrement du document signé…</string>
     <string name="sign_document_saved_title">Document signé enregistré</string>
     <string name="sign_document_saved_message">Le document contenant vos signatures a bien été enregistré.</string>

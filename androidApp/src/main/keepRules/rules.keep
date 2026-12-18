@@ -1,12 +1,9 @@
-# Add project specific R8 rules here.
-# AGP will combine all keep rule files in src/main/keepRules to pass to R8
-#
-# For more details, see
-#   https://d.android.com/r/tools/r8/keep-rules
+# Project specific R8 rules. AGP combines every *.keep file in src/main/keepRules and passes it to R8.
+# See https://d.android.com/r/tools/r8/keep-rules
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# pdfbox-android loads bundled resources (fonts, glyph lists, CMaps) relative to its classes and
+# instantiates some classes by reflection, so its packages must keep their names and members.
+-keep class com.tom_roush.pdfbox.** { *; }
+-keep class com.tom_roush.fontbox.** { *; }
+# Optional JPEG 2000 decoder referenced by pdfbox-android but not bundled.
+-dontwarn com.gemalto.jp2.**

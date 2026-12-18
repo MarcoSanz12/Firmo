@@ -202,7 +202,7 @@ class SignDocumentViewModelTest {
         viewModel.onAction(SignDocumentAction.OnSaveClick)
 
         val event = assertIs<SignDocumentEvent.SaveFile>(viewModel.events.first())
-        assertEquals("contrato_firmado.pdf", event.fileName)
+        assertEquals("contrato.pdf", event.documentName)
         assertContentEquals(documentBytes, event.bytes)
         assertContentEquals(documentBytes, writer.lastSource)
         assertEquals(setOf(0, 1), writer.lastPathsByPage?.keys)
@@ -335,7 +335,15 @@ class SignDocumentViewModelTest {
         viewModel.onAction(SignDocumentAction.OnShareClick)
 
         val event = assertIs<SignDocumentEvent.ShareFile>(viewModel.events.first())
-        assertEquals("factura_firmado.pdf", event.fileName)
+        assertEquals("factura.PDF", event.documentName)
+    }
+
+    @Test
+    fun signedFileNameAppendsTheLocalizedSuffix() {
+        assertEquals("contract_signed.pdf", SignDocumentViewModel.signedFileName("contract.pdf", "signed"))
+        assertEquals("factura_firmado.pdf", SignDocumentViewModel.signedFileName("factura.PDF", "firmado"))
+        assertEquals("Rechnung_unterschrieben.pdf", SignDocumentViewModel.signedFileName("Rechnung.Pdf", "unterschrieben"))
+        assertEquals("scan_signé.pdf", SignDocumentViewModel.signedFileName("scan", "signé"))
     }
 
     @Test

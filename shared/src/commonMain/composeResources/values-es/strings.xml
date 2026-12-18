@@ -110,6 +110,7 @@
     <string name="sign_document_zoom_out">Alejar</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Restablecer zoom</string>
+    <string name="sign_document_signed_file_suffix">firmado</string>
     <string name="sign_document_saving">Guardando documento firmado…</string>
     <string name="sign_document_saved_title">Documento firmado guardado</string>
     <string name="sign_document_saved_message">El documento con tus firmas se ha guardado correctamente.</string>

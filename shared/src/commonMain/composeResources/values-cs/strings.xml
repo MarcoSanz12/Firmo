@@ -107,6 +107,7 @@
     <string name="sign_document_zoom_out">Oddálit</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Obnovit přiblížení</string>
+    <string name="sign_document_signed_file_suffix">podepsáno</string>
     <string name="sign_document_saving">Ukládání podepsaného dokumentu…</string>
     <string name="sign_document_saved_title">Podepsaný dokument byl uložen</string>
     <string name="sign_document_saved_message">Dokument s vašimi podpisy byl úspěšně uložen.</string>

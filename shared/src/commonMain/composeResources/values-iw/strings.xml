@@ -1,5 +1,5 @@
 <!-- Hebrew (right-to-left). values-iw must stay an identical copy: Android still reports Hebrew as "iw".
-     Same keys as values/strings.xml; the legal notice bodies stay as placeholder text.
+     Same keys as values/strings.xml.
      Gender-neutral wording: instructions use infinitives or plural forms. -->
 <resources>
     <string name="app_name">Firmo</string>
@@ -108,6 +108,7 @@
     <string name="sign_document_zoom_out">הקטנה</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">איפוס הזום</string>
+    <string name="sign_document_signed_file_suffix">חתום</string>
     <string name="sign_document_saving">המסמך החתום נשמר…</string>
     <string name="sign_document_saved_title">המסמך החתום נשמר</string>
     <string name="sign_document_saved_message">המסמך עם החתימות נשמר בהצלחה.</string>
@@ -123,7 +124,7 @@
     <string name="legal_about_section">מידע על האפליקציה</string>
     <string name="legal_about_summary">אפליקציה לצפייה במסמכי PDF ולחתימה עליהם ללא חיבור לאינטרנט. הקבצים והחתימות נשמרים במכשיר בלבד.</string>
     <string name="legal_notice_section">הודעה משפטית ופרטיות</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo פועלת במצב אופליין מלא ואינה אוספת או משתפת מידע אישי כלשהו.</string>
     <string name="legal_libraries_section">ספריות בשימוש</string>
     <string name="legal_tabs_description">חלקי המידע המשפטי</string>
     <string name="legal_tab_about">על האפליקציה</string>
@@ -143,14 +144,28 @@
     <string name="legal_tech_storage">אחסון</string>
     <string name="legal_tech_storage_value">במכשיר בלבד</string>
     <string name="legal_tech_last_update">עדכון אחרון</string>
-    <string name="legal_notice_1_title">1. פרטיות</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. תוקף החתימה</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. הרשאות וקבצים מקומיים</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. יצירת קשר ותמיכה</string>
-    <string name="legal_notice_contact_body">בשאלות על ההודעה המשפטית הזו או בבעיות טכניות, אפשר לפנות למפתח האפליקציה.</string>
+    <string name="legal_notice_last_update">עדכון אחרון: %1$s</string>
+    <string name="legal_notice_intro">מדיניות זו מסבירה כיצד האפליקציה %1$s (״Firmo״, ״האפליקציה״), שפותחה על ידי Marco Sanz Pérez (״אנחנו״), מטפלת במידע.</string>
+    <string name="legal_notice_1_title">1. סיכום</string>
+    <string name="legal_notice_1_body">Firmo פועלת במצב אופליין מלא. איננו אוספים, שומרים בשרתים, מוכרים או משתפים מידע אישי כלשהו. באפליקציה אין חשבונות משתמש, אין פרסומות ואין כלי ניתוח או מעקב, והיא אינה מתחברת לאינטרנט.</string>
+    <string name="legal_notice_2_title">2. המידע שהאפליקציה מטפלת בו</string>
+    <string name="legal_notice_2_body">האפליקציה מטפלת רק במידע הבא, ותמיד בתוך המכשיר:\n\n• חתימות בכתב יד: הקווים שמציירים, הצבע שלהם, שם אופציונלי, האם הן מועדפות ותאריכי היצירה והשימוש האחרון. הן נשמרות במסד נתונים מקומי באחסון הפרטי של האפליקציה.\n• מסמכי PDF: נפתחים רק הקבצים שנבחרים בבורר הקבצים של המערכת. Firmo קוראת את המסמך כדי להציג אותו ולהוסיף את החתימות, אך אינה שומרת עותקים בשום שרת. קובץ ה-PDF החתום נשמר במיקום שבוחרים או משותף עם האפליקציה שבוחרים.\n\nאף חלק מהמידע הזה לא נשלח אלינו או לצדדים שלישיים.</string>
+    <string name="legal_notice_3_title">3. הרשאות</string>
+    <string name="legal_notice_3_body">Firmo אינה מבקשת הרשאות מיוחדות. ובפרט:\n\n• אינה מבקשת גישה לאינטרנט.\n• אינה מבקשת גישה כללית לאחסון: היא משתמשת בבורר הקבצים של המערכת, שמעניק גישה רק למסמך שנבחר.\n• אינה ניגשת למצלמה, למיקרופון, למיקום, לאנשי הקשר או לכל מידע אחר במכשיר.</string>
+    <string name="legal_notice_4_title">4. שיתוף מסמכים</string>
+    <string name="legal_notice_4_body">בשימוש באפשרות השיתוף, קובץ ה-PDF החתום נשלח לאפליקציה שנבחרה (אימייל, הודעות, אחסון בענן וכו׳) דרך תפריט השיתוף של Android. מאותו רגע, הטיפול בקובץ תלוי באפליקציה הזו ובמדיניות הפרטיות שלה.</string>
+    <string name="legal_notice_5_title">5. גיבויים</string>
+    <string name="legal_notice_5_body">אם הגיבוי של Android מופעל במכשיר, המערכת עשויה לכלול את נתוני האפליקציה (למשל, החתימות השמורות) בגיבוי של חשבון Google. הגיבוי הזה מנוהל על ידי Google בהתאם להגדרות במכשיר ולמדיניות הפרטיות של Google; אין לנו גישה אליו. אפשר להשבית אותו בהגדרות המכשיר.</string>
+    <string name="legal_notice_6_title">6. שמירה ומחיקה של נתונים</string>
+    <string name="legal_notice_6_body">החתימות נשארות במכשיר עד שמוחקים אותן מהאפליקציה. אפשר גם למחוק את כל הנתונים של Firmo מהגדרות Android (אפליקציות &gt; Firmo &gt; אחסון &gt; ניקוי נתונים) או על ידי הסרת האפליקציה.</string>
+    <string name="legal_notice_7_title">7. תוקף החתימה</string>
+    <string name="legal_notice_7_body">Firmo מוסיפה ל-PDF ייצוג גרפי של החתימה בכתב היד. זו אינה חתימה אלקטרונית מאושרת או מתקדמת, והיא אינה כוללת תעודות דיגיטליות. מומלץ לבדוק אם סוג חתימה זה תקף לשימוש המיועד.</string>
+    <string name="legal_notice_8_title">8. קטינים</string>
+    <string name="legal_notice_8_body">Firmo אינה מיועדת לילדים מתחת לגיל 13, ואינה אוספת נתונים מאף משתמש, כולל קטינים.</string>
+    <string name="legal_notice_9_title">9. שינויים במדיניות זו</string>
+    <string name="legal_notice_9_body">אם תשתנה הדרך שבה האפליקציה מטפלת במידע, נעדכן את המדיניות הזו ואת תאריך ״עדכון אחרון״.</string>
+    <string name="legal_notice_10_title">10. יצירת קשר</string>
+    <string name="legal_notice_10_body">לשאלות על מדיניות זו, אפשר לכתוב לנו לכתובת: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">ממשק משתמש חוצה פלטפורמות</string>
     <string name="library_kotlin">שפת התכנות של האפליקציה</string>

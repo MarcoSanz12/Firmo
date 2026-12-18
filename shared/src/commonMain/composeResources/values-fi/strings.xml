@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Loitonna</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Palauta zoomaus</string>
+    <string name="sign_document_signed_file_suffix">allekirjoitettu</string>
     <string name="sign_document_saving">Tallennetaan allekirjoitettua asiakirjaa…</string>
     <string name="sign_document_saved_title">Allekirjoitettu asiakirja tallennettu</string>
     <string name="sign_document_saved_message">Allekirjoituksesi sisältävä asiakirja on tallennettu.</string>

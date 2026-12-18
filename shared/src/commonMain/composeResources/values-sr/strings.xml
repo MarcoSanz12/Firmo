@@ -1,5 +1,4 @@
-<!-- Serbian in Latin script (served to every Serbian variant). Same keys as values/strings.xml;
-     the legal notice bodies stay as placeholder text. -->
+<!-- Serbian in Latin script (served to every Serbian variant). Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -107,6 +106,7 @@
     <string name="sign_document_zoom_out">Umanji</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Resetuj zumiranje</string>
+    <string name="sign_document_signed_file_suffix">potpisano</string>
     <string name="sign_document_saving">Čuvanje potpisanog dokumenta…</string>
     <string name="sign_document_saved_title">Potpisani dokument je sačuvan</string>
     <string name="sign_document_saved_message">Dokument sa vašim potpisima je uspešno sačuvan.</string>

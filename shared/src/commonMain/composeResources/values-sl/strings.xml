@@ -109,6 +109,7 @@
     <string name="sign_document_zoom_out">Pomanjšaj</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Ponastavi povečavo</string>
+    <string name="sign_document_signed_file_suffix">podpisano</string>
     <string name="sign_document_saving">Shranjevanje podpisanega dokumenta …</string>
     <string name="sign_document_saved_title">Podpisani dokument je shranjen</string>
     <string name="sign_document_saved_message">Dokument z vašimi podpisi je bil uspešno shranjen.</string>

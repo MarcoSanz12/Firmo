@@ -104,6 +104,7 @@
     <string name="sign_document_zoom_out">Σμίκρυνση</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Επαναφορά ζουμ</string>
+    <string name="sign_document_signed_file_suffix">υπογεγραμμένο</string>
     <string name="sign_document_saving">Αποθήκευση υπογεγραμμένου εγγράφου…</string>
     <string name="sign_document_saved_title">Το υπογεγραμμένο έγγραφο αποθηκεύτηκε</string>
     <string name="sign_document_saved_message">Το έγγραφο με τις υπογραφές σας αποθηκεύτηκε με επιτυχία.</string>

@@ -308,12 +308,11 @@ class SignDocumentViewModel(
             try {
                 val signed = signPdf(bytes, document.pages, current.placements)
                 markSignaturesUsed(current.placements.mapTo(mutableSetOf()) { it.signatureId })
-                val fileName = signedFileName(document.name)
                 sendEvent(
                     if (share) {
-                        SignDocumentEvent.ShareFile(signed, fileName)
+                        SignDocumentEvent.ShareFile(signed, document.name)
                     } else {
-                        SignDocumentEvent.SaveFile(signed, fileName)
+                        SignDocumentEvent.SaveFile(signed, document.name)
                     },
                 )
             } catch (e: CancellationException) {
@@ -355,9 +354,18 @@ class SignDocumentViewModel(
         private const val HIGH_RESOLUTION_FROM_ZOOM = 1.5f
         private const val LOW_RESOLUTION_BELOW_ZOOM = 1.2f
 
-        /** "contrato.pdf" → "contrato_firmado.pdf". */
-        fun signedFileName(originalName: String): String =
-            originalName.removeSuffix(".pdf").removeSuffix(".PDF") + "_firmado.pdf"
+        /**
+         * Appends the localized [signedSuffix] to the document name:
+         * ("contract.pdf", "signed") → "contract_signed.pdf".
+         */
+        fun signedFileName(originalName: String, signedSuffix: String): String {
+            val baseName = if (originalName.endsWith(".pdf", ignoreCase = true)) {
+                originalName.dropLast(".pdf".length)
+            } else {
+                originalName
+            }
+            return "${baseName}_$signedSuffix.pdf"
+        }
 
         /** Wraps an angle into `[0, 360)`. */
         fun normalizeDegrees(degrees: Float): Float = ((degrees % 360f) + 360f) % 360f

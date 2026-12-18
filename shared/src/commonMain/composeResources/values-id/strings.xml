@@ -1,5 +1,5 @@
 <!-- Indonesian. values-in must stay an identical copy: Android still reports Indonesian as "in".
-     Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+     Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -101,6 +101,7 @@
     <string name="sign_document_zoom_out">Perkecil</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Reset zoom</string>
+    <string name="sign_document_signed_file_suffix">ditandatangani</string>
     <string name="sign_document_saving">Menyimpan dokumen yang ditandatangani…</string>
     <string name="sign_document_saved_title">Dokumen yang ditandatangani telah disimpan</string>
     <string name="sign_document_saved_message">Dokumen berisi tanda tangan Anda berhasil disimpan.</string>

@@ -109,6 +109,7 @@
     <string name="sign_document_zoom_out">Pomniejsz</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Resetuj powiększenie</string>
+    <string name="sign_document_signed_file_suffix">podpisany</string>
     <string name="sign_document_saving">Zapisywanie podpisanego dokumentu…</string>
     <string name="sign_document_saved_title">Podpisany dokument został zapisany</string>
     <string name="sign_document_saved_message">Dokument z Twoimi podpisami został zapisany.</string>

@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Verkleinern</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Zoom zurücksetzen</string>
+    <string name="sign_document_signed_file_suffix">unterschrieben</string>
     <string name="sign_document_saving">Unterschriebenes Dokument wird gespeichert…</string>
     <string name="sign_document_saved_title">Unterschriebenes Dokument gespeichert</string>
     <string name="sign_document_saved_message">Das Dokument mit Ihren Unterschriften wurde gespeichert.</string>

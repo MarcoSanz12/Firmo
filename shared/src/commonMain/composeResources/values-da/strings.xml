@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Zoom ud</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Nulstil zoom</string>
+    <string name="sign_document_signed_file_suffix">underskrevet</string>
     <string name="sign_document_saving">Gemmer underskrevet dokument…</string>
     <string name="sign_document_saved_title">Underskrevet dokument gemt</string>
     <string name="sign_document_saved_message">Dokumentet med dine underskrifter er gemt.</string>

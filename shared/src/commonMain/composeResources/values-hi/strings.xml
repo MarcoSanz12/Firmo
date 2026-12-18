@@ -1,4 +1,4 @@
-<!-- Hindi. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Hindi. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">ज़ूम आउट करें</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">ज़ूम रीसेट करें</string>
+    <string name="sign_document_signed_file_suffix">हस्ताक्षरित</string>
     <string name="sign_document_saving">हस्ताक्षर किया गया दस्तावेज़ सेव हो रहा है…</string>
     <string name="sign_document_saved_title">हस्ताक्षर किया गया दस्तावेज़ सेव हो गया</string>
     <string name="sign_document_saved_message">आपके हस्ताक्षर वाला दस्तावेज़ सेव हो गया है।</string>
@@ -118,7 +119,7 @@
     <string name="legal_about_section">ऐप के बारे में</string>
     <string name="legal_about_summary">इंटरनेट के बिना PDF दस्तावेज़ देखने और उन पर हस्ताक्षर करने वाला ऐप। आपकी फ़ाइलें और हस्ताक्षर सिर्फ़ आपके डिवाइस पर सेव रहते हैं।</string>
     <string name="legal_notice_section">कानूनी सूचना और निजता</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo पूरी तरह ऑफ़लाइन काम करता है और कोई भी निजी डेटा इकट्ठा या शेयर नहीं करता।</string>
     <string name="legal_libraries_section">इस्तेमाल की गई लाइब्रेरी</string>
     <string name="legal_tabs_description">कानूनी जानकारी के सेक्शन</string>
     <string name="legal_tab_about">ऐप के बारे में</string>
@@ -138,14 +139,28 @@
     <string name="legal_tech_storage">स्टोरेज</string>
     <string name="legal_tech_storage_value">सिर्फ़ डिवाइस पर</string>
     <string name="legal_tech_last_update">पिछला अपडेट</string>
-    <string name="legal_notice_1_title">1. निजता</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. हस्ताक्षर की वैधता</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. अनुमतियां और लोकल फ़ाइलें</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. संपर्क और सहायता</string>
-    <string name="legal_notice_contact_body">इस कानूनी सूचना से जुड़े सवालों या तकनीकी समस्याओं के लिए, ऐप के डेवलपर से संपर्क करें।</string>
+    <string name="legal_notice_last_update">पिछला अपडेट: %1$s</string>
+    <string name="legal_notice_intro">यह नीति बताती है कि Marco Sanz Pérez (“हम”) का बनाया %1$s ऐप (“Firmo”, “ऐप”) जानकारी को कैसे संभालता है।</string>
+    <string name="legal_notice_1_title">1. सारांश</string>
+    <string name="legal_notice_1_body">Firmo पूरी तरह ऑफ़लाइन काम करता है। हम कोई भी निजी डेटा इकट्ठा नहीं करते, सर्वर पर सेव नहीं करते, बेचते नहीं और शेयर नहीं करते। ऐप में कोई उपयोगकर्ता खाता नहीं है, कोई विज्ञापन नहीं दिखाया जाता, कोई एनालिटिक्स या ट्रैकिंग टूल नहीं है और ऐप इंटरनेट से कनेक्ट नहीं होता।</string>
+    <string name="legal_notice_2_title">2. ऐप कौन-सी जानकारी संभालता है</string>
+    <string name="legal_notice_2_body">ऐप सिर्फ़ नीचे दी गई जानकारी संभालता है, और हमेशा आपके डिवाइस पर ही:\n\n• हाथ से बने हस्ताक्षर: आपके बनाए स्ट्रोक, उनका रंग, उनका वैकल्पिक नाम, वे पसंदीदा हैं या नहीं, और उन्हें बनाने और आखिरी बार इस्तेमाल करने की तारीखें। ये ऐप के निजी स्टोरेज में एक लोकल डेटाबेस में सेव होते हैं।\n• PDF दस्तावेज़: सिर्फ़ वही फ़ाइलें खोली जाती हैं जिन्हें आप सिस्टम के फ़ाइल पिकर से चुनते हैं। Firmo दस्तावेज़ को दिखाने और उसमें आपके हस्ताक्षर जोड़ने के लिए पढ़ता है, लेकिन किसी भी सर्वर पर उसकी कॉपी नहीं रखता। हस्ताक्षर किया गया PDF वहीं सेव होता है जहां आप तय करते हैं, या उस ऐप के साथ शेयर होता है जिसे आप चुनते हैं।\n\nइनमें से कोई भी जानकारी हमें या किसी तीसरे पक्ष को नहीं भेजी जाती।</string>
+    <string name="legal_notice_3_title">3. अनुमतियां</string>
+    <string name="legal_notice_3_body">Firmo कोई खास अनुमति नहीं मांगता। खास तौर पर:\n\n• यह इंटरनेट ऐक्सेस नहीं मांगता।\n• यह स्टोरेज का सामान्य ऐक्सेस नहीं मांगता: यह सिस्टम के फ़ाइल पिकर का इस्तेमाल करता है, जो सिर्फ़ आपके चुने गए दस्तावेज़ का ऐक्सेस देता है।\n• यह कैमरा, माइक्रोफ़ोन, जगह की जानकारी, संपर्कों या डिवाइस के किसी अन्य डेटा को ऐक्सेस नहीं करता।</string>
+    <string name="legal_notice_4_title">4. दस्तावेज़ शेयर करना</string>
+    <string name="legal_notice_4_body">अगर आप शेयर करने का विकल्प इस्तेमाल करते हैं, तो हस्ताक्षर किया गया PDF, Android के शेयर मेन्यू के ज़रिए आपके चुने गए ऐप (ईमेल, मैसेजिंग, क्लाउड स्टोरेज वगैरह) को भेजा जाता है। उसके बाद फ़ाइल का इस्तेमाल उस ऐप और उसकी अपनी निजता नीति पर निर्भर करता है।</string>
+    <string name="legal_notice_5_title">5. बैकअप</string>
+    <string name="legal_notice_5_body">अगर आपके डिवाइस पर Android बैकअप चालू है, तो सिस्टम ऐप के डेटा (जैसे, आपके सेव किए गए हस्ताक्षर) को आपके Google खाते के बैकअप में शामिल कर सकता है। इस बैकअप को Google आपकी सेटिंग और अपनी निजता नीति के हिसाब से मैनेज करता है; हमारे पास इसका ऐक्सेस नहीं है। आप इसे अपने डिवाइस की सेटिंग में बंद कर सकते हैं।</string>
+    <string name="legal_notice_6_title">6. डेटा रखना और मिटाना</string>
+    <string name="legal_notice_6_body">आपके हस्ताक्षर तब तक डिवाइस पर रहते हैं, जब तक आप उन्हें ऐप से मिटा नहीं देते। आप Android की सेटिंग (ऐप्लिकेशन &gt; Firmo &gt; स्टोरेज &gt; डेटा मिटाएं) से या ऐप को अनइंस्टॉल करके भी Firmo का पूरा डेटा मिटा सकते हैं।</string>
+    <string name="legal_notice_7_title">7. हस्ताक्षर की वैधता</string>
+    <string name="legal_notice_7_body">Firmo आपके हाथ से बने हस्ताक्षर की ग्राफ़िक इमेज को PDF में जोड़ता है। यह कोई क्वालिफ़ाइड या एडवांस्ड इलेक्ट्रॉनिक हस्ताक्षर नहीं है और इसमें कोई डिजिटल सर्टिफ़िकेट शामिल नहीं होता। जांच लें कि जिस काम के लिए आप इसका इस्तेमाल करना चाहते हैं, उसके लिए इस तरह का हस्ताक्षर मान्य है या नहीं।</string>
+    <string name="legal_notice_8_title">8. नाबालिग</string>
+    <string name="legal_notice_8_body">Firmo 13 साल से कम उम्र के बच्चों के लिए नहीं है और यह नाबालिगों सहित किसी भी उपयोगकर्ता का डेटा इकट्ठा नहीं करता।</string>
+    <string name="legal_notice_9_title">9. इस नीति में बदलाव</string>
+    <string name="legal_notice_9_body">अगर ऐप के जानकारी संभालने का तरीका बदलता है, तो हम इस नीति और “पिछला अपडेट” की तारीख को अपडेट करेंगे।</string>
+    <string name="legal_notice_10_title">10. संपर्क</string>
+    <string name="legal_notice_10_body">इस नीति के बारे में कोई सवाल हो, तो हमें यहां लिखें: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">कई प्लैटफ़ॉर्म के लिए यूज़र इंटरफ़ेस</string>
     <string name="library_kotlin">ऐप की प्रोग्रामिंग भाषा</string>

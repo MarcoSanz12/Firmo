@@ -104,6 +104,7 @@
     <string name="sign_document_zoom_out">Uzaklaştır</string>
     <string name="sign_document_zoom_level">%%1$d</string>
     <string name="sign_document_zoom_reset">Yakınlaştırmayı sıfırla</string>
+    <string name="sign_document_signed_file_suffix">imzalı</string>
     <string name="sign_document_saving">İmzalı belge kaydediliyor…</string>
     <string name="sign_document_saved_title">İmzalı belge kaydedildi</string>
     <string name="sign_document_saved_message">İmzalarınızı içeren belge başarıyla kaydedildi.</string>

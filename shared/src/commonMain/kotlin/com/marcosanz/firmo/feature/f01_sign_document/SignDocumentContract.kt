@@ -169,11 +169,14 @@ sealed interface SignDocumentEvent {
     /** Open the system file picker for PDFs. */
     data object PickDocument : SignDocumentEvent
 
-    /** Ask where to save [bytes], suggesting [fileName]. */
-    class SaveFile(val bytes: ByteArray, val fileName: String) : SignDocumentEvent
+    /**
+     * Ask where to save [bytes]. [documentName] is the original file name; the screen turns it into
+     * the localized signed name (see [SignDocumentViewModel.signedFileName]).
+     */
+    class SaveFile(val bytes: ByteArray, val documentName: String) : SignDocumentEvent
 
-    /** Hand [bytes] to the share sheet as [fileName]. */
-    class ShareFile(val bytes: ByteArray, val fileName: String) : SignDocumentEvent
+    /** Hand [bytes] to the share sheet, named after [documentName] like [SaveFile]. */
+    class ShareFile(val bytes: ByteArray, val documentName: String) : SignDocumentEvent
 
     /** Open the saved signed PDF with the platform's default app. */
     data class OpenSavedFile(val file: PlatformFile) : SignDocumentEvent

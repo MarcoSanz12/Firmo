@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Txikiagotu</string>
     <string name="sign_document_zoom_level">% %1$d</string>
     <string name="sign_document_zoom_reset">Berrezarri zooma</string>
+    <string name="sign_document_signed_file_suffix">sinatua</string>
     <string name="sign_document_saving">Sinatutako dokumentua gordetzen…</string>
     <string name="sign_document_saved_title">Sinatutako dokumentua gorde da</string>
     <string name="sign_document_saved_message">Zure sinadurak dituen dokumentua behar bezala gorde da.</string>

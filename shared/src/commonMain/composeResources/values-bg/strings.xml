@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Намаляване</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">Нулиране на мащаба</string>
+    <string name="sign_document_signed_file_suffix">подписан</string>
     <string name="sign_document_saving">Подписаният документ се запазва…</string>
     <string name="sign_document_saved_title">Подписаният документ е запазен</string>
     <string name="sign_document_saved_message">Документът с вашите подписи е запазен успешно.</string>

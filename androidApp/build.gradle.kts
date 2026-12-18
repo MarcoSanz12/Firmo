@@ -23,9 +23,10 @@ android {
 
     buildTypes {
         release {
+            // R8 full mode over the whole app: code + resource shrinking, obfuscation and
+            // optimization. Custom keep rules live in src/main/keepRules/*.keep.
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }

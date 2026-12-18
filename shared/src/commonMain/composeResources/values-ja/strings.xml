@@ -100,6 +100,7 @@
     <string name="sign_document_zoom_out">縮小</string>
     <string name="sign_document_zoom_level">%1$d%</string>
     <string name="sign_document_zoom_reset">ズームをリセット</string>
+    <string name="sign_document_signed_file_suffix">署名済み</string>
     <string name="sign_document_saving">署名済みの文書を保存しています…</string>
     <string name="sign_document_saved_title">署名済みの文書を保存しました</string>
     <string name="sign_document_saved_message">署名を含む文書を保存しました。</string>

@@ -67,6 +67,7 @@ import com.marcosanz.firmo.resources.sign_document_open_signed
 import com.marcosanz.firmo.resources.sign_document_saved_message
 import com.marcosanz.firmo.resources.sign_document_saved_title
 import com.marcosanz.firmo.resources.sign_document_saving
+import com.marcosanz.firmo.resources.sign_document_signed_file_suffix
 import com.marcosanz.firmo.resources.sign_document_share_signed
 import com.marcosanz.firmo.resources.action_ok
 import com.marcosanz.firmo.resources.file_size_kb
@@ -153,6 +154,8 @@ fun SignDocumentScreenRoot(
     val state by viewModel.state.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     val shareFile = rememberFileShareLauncher()
+    // "signed", "firmado", "signé"… appended to the name of the signed PDF.
+    val signedSuffix = stringResource(Res.string.sign_document_signed_file_suffix)
 
     // Signed bytes waiting for the user to choose where to save them.
     var pendingSave by remember { mutableStateOf<ByteArray?>(null) }
@@ -184,13 +187,15 @@ fun SignDocumentScreenRoot(
             is SignDocumentEvent.SaveFile -> {
                 pendingSave = event.bytes
                 saverLauncher.launch(
-                    suggestedName = event.fileName.removeSuffix(".pdf"),
+                    suggestedName = SignDocumentViewModel.signedFileName(event.documentName, signedSuffix)
+                        .removeSuffix(".pdf"),
                     defaultExtension = "pdf",
                 )
             }
 
             is SignDocumentEvent.ShareFile -> scope.launch {
-                val file = PlatformFile(FileKit.cacheDir, event.fileName)
+                val fileName = SignDocumentViewModel.signedFileName(event.documentName, signedSuffix)
+                val file = PlatformFile(FileKit.cacheDir, fileName)
                 if (writeSignedFile(file, event.bytes, viewModel::onAction)) {
                     shareFile?.invoke(file)
                     viewModel.onAction(SignDocumentAction.OnFileShared)

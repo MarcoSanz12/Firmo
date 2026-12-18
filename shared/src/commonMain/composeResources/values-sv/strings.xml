@@ -103,6 +103,7 @@
     <string name="sign_document_zoom_out">Zooma ut</string>
     <string name="sign_document_zoom_level">%1$d %</string>
     <string name="sign_document_zoom_reset">Återställ zoom</string>
+    <string name="sign_document_signed_file_suffix">signerad</string>
     <string name="sign_document_saving">Sparar signerat dokument…</string>
     <string name="sign_document_saved_title">Signerat dokument sparat</string>
     <string name="sign_document_saved_message">Dokumentet med dina signaturer har sparats.</string>
