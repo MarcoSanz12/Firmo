@@ -29,7 +29,7 @@ It's built with **Compose Multiplatform** and runs on **Android, iOS and Desktop
 
 ## Privacy
 
-Firmo doesn't collect or share any data. See the [privacy policy](https://TU-WEB/en/privacy/).
+Firmo doesn't collect or share any data. See the [privacy policy](https://firmo.marcosanz.workers.dev/en/privacy/).
 
 ## License
 
