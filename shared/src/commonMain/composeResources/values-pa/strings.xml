@@ -129,6 +129,8 @@
     <string name="legal_purpose_title">ਮਕਸਦ ਅਤੇ ਕੰਮ ਕਰਨ ਦਾ ਤਰੀਕਾ</string>
     <string name="legal_purpose_body_1">%1$s ਇੱਕ ਐਪ ਹੈ, ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂ ਵਰਤੋਂਕਾਰ ਖਾਤੇ ਤੋਂ ਬਿਨਾਂ ਸਿੱਧਾ ਆਪਣੇ ਡੀਵਾਈਸ ’ਤੇ PDF ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹ, ਜਾਂਚ ਅਤੇ ਉਨ੍ਹਾਂ ’ਤੇ ਦਸਤਖਤ ਕਰ ਸਕਦੇ ਹੋ।</string>
     <string name="legal_purpose_body_2">ਤੁਸੀਂ ਆਪਣੇ ਦਸਤਖਤ ਬਣਾ ਸਕਦੇ ਹੋ, ਉਨ੍ਹਾਂ ਨੂੰ ਆਪਣੀ ਸਥਾਨਕ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਰੱਖਿਅਤ ਕਰ ਸਕਦੇ ਹੋ, ਮਨਪਸੰਦ ਨੂੰ ਨਿਸ਼ਾਨਬੱਧ ਕਰਕੇ ਤੁਰੰਤ ਲੱਭ ਸਕਦੇ ਹੋ ਅਤੇ ਅੰਤਿਮ PDF ਨੂੰ ਰੱਖਿਅਤ ਜਾਂ ਸਾਂਝਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਦਸਤਾਵੇਜ਼ ਦੇ ਕਿਸੇ ਵੀ ਪੰਨੇ ’ਤੇ ਰੱਖ ਸਕਦੇ ਹੋ।</string>
+    <string name="legal_license_title">ਲਾਇਸੈਂਸ</string>
+    <string name="legal_license_body">Firmo, MIT ਲਾਇਸੈਂਸ ਅਧੀਨ ਜਾਰੀ ਕੀਤਾ ਮੁਫ਼ਤ ਅਤੇ ਓਪਨ-ਸੋਰਸ ਸੌਫਟਵੇਅਰ ਹੈ। ਕੋਈ ਵੀ ਇਸਦੇ ਕੋਡ ਦੀ ਵਰਤੋਂ, ਨਕਲ, ਸੋਧ ਅਤੇ ਵੰਡ ਕਰ ਸਕਦਾ ਹੈ।</string>
     <string name="legal_tech_title">ਤਕਨੀਕੀ ਵੇਰਵੇ</string>
     <string name="legal_tech_version">ਸਥਾਪਤ ਵਰਜਨ</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

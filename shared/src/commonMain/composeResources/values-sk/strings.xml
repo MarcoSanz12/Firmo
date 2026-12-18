@@ -1,4 +1,4 @@
-<!-- Slovak. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Slovak. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -122,7 +122,7 @@
     <string name="legal_about_section">O aplikácii</string>
     <string name="legal_about_summary">Aplikácia na zobrazovanie a podpisovanie dokumentov PDF bez pripojenia na internet. Vaše súbory aj podpisy sa ukladajú iba vo vašom zariadení.</string>
     <string name="legal_notice_section">Právne upozornenie a ochrana súkromia</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo funguje úplne offline a nezhromažďuje ani nezdieľa žiadne osobné údaje.</string>
     <string name="legal_libraries_section">Použité knižnice</string>
     <string name="legal_tabs_description">Sekcie právnych informácií</string>
     <string name="legal_tab_about">O aplikácii</string>
@@ -132,6 +132,8 @@
     <string name="legal_purpose_title">Účel a fungovanie</string>
     <string name="legal_purpose_body_1">%1$s je aplikácia na otváranie, kontrolu a podpisovanie dokumentov PDF priamo vo vašom zariadení, bez pripojenia na internet a bez používateľských účtov.</string>
     <string name="legal_purpose_body_2">Podpisy si môžete nakresliť, uložiť do miestnej knižnice, obľúbené si označiť, aby ste ich hneď našli, a umiestniť ich na ľubovoľnú stranu dokumentu predtým, ako výsledné PDF uložíte alebo zdieľate.</string>
+    <string name="legal_license_title">Licencia</string>
+    <string name="legal_license_body">Firmo je bezplatný softvér s otvoreným zdrojovým kódom vydaný pod licenciou MIT. Ktokoľvek môže jeho kód používať, kopírovať, upravovať a šíriť.</string>
     <string name="legal_tech_title">Technické údaje</string>
     <string name="legal_tech_version">Nainštalovaná verzia</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -140,14 +142,28 @@
     <string name="legal_tech_storage">Úložisko</string>
     <string name="legal_tech_storage_value">Iba v zariadení</string>
     <string name="legal_tech_last_update">Posledná aktualizácia</string>
-    <string name="legal_notice_1_title">1. Ochrana súkromia</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Platnosť podpisu</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Povolenia a miestne súbory</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Kontakt a podpora</string>
-    <string name="legal_notice_contact_body">S otázkami k tomuto právnemu upozorneniu alebo s technickými problémami sa obráťte na vývojára aplikácie.</string>
+    <string name="legal_notice_last_update">Posledná aktualizácia: %1$s</string>
+    <string name="legal_notice_intro">Tieto zásady vysvetľujú, ako aplikácia %1$s („Firmo“, „aplikácia“), za ktorej vývojom stojí Marco Sanz Pérez („my“), narába s informáciami.</string>
+    <string name="legal_notice_1_title">1. Zhrnutie</string>
+    <string name="legal_notice_1_body">Firmo funguje úplne offline. Nezhromažďujeme, neukladáme na servery, nepredávame ani nezdieľame žiadne osobné údaje. Aplikácia nemá používateľské účty, nezobrazuje reklamy, neobsahuje analytické ani sledovacie nástroje a nepripája sa na internet.</string>
+    <string name="legal_notice_2_title">2. Informácie, s ktorými aplikácia pracuje</string>
+    <string name="legal_notice_2_body">Aplikácia spracúva iba nasledujúce informácie, a to vždy vo vašom zariadení:\n\n• Vlastnoručné podpisy: ťahy, ktoré nakreslíte, ich farba, voliteľný názov, či sú obľúbené, a dátumy vytvorenia a posledného použitia. Ukladajú sa do lokálnej databázy v súkromnom úložisku aplikácie.\n• Dokumenty PDF: otvárajú sa iba súbory, ktoré vyberiete pomocou systémového výberu súborov. Firmo dokument číta, aby ho zobrazilo a pridalo doň vaše podpisy, ale neuchováva jeho kópie na žiadnom serveri. Podpísaný súbor PDF sa uloží tam, kam určíte, alebo sa zdieľa s aplikáciou, ktorú zvolíte.\n\nŽiadne z týchto informácií sa neodosielajú nám ani tretím stranám.</string>
+    <string name="legal_notice_3_title">3. Povolenia</string>
+    <string name="legal_notice_3_body">Firmo nevyžaduje žiadne špeciálne povolenia. Konkrétne:\n\n• Nežiada o prístup na internet.\n• Nežiada o všeobecný prístup k úložisku: používa systémový výber súborov, ktorý poskytuje prístup iba k dokumentu, ktorý vyberiete.\n• Nepristupuje k fotoaparátu, mikrofónu, polohe, kontaktom ani k žiadnym iným údajom v zariadení.</string>
+    <string name="legal_notice_4_title">4. Zdieľanie dokumentov</string>
+    <string name="legal_notice_4_body">Ak použijete možnosť zdieľania, podpísaný súbor PDF sa prostredníctvom ponuky zdieľania v Androide odošle do aplikácie, ktorú zvolíte (e-mail, správy, cloudové úložisko atď.). Od tej chvíle sa so súborom zaobchádza podľa danej aplikácie a jej vlastných zásad ochrany súkromia.</string>
+    <string name="legal_notice_5_title">5. Zálohy</string>
+    <string name="legal_notice_5_body">Ak máte v zariadení zapnuté zálohovanie Androidu, systém môže údaje aplikácie (napríklad uložené podpisy) zahrnúť do zálohy vášho účtu Google. Túto zálohu spravuje Google podľa vašich nastavení a svojich zásad ochrany súkromia; my k nej nemáme prístup. Zálohovanie môžete vypnúť v nastaveniach zariadenia.</string>
+    <string name="legal_notice_6_title">6. Uchovávanie a odstraňovanie údajov</string>
+    <string name="legal_notice_6_body">Vaše podpisy zostávajú v zariadení, kým ich v aplikácii neodstránite. Všetky údaje aplikácie Firmo môžete vymazať aj v nastaveniach Androidu (Aplikácie &gt; Firmo &gt; Úložisko &gt; Vymazať údaje) alebo odinštalovaním aplikácie.</string>
+    <string name="legal_notice_7_title">7. Platnosť podpisu</string>
+    <string name="legal_notice_7_body">Firmo pridáva do súboru PDF grafické zobrazenie vášho vlastnoručného podpisu. Nejde o kvalifikovaný ani zdokonalený elektronický podpis a neobsahuje digitálne certifikáty. Overte si, či je tento typ podpisu platný na zamýšľané použitie.</string>
+    <string name="legal_notice_8_title">8. Deti</string>
+    <string name="legal_notice_8_body">Firmo nie je určené deťom mladším ako 13 rokov a nezhromažďuje údaje o žiadnych používateľoch vrátane detí.</string>
+    <string name="legal_notice_9_title">9. Zmeny týchto zásad</string>
+    <string name="legal_notice_9_body">Ak sa zmení spôsob, akým aplikácia narába s informáciami, aktualizujeme tieto zásady aj dátum „Posledná aktualizácia“.</string>
+    <string name="legal_notice_10_title">10. Kontakt</string>
+    <string name="legal_notice_10_body">Ak máte k týmto zásadám otázky, napíšte nám na: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Multiplatformové používateľské rozhranie</string>
     <string name="library_kotlin">Programovací jazyk aplikácie</string>

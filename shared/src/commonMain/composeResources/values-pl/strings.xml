@@ -1,4 +1,4 @@
-<!-- Polish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Polish. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -124,7 +124,7 @@
     <string name="legal_about_section">O aplikacji</string>
     <string name="legal_about_summary">Aplikacja do przeglądania i podpisywania dokumentów PDF bez połączenia z internetem. Zarówno Twoje pliki, jak i podpisy są przechowywane wyłącznie na Twoim urządzeniu.</string>
     <string name="legal_notice_section">Nota prawna i prywatność</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo działa całkowicie offline i nie zbiera ani nie udostępnia żadnych danych osobowych.</string>
     <string name="legal_libraries_section">Wykorzystane biblioteki</string>
     <string name="legal_tabs_description">Sekcje informacji prawnych</string>
     <string name="legal_tab_about">O aplikacji</string>
@@ -134,6 +134,8 @@
     <string name="legal_purpose_title">Cel i działanie</string>
     <string name="legal_purpose_body_1">%1$s to aplikacja do otwierania, przeglądania i podpisywania dokumentów PDF bezpośrednio na urządzeniu, bez połączenia z internetem i bez kont użytkowników.</string>
     <string name="legal_purpose_body_2">Możesz rysować swoje podpisy, zapisywać je w lokalnej bibliotece, oznaczać ulubione, aby szybko je znaleźć, i umieszczać je na dowolnej stronie dokumentu przed zapisaniem lub udostępnieniem gotowego pliku PDF.</string>
+    <string name="legal_license_title">Licencja</string>
+    <string name="legal_license_body">Firmo to darmowe oprogramowanie o otwartym kodzie źródłowym, udostępnione na licencji MIT. Każdy może używać, kopiować, modyfikować i rozpowszechniać jego kod.</string>
     <string name="legal_tech_title">Szczegóły techniczne</string>
     <string name="legal_tech_version">Zainstalowana wersja</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -142,14 +144,28 @@
     <string name="legal_tech_storage">Przechowywanie</string>
     <string name="legal_tech_storage_value">Tylko na urządzeniu</string>
     <string name="legal_tech_last_update">Ostatnia aktualizacja</string>
-    <string name="legal_notice_1_title">1. Prywatność</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Ważność podpisu</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Uprawnienia i pliki lokalne</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Kontakt i pomoc</string>
-    <string name="legal_notice_contact_body">W razie pytań dotyczących tej noty prawnej lub problemów technicznych skontaktuj się z twórcą aplikacji.</string>
+    <string name="legal_notice_last_update">Ostatnia aktualizacja: %1$s</string>
+    <string name="legal_notice_intro">Niniejsza polityka wyjaśnia, w jaki sposób aplikacja %1$s („Firmo”, „aplikacja”), którą rozwija Marco Sanz Pérez („my”), przetwarza informacje.</string>
+    <string name="legal_notice_1_title">1. Podsumowanie</string>
+    <string name="legal_notice_1_body">Firmo działa całkowicie offline. Nie zbieramy, nie przechowujemy na serwerach, nie sprzedajemy ani nie udostępniamy żadnych danych osobowych. Aplikacja nie ma kont użytkowników, nie wyświetla reklam, nie zawiera narzędzi analitycznych ani śledzących i nie łączy się z internetem.</string>
+    <string name="legal_notice_2_title">2. Informacje przetwarzane przez aplikację</string>
+    <string name="legal_notice_2_body">Aplikacja przetwarza wyłącznie poniższe informacje i zawsze na Twoim urządzeniu:\n\n• Podpisy odręczne: rysowane przez Ciebie pociągnięcia, ich kolor, opcjonalna nazwa, informacja, czy są ulubione, oraz daty utworzenia i ostatniego użycia. Są zapisywane w lokalnej bazie danych w prywatnej pamięci aplikacji.\n• Dokumenty PDF: otwierane są tylko pliki wybrane przez Ciebie w systemowym selektorze plików. Firmo odczytuje dokument, aby go wyświetlić i dodać Twoje podpisy, ale nie przechowuje jego kopii na żadnym serwerze. Podpisany plik PDF jest zapisywany tam, gdzie zdecydujesz, lub udostępniany wybranej przez Ciebie aplikacji.\n\nŻadne z tych informacji nie są wysyłane do nas ani do podmiotów trzecich.</string>
+    <string name="legal_notice_3_title">3. Uprawnienia</string>
+    <string name="legal_notice_3_body">Firmo nie prosi o żadne specjalne uprawnienia. W szczególności:\n\n• Nie prosi o dostęp do internetu.\n• Nie prosi o ogólny dostęp do pamięci: korzysta z systemowego selektora plików, który daje dostęp tylko do wybranego przez Ciebie dokumentu.\n• Nie ma dostępu do aparatu, mikrofonu, lokalizacji, kontaktów ani żadnych innych danych na urządzeniu.</string>
+    <string name="legal_notice_4_title">4. Udostępnianie dokumentów</string>
+    <string name="legal_notice_4_body">Jeśli użyjesz opcji udostępniania, podpisany plik PDF zostanie wysłany do wybranej przez Ciebie aplikacji (poczta, komunikator, chmura itp.) za pomocą menu udostępniania Androida. Od tego momentu przetwarzanie pliku zależy od tej aplikacji i jej własnej polityki prywatności.</string>
+    <string name="legal_notice_5_title">5. Kopie zapasowe</string>
+    <string name="legal_notice_5_body">Jeśli na Twoim urządzeniu włączona jest kopia zapasowa Androida, system może uwzględnić dane aplikacji (na przykład zapisane podpisy) w kopii zapasowej Twojego konta Google. Tą kopią zarządza Google zgodnie z Twoimi ustawieniami i swoją polityką prywatności; my nie mamy do niej dostępu. Możesz ją wyłączyć w ustawieniach urządzenia.</string>
+    <string name="legal_notice_6_title">6. Przechowywanie i usuwanie danych</string>
+    <string name="legal_notice_6_body">Twoje podpisy pozostają na urządzeniu, dopóki nie usuniesz ich w aplikacji. Możesz też usunąć wszystkie dane Firmo w ustawieniach Androida (Aplikacje &gt; Firmo &gt; Pamięć &gt; Wyczyść dane) lub odinstalowując aplikację.</string>
+    <string name="legal_notice_7_title">7. Ważność podpisu</string>
+    <string name="legal_notice_7_body">Firmo dodaje do pliku PDF graficzne odwzorowanie Twojego odręcznego podpisu. Nie jest to kwalifikowany ani zaawansowany podpis elektroniczny i nie zawiera certyfikatów cyfrowych. Sprawdź, czy ten rodzaj podpisu jest ważny w zamierzonym przez Ciebie zastosowaniu.</string>
+    <string name="legal_notice_8_title">8. Dzieci</string>
+    <string name="legal_notice_8_body">Firmo nie jest przeznaczona dla dzieci poniżej 13. roku życia i nie zbiera danych żadnych użytkowników, w tym dzieci.</string>
+    <string name="legal_notice_9_title">9. Zmiany w niniejszej polityce</string>
+    <string name="legal_notice_9_body">Jeśli zmieni się sposób, w jaki aplikacja przetwarza informacje, zaktualizujemy niniejszą politykę i datę „Ostatniej aktualizacji”.</string>
+    <string name="legal_notice_10_title">10. Kontakt</string>
+    <string name="legal_notice_10_body">Jeśli masz pytania dotyczące tej polityki, napisz do nas na adres: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Wieloplatformowy interfejs użytkownika</string>
     <string name="library_kotlin">Język programowania aplikacji</string>

@@ -129,6 +129,8 @@
     <string name="legal_purpose_title">هدف و نحوه کار</string>
     <string name="legal_purpose_body_1">%1$s برنامه‌ای برای باز کردن، بررسی و امضای اسناد PDF مستقیماً در دستگاه شماست، بدون نیاز به اتصال اینترنت یا حساب کاربری.</string>
     <string name="legal_purpose_body_2">می‌توانید امضاهای خود را بکشید، آن‌ها را در کتابخانه محلی ذخیره کنید، موارد دلخواه را علامت بزنید تا فوراً پیدایشان کنید و پیش از ذخیره یا هم‌رسانی PDF نهایی، آن‌ها را در هر صفحه‌ای از سند قرار دهید.</string>
+    <string name="legal_license_title">مجوز</string>
+    <string name="legal_license_body">Firmo نرم‌افزاری رایگان و متن‌باز است که تحت مجوز MIT منتشر شده است. هر کسی می‌تواند کد آن را استفاده، کپی، ویرایش و توزیع کند.</string>
     <string name="legal_tech_title">جزئیات فنی</string>
     <string name="legal_tech_version">نسخه نصب‌شده</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

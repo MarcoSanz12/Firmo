@@ -1,4 +1,4 @@
-<!-- Japanese (polite form). Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Japanese (polite form). Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -115,7 +115,7 @@
     <string name="legal_about_section">このアプリについて</string>
     <string name="legal_about_summary">オフラインで PDF 文書を表示して署名できるアプリです。ファイルも署名も、お使いのデバイスにのみ保存されます。</string>
     <string name="legal_notice_section">法的通知とプライバシー</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo は完全にオフラインで動作し、個人データを収集・共有することはありません。</string>
     <string name="legal_libraries_section">使用しているライブラリ</string>
     <string name="legal_tabs_description">法的情報のセクション</string>
     <string name="legal_tab_about">アプリについて</string>
@@ -125,6 +125,8 @@
     <string name="legal_purpose_title">目的と仕組み</string>
     <string name="legal_purpose_body_1">%1$s は、インターネット接続やユーザー アカウントなしで、デバイス上で直接 PDF 文書を開いて確認し、署名できるアプリです。</string>
     <string name="legal_purpose_body_2">署名を手書きしてローカルのライブラリに保存し、お気に入りに登録してすぐに見つけられるようにできます。最終的な PDF を保存または共有する前に、文書の任意のページに署名を配置できます。</string>
+    <string name="legal_license_title">ライセンス</string>
+    <string name="legal_license_body">Firmo は MIT ライセンスで公開されている無料のオープンソースソフトウェアです。誰でもコードを使用、複製、改変、配布できます。</string>
     <string name="legal_tech_title">技術情報</string>
     <string name="legal_tech_version">インストール済みのバージョン</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -133,14 +135,28 @@
     <string name="legal_tech_storage">保存先</string>
     <string name="legal_tech_storage_value">デバイス内のみ</string>
     <string name="legal_tech_last_update">最終更新</string>
-    <string name="legal_notice_1_title">1. プライバシー</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. 署名の有効性</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. 権限とローカル ファイル</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. お問い合わせとサポート</string>
-    <string name="legal_notice_contact_body">この法的通知に関するご質問や技術的な問題については、アプリの開発者にお問い合わせください。</string>
+    <string name="legal_notice_last_update">最終更新日: %1$s</string>
+    <string name="legal_notice_intro">このポリシーでは、Marco Sanz Pérez（以下「当方」）が開発したアプリ「%1$s」（以下「Firmo」または「本アプリ」）が情報をどのように取り扱うかについて説明します。</string>
+    <string name="legal_notice_1_title">1. 概要</string>
+    <string name="legal_notice_1_body">Firmo は完全にオフラインで動作します。当方が個人データを収集、サーバーに保存、販売、共有することは一切ありません。本アプリにはユーザー アカウントや広告はなく、分析ツールやトラッキング ツールも含まれておらず、インターネットに接続することもありません。</string>
+    <string name="legal_notice_2_title">2. 本アプリが取り扱う情報</string>
+    <string name="legal_notice_2_body">本アプリが取り扱うのは次の情報のみで、常にお使いのデバイス内で処理されます。\n\n• 手書きの署名: 描いたストローク、その色、任意の名前、お気に入りかどうか、作成日と最終使用日。これらは本アプリの非公開ストレージ内のローカル データベースに保存されます。\n• PDF ドキュメント: システムのファイル選択ツールで選択したファイルのみが開かれます。Firmo はドキュメントを表示して署名を追加するために読み込みますが、どのサーバーにもコピーを保持しません。署名済みの PDF は、指定した場所に保存されるか、選択したアプリと共有されます。\n\nこれらの情報が当方や第三者に送信されることはありません。</string>
+    <string name="legal_notice_3_title">3. 権限</string>
+    <string name="legal_notice_3_body">Firmo は特別な権限をリクエストしません。具体的には次のとおりです。\n\n• インターネットへのアクセスをリクエストしません。\n• ストレージ全体へのアクセスをリクエストしません。システムのファイル選択ツールを使用するため、アクセスできるのは選択したドキュメントのみです。\n• カメラ、マイク、位置情報、連絡先、その他のデバイス上のデータにはアクセスしません。</string>
+    <string name="legal_notice_4_title">4. ドキュメントの共有</string>
+    <string name="legal_notice_4_body">共有オプションを使用すると、署名済みの PDF は Android の共有メニューを通じて、選択したアプリ（メール、メッセージ、クラウド ストレージなど）に送信されます。それ以降のファイルの取り扱いは、そのアプリとそのアプリのプライバシー ポリシーに従います。</string>
+    <string name="legal_notice_5_title">5. バックアップ</string>
+    <string name="legal_notice_5_body">デバイスで Android のバックアップが有効になっている場合、システムによって本アプリのデータ（保存した署名など）が Google アカウントのバックアップに含まれることがあります。このバックアップは、お客様の設定と Google のプライバシー ポリシーに従って Google が管理しており、当方がアクセスすることはできません。バックアップはデバイスの設定で無効にできます。</string>
+    <string name="legal_notice_6_title">6. データの保持と削除</string>
+    <string name="legal_notice_6_body">署名は、アプリから削除するまでデバイスに保存されます。Android の設定（アプリ &gt; Firmo &gt; ストレージ &gt; データを削除）から Firmo のすべてのデータを消去するか、アプリをアンインストールして削除することもできます。</string>
+    <string name="legal_notice_7_title">7. 署名の有効性</string>
+    <string name="legal_notice_7_body">Firmo は、手書きの署名を画像として PDF に追加します。これは適格電子署名や高度電子署名ではなく、デジタル証明書も含まれません。この種類の署名がご利用の目的に対して有効かどうかをご確認ください。</string>
+    <string name="legal_notice_8_title">8. お子様について</string>
+    <string name="legal_notice_8_body">Firmo は 13 歳未満のお子様を対象としておらず、お子様を含むいかなるユーザーのデータも収集しません。</string>
+    <string name="legal_notice_9_title">9. 本ポリシーの変更</string>
+    <string name="legal_notice_9_body">本アプリによる情報の取り扱い方法が変更された場合は、本ポリシーと「最終更新日」を更新します。</string>
+    <string name="legal_notice_10_title">10. お問い合わせ</string>
+    <string name="legal_notice_10_body">本ポリシーに関するご質問は、次のアドレスまでご連絡ください: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">クロスプラットフォームのユーザー インターフェース</string>
     <string name="library_kotlin">アプリのプログラミング言語</string>

@@ -141,6 +141,8 @@
     <string name="legal_purpose_title">الغرض وطريقة العمل</string>
     <string name="legal_purpose_body_1">%1$s تطبيق لفتح مستندات PDF ومراجعتها وتوقيعها مباشرةً من جهازك، دون اتصال بالإنترنت ودون حسابات مستخدمين.</string>
     <string name="legal_purpose_body_2">يمكنك رسم توقيعاتك وحفظها في مكتبتك المحلية وتمييز المفضلة منها للعثور عليها فورًا، ثم وضعها على أي صفحة من المستند قبل حفظ ملف PDF النهائي أو مشاركته.</string>
+    <string name="legal_license_title">الترخيص</string>
+    <string name="legal_license_body">Firmo برنامج مجاني ومفتوح المصدر صادر بموجب ترخيص MIT. يمكن لأي شخص استخدام شيفرته ونسخها وتعديلها وتوزيعها.</string>
     <string name="legal_tech_title">التفاصيل التقنية</string>
     <string name="legal_tech_version">الإصدار المثبّت</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

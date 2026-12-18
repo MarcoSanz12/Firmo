@@ -125,6 +125,8 @@
     <string name="legal_purpose_title">วัตถุประสงค์และวิธีการทำงาน</string>
     <string name="legal_purpose_body_1">%1$s เป็นแอปสำหรับเปิด ตรวจทาน และลงนามเอกสาร PDF ได้โดยตรงจากอุปกรณ์ของคุณ โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตหรือใช้บัญชีผู้ใช้</string>
     <string name="legal_purpose_body_2">คุณสามารถวาดลายเซ็น บันทึกไว้ในคลังในเครื่อง ทำเครื่องหมายรายการโปรดเพื่อให้หาเจอได้ทันที และวางลายเซ็นบนหน้าใดก็ได้ของเอกสาร ก่อนบันทึกหรือแชร์ PDF ฉบับสุดท้าย</string>
+    <string name="legal_license_title">สัญญาอนุญาต</string>
+    <string name="legal_license_body">Firmo เป็นซอฟต์แวร์โอเพนซอร์สที่ใช้งานได้ฟรี เผยแพร่ภายใต้สัญญาอนุญาต MIT ทุกคนสามารถใช้ คัดลอก แก้ไข และแจกจ่ายโค้ดได้</string>
     <string name="legal_tech_title">รายละเอียดทางเทคนิค</string>
     <string name="legal_tech_version">เวอร์ชันที่ติดตั้ง</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

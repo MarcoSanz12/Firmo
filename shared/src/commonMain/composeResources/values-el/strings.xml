@@ -1,4 +1,4 @@
-<!-- Greek. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text.
+<!-- Greek. Same keys as values/strings.xml.
      Greek questions end with ";" (the Greek question mark). -->
 <resources>
     <string name="app_name">Firmo</string>
@@ -119,7 +119,7 @@
     <string name="legal_about_section">Σχετικά με την εφαρμογή</string>
     <string name="legal_about_summary">Εφαρμογή για προβολή και υπογραφή εγγράφων PDF χωρίς σύνδεση. Τόσο τα αρχεία όσο και οι υπογραφές σας αποθηκεύονται μόνο στη συσκευή σας.</string>
     <string name="legal_notice_section">Νομική σημείωση και απόρρητο</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Το Firmo λειτουργεί εντελώς εκτός σύνδεσης και δεν συλλέγει ούτε κοινοποιεί προσωπικά δεδομένα.</string>
     <string name="legal_libraries_section">Βιβλιοθήκες που χρησιμοποιούνται</string>
     <string name="legal_tabs_description">Ενότητες νομικών πληροφοριών</string>
     <string name="legal_tab_about">Σχετικά</string>
@@ -129,6 +129,8 @@
     <string name="legal_purpose_title">Σκοπός και λειτουργία</string>
     <string name="legal_purpose_body_1">Το %1$s είναι μια εφαρμογή για άνοιγμα, έλεγχο και υπογραφή εγγράφων PDF απευθείας από τη συσκευή σας, χωρίς σύνδεση στο διαδίκτυο και χωρίς λογαριασμούς χρηστών.</string>
     <string name="legal_purpose_body_2">Μπορείτε να σχεδιάσετε τις υπογραφές σας, να τις αποθηκεύσετε στην τοπική σας βιβλιοθήκη, να επισημάνετε τις αγαπημένες σας για να τις βρίσκετε αμέσως και να τις τοποθετήσετε σε οποιαδήποτε σελίδα του εγγράφου πριν αποθηκεύσετε ή κοινοποιήσετε το τελικό PDF.</string>
+    <string name="legal_license_title">Άδεια χρήσης</string>
+    <string name="legal_license_body">Το Firmo είναι δωρεάν λογισμικό ανοιχτού κώδικα που διατίθεται με την άδεια MIT. Οποιοσδήποτε μπορεί να χρησιμοποιεί, να αντιγράφει, να τροποποιεί και να διανέμει τον κώδικά του.</string>
     <string name="legal_tech_title">Τεχνικές λεπτομέρειες</string>
     <string name="legal_tech_version">Εγκατεστημένη έκδοση</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -137,14 +139,28 @@
     <string name="legal_tech_storage">Αποθήκευση</string>
     <string name="legal_tech_storage_value">Μόνο στη συσκευή</string>
     <string name="legal_tech_last_update">Τελευταία ενημέρωση</string>
-    <string name="legal_notice_1_title">1. Απόρρητο</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Εγκυρότητα της υπογραφής</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Άδειες και τοπικά αρχεία</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Επικοινωνία και υποστήριξη</string>
-    <string name="legal_notice_contact_body">Για ερωτήσεις σχετικά με αυτή τη νομική σημείωση ή για τεχνικά προβλήματα, επικοινωνήστε με τον προγραμματιστή της εφαρμογής.</string>
+    <string name="legal_notice_last_update">Τελευταία ενημέρωση: %1$s</string>
+    <string name="legal_notice_intro">Η παρούσα πολιτική εξηγεί πώς χειρίζεται τις πληροφορίες η εφαρμογή %1$s («Firmo», «η εφαρμογή»). Ανάπτυξη: Marco Sanz Pérez («εμείς»).</string>
+    <string name="legal_notice_1_title">1. Σύνοψη</string>
+    <string name="legal_notice_1_body">Το Firmo λειτουργεί εντελώς εκτός σύνδεσης. Δεν συλλέγουμε, δεν αποθηκεύουμε σε διακομιστές, δεν πουλάμε και δεν κοινοποιούμε προσωπικά δεδομένα. Η εφαρμογή δεν έχει λογαριασμούς χρηστών, δεν εμφανίζει διαφημίσεις, δεν περιλαμβάνει εργαλεία ανάλυσης ή παρακολούθησης και δεν συνδέεται στο διαδίκτυο.</string>
+    <string name="legal_notice_2_title">2. Πληροφορίες που χειρίζεται η εφαρμογή</string>
+    <string name="legal_notice_2_body">Η εφαρμογή επεξεργάζεται μόνο τις παρακάτω πληροφορίες και πάντα μέσα στη συσκευή σας:\n\n• Χειρόγραφες υπογραφές: οι γραμμές που σχεδιάζετε, το χρώμα τους, το προαιρετικό όνομά τους, αν είναι αγαπημένες και οι ημερομηνίες δημιουργίας και τελευταίας χρήσης. Αποθηκεύονται σε τοπική βάση δεδομένων στον ιδιωτικό χώρο αποθήκευσης της εφαρμογής.\n• Έγγραφα PDF: ανοίγουν μόνο τα αρχεία που επιλέγετε με τον επιλογέα αρχείων του συστήματος. Το Firmo διαβάζει το έγγραφο για να το εμφανίσει και να προσθέσει τις υπογραφές σας, αλλά δεν διατηρεί αντίγραφα σε κανέναν διακομιστή. Το υπογεγραμμένο PDF αποθηκεύεται όπου εσείς αποφασίσετε ή κοινοποιείται στην εφαρμογή που θα επιλέξετε.\n\nΚαμία από αυτές τις πληροφορίες δεν αποστέλλεται σε εμάς ή σε τρίτους.</string>
+    <string name="legal_notice_3_title">3. Άδειες</string>
+    <string name="legal_notice_3_body">Το Firmo δεν ζητά ειδικές άδειες. Συγκεκριμένα:\n\n• Δεν ζητά πρόσβαση στο διαδίκτυο.\n• Δεν ζητά γενική πρόσβαση στον αποθηκευτικό χώρο: χρησιμοποιεί τον επιλογέα αρχείων του συστήματος, ο οποίος δίνει πρόσβαση μόνο στο έγγραφο που επιλέγετε.\n• Δεν έχει πρόσβαση στην κάμερα, το μικρόφωνο, την τοποθεσία, τις επαφές ή άλλα δεδομένα της συσκευής.</string>
+    <string name="legal_notice_4_title">4. Κοινοποίηση εγγράφων</string>
+    <string name="legal_notice_4_body">Αν χρησιμοποιήσετε την επιλογή κοινοποίησης, το υπογεγραμμένο PDF αποστέλλεται στην εφαρμογή που επιλέγετε (email, μηνύματα, αποθήκευση στο cloud κ.λπ.) μέσω του μενού κοινοποίησης του Android. Από εκεί και πέρα, ο χειρισμός του αρχείου εξαρτάται από την εφαρμογή αυτή και τη δική της πολιτική απορρήτου.</string>
+    <string name="legal_notice_5_title">5. Αντίγραφα ασφαλείας</string>
+    <string name="legal_notice_5_body">Αν έχετε ενεργοποιήσει τη δημιουργία αντιγράφων ασφαλείας του Android στη συσκευή σας, το σύστημα μπορεί να συμπεριλάβει τα δεδομένα της εφαρμογής (για παράδειγμα, τις αποθηκευμένες υπογραφές σας) στο αντίγραφο ασφαλείας του Λογαριασμού σας Google. Τη διαχείριση αυτού του αντιγράφου την έχει η Google, σύμφωνα με τις ρυθμίσεις σας και την πολιτική απορρήτου της· εμείς δεν έχουμε πρόσβαση σε αυτό. Μπορείτε να το απενεργοποιήσετε από τις ρυθμίσεις της συσκευής σας.</string>
+    <string name="legal_notice_6_title">6. Διατήρηση και διαγραφή δεδομένων</string>
+    <string name="legal_notice_6_body">Οι υπογραφές σας παραμένουν στη συσκευή μέχρι να τις διαγράψετε από την εφαρμογή. Μπορείτε επίσης να διαγράψετε όλα τα δεδομένα του Firmo από τις ρυθμίσεις του Android (Εφαρμογές &gt; Firmo &gt; Αποθηκευτικός χώρος &gt; Διαγραφή δεδομένων) ή απεγκαθιστώντας την εφαρμογή.</string>
+    <string name="legal_notice_7_title">7. Εγκυρότητα της υπογραφής</string>
+    <string name="legal_notice_7_body">Το Firmo προσθέτει στο PDF τη γραφική αναπαράσταση της χειρόγραφης υπογραφής σας. Δεν πρόκειται για εγκεκριμένη ή προηγμένη ηλεκτρονική υπογραφή και δεν περιλαμβάνει ψηφιακά πιστοποιητικά. Ελέγξτε αν αυτός ο τύπος υπογραφής είναι έγκυρος για τη χρήση που θέλετε.</string>
+    <string name="legal_notice_8_title">8. Ανήλικοι</string>
+    <string name="legal_notice_8_body">Το Firmo δεν απευθύνεται σε παιδιά κάτω των 13 ετών και δεν συλλέγει δεδομένα από κανέναν χρήστη, συμπεριλαμβανομένων των ανηλίκων.</string>
+    <string name="legal_notice_9_title">9. Αλλαγές στην πολιτική</string>
+    <string name="legal_notice_9_body">Αν αλλάξει ο τρόπος με τον οποίο η εφαρμογή χειρίζεται τις πληροφορίες, θα ενημερώσουμε την παρούσα πολιτική και την ημερομηνία «Τελευταία ενημέρωση».</string>
+    <string name="legal_notice_10_title">10. Επικοινωνία</string>
+    <string name="legal_notice_10_body">Αν έχετε ερωτήσεις σχετικά με την παρούσα πολιτική, γράψτε μας στη διεύθυνση: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Διεπαφή χρήστη για πολλές πλατφόρμες</string>
     <string name="library_kotlin">Η γλώσσα προγραμματισμού της εφαρμογής</string>

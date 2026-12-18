@@ -1,4 +1,4 @@
-<!-- Finnish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Finnish. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -118,7 +118,7 @@
     <string name="legal_about_section">Tietoja sovelluksesta</string>
     <string name="legal_about_summary">Sovellus PDF-asiakirjojen katseluun ja allekirjoittamiseen ilman verkkoyhteyttä. Tiedostosi ja allekirjoituksesi tallennetaan vain laitteellesi.</string>
     <string name="legal_notice_section">Oikeudellinen huomautus ja tietosuoja</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo toimii täysin ilman verkkoyhteyttä eikä kerää tai jaa mitään henkilötietoja.</string>
     <string name="legal_libraries_section">Käytetyt kirjastot</string>
     <string name="legal_tabs_description">Oikeudellisten tietojen osiot</string>
     <string name="legal_tab_about">Tietoja</string>
@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">Tarkoitus ja toiminta</string>
     <string name="legal_purpose_body_1">%1$s on sovellus, jolla avaat, tarkistat ja allekirjoitat PDF-asiakirjoja suoraan laitteellasi ilman internetyhteyttä tai käyttäjätilejä.</string>
     <string name="legal_purpose_body_2">Voit piirtää allekirjoituksesi, tallentaa ne paikalliseen kirjastoosi, merkitä suosikit löytääksesi ne heti ja sijoittaa ne asiakirjan mille tahansa sivulle ennen kuin tallennat tai jaat valmiin PDF-tiedoston.</string>
+    <string name="legal_license_title">Lisenssi</string>
+    <string name="legal_license_body">Firmo on ilmainen avoimen lähdekoodin ohjelmisto, joka on julkaistu MIT-lisenssillä. Kuka tahansa saa käyttää, kopioida, muokata ja levittää sen koodia.</string>
     <string name="legal_tech_title">Tekniset tiedot</string>
     <string name="legal_tech_version">Asennettu versio</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -136,14 +138,28 @@
     <string name="legal_tech_storage">Tallennus</string>
     <string name="legal_tech_storage_value">Vain laitteella</string>
     <string name="legal_tech_last_update">Viimeisin päivitys</string>
-    <string name="legal_notice_1_title">1. Tietosuoja</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Allekirjoituksen pätevyys</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Käyttöoikeudet ja paikalliset tiedostot</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Yhteystiedot ja tuki</string>
-    <string name="legal_notice_contact_body">Jos sinulla on kysyttävää tästä oikeudellisesta huomautuksesta tai teknisiä ongelmia, ota yhteyttä sovelluksen kehittäjään.</string>
+    <string name="legal_notice_last_update">Päivitetty viimeksi: %1$s</string>
+    <string name="legal_notice_intro">Tämä käytäntö kertoo, miten Marco Sanz Pérezin (”me”) kehittämä sovellus %1$s (”Firmo”, ”sovellus”) käsittelee tietoja.</string>
+    <string name="legal_notice_1_title">1. Yhteenveto</string>
+    <string name="legal_notice_1_body">Firmo toimii täysin ilman verkkoyhteyttä. Emme kerää, tallenna palvelimille, myy tai jaa mitään henkilötietoja. Sovelluksessa ei ole käyttäjätilejä, mainoksia eikä analytiikka- tai seurantatyökaluja, eikä se muodosta yhteyttä internetiin.</string>
+    <string name="legal_notice_2_title">2. Sovelluksen käsittelemät tiedot</string>
+    <string name="legal_notice_2_body">Sovellus käsittelee vain seuraavia tietoja, ja aina laitteellasi:\n\n• Käsin piirretyt allekirjoitukset: piirtämäsi vedot, niiden väri, valinnainen nimi, onko allekirjoitus suosikki sekä luonti- ja viimeisimmän käytön päivämäärät. Ne tallennetaan paikalliseen tietokantaan sovelluksen yksityiseen tallennustilaan.\n• PDF-dokumentit: vain järjestelmän tiedostovalitsimella valitsemasi tiedostot avataan. Firmo lukee dokumentin näyttääkseen sen ja lisätäkseen allekirjoituksesi, mutta ei säilytä kopioita millään palvelimella. Allekirjoitettu PDF tallennetaan valitsemaasi paikkaan tai jaetaan valitsemaasi sovellukseen.\n\nMitään näistä tiedoista ei lähetetä meille eikä kolmansille osapuolille.</string>
+    <string name="legal_notice_3_title">3. Käyttöoikeudet</string>
+    <string name="legal_notice_3_body">Firmo ei pyydä erityisiä käyttöoikeuksia. Tarkemmin sanottuna se:\n\n• ei pyydä pääsyä internetiin\n• ei pyydä yleistä pääsyä tallennustilaan: se käyttää järjestelmän tiedostovalitsinta, joka antaa pääsyn vain valitsemaasi dokumenttiin\n• ei käytä kameraa, mikrofonia, sijaintia, yhteystietoja eikä muita laitteen tietoja.</string>
+    <string name="legal_notice_4_title">4. Dokumenttien jakaminen</string>
+    <string name="legal_notice_4_body">Jos käytät jakamistoimintoa, allekirjoitettu PDF lähetetään Androidin jakovalikon kautta valitsemaasi sovellukseen (sähköposti, viestisovellus, pilvitallennus jne.). Siitä eteenpäin tiedoston käsittely riippuu kyseisestä sovelluksesta ja sen omasta tietosuojakäytännöstä.</string>
+    <string name="legal_notice_5_title">5. Varmuuskopiot</string>
+    <string name="legal_notice_5_body">Jos Androidin varmuuskopiointi on käytössä laitteellasi, järjestelmä voi sisällyttää sovelluksen tiedot (esimerkiksi tallennetut allekirjoituksesi) Google-tilisi varmuuskopioon. Google hallinnoi tätä varmuuskopiota asetustesi ja oman tietosuojakäytäntönsä mukaisesti; meillä ei ole pääsyä siihen. Voit poistaa sen käytöstä laitteen asetuksista.</string>
+    <string name="legal_notice_6_title">6. Tietojen säilytys ja poistaminen</string>
+    <string name="legal_notice_6_body">Allekirjoituksesi säilyvät laitteella, kunnes poistat ne sovelluksessa. Voit myös poistaa kaikki Firmon tiedot Androidin asetuksista (Sovellukset &gt; Firmo &gt; Tallennustila &gt; Tyhjennä tallennustila) tai poistamalla sovelluksen.</string>
+    <string name="legal_notice_7_title">7. Allekirjoituksen pätevyys</string>
+    <string name="legal_notice_7_body">Firmo lisää PDF-tiedostoon graafisen esityksen käsin piirretystä allekirjoituksestasi. Se ei ole hyväksytty eikä kehittynyt sähköinen allekirjoitus, eikä se sisällä digitaalisia varmenteita. Tarkista, onko tällainen allekirjoitus pätevä aiottuun käyttötarkoitukseesi.</string>
+    <string name="legal_notice_8_title">8. Alaikäiset</string>
+    <string name="legal_notice_8_body">Firmoa ei ole tarkoitettu alle 13-vuotiaille, eikä se kerää tietoja yhdeltäkään käyttäjältä, alaikäiset mukaan lukien.</string>
+    <string name="legal_notice_9_title">9. Muutokset tähän käytäntöön</string>
+    <string name="legal_notice_9_body">Jos tapa, jolla sovellus käsittelee tietoja, muuttuu, päivitämme tämän käytännön ja sen ”Päivitetty viimeksi” -päivämäärän.</string>
+    <string name="legal_notice_10_title">10. Yhteystiedot</string>
+    <string name="legal_notice_10_body">Jos sinulla on kysyttävää tästä käytännöstä, kirjoita meille osoitteeseen: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Monialustainen käyttöliittymä</string>
     <string name="library_kotlin">Sovelluksen ohjelmointikieli</string>

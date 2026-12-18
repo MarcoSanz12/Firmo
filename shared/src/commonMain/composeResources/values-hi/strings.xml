@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">मकसद और काम करने का तरीका</string>
     <string name="legal_purpose_body_1">%1$s एक ऐप है, जिससे आप इंटरनेट कनेक्शन या उपयोगकर्ता खाते के बिना, सीधे अपने डिवाइस पर PDF दस्तावेज़ खोल सकते हैं, उनकी समीक्षा कर सकते हैं और उन पर हस्ताक्षर कर सकते हैं।</string>
     <string name="legal_purpose_body_2">आप अपने हस्ताक्षर बना सकते हैं, उन्हें अपनी लोकल लाइब्रेरी में सेव कर सकते हैं, पसंदीदा पर निशान लगाकर उन्हें तुरंत ढूंढ सकते हैं और फ़ाइनल PDF को सेव या शेयर करने से पहले उन्हें दस्तावेज़ के किसी भी पेज पर रख सकते हैं।</string>
+    <string name="legal_license_title">लाइसेंस</string>
+    <string name="legal_license_body">Firmo, MIT लाइसेंस के तहत जारी किया गया मुफ़्त और ओपन-सोर्स सॉफ़्टवेयर है। कोई भी इसके कोड का उपयोग, कॉपी, बदलाव और वितरण कर सकता है।</string>
     <string name="legal_tech_title">तकनीकी जानकारी</string>
     <string name="legal_tech_version">इंस्टॉल किया गया वर्शन</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

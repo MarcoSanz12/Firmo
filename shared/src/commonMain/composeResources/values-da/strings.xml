@@ -1,4 +1,4 @@
-<!-- Danish. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Danish. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -118,7 +118,7 @@
     <string name="legal_about_section">Om appen</string>
     <string name="legal_about_summary">App til at se og underskrive PDF-dokumenter uden internet. Både dine filer og dine underskrifter gemmes kun på din enhed.</string>
     <string name="legal_notice_section">Juridisk meddelelse og privatliv</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo fungerer helt offline og indsamler eller deler ingen personoplysninger.</string>
     <string name="legal_libraries_section">Anvendte biblioteker</string>
     <string name="legal_tabs_description">Afsnit med juridiske oplysninger</string>
     <string name="legal_tab_about">Om appen</string>
@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">Formål og funktion</string>
     <string name="legal_purpose_body_1">%1$s er en app til at åbne, gennemse og underskrive PDF-dokumenter direkte på din enhed, uden internetforbindelse eller brugerkonti.</string>
     <string name="legal_purpose_body_2">Du kan tegne dine underskrifter, gemme dem i dit lokale bibliotek, markere favoritter, så du finder dem med det samme, og placere dem på en hvilken som helst side i dokumentet, før du gemmer eller deler den endelige PDF.</string>
+    <string name="legal_license_title">Licens</string>
+    <string name="legal_license_body">Firmo er gratis open source-software udgivet under MIT-licensen. Alle må bruge, kopiere, ændre og distribuere koden.</string>
     <string name="legal_tech_title">Tekniske oplysninger</string>
     <string name="legal_tech_version">Installeret version</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -136,14 +138,28 @@
     <string name="legal_tech_storage">Lagring</string>
     <string name="legal_tech_storage_value">Kun på enheden</string>
     <string name="legal_tech_last_update">Senest opdateret</string>
-    <string name="legal_notice_1_title">1. Privatliv</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Underskriftens gyldighed</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Tilladelser og lokale filer</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Kontakt og support</string>
-    <string name="legal_notice_contact_body">Kontakt appens udvikler, hvis du har spørgsmål til denne juridiske meddelelse eller tekniske problemer.</string>
+    <string name="legal_notice_last_update">Senest opdateret: %1$s</string>
+    <string name="legal_notice_intro">Denne politik forklarer, hvordan appen %1$s (»Firmo«, »appen«), udviklet af Marco Sanz Pérez (»vi«), behandler oplysninger.</string>
+    <string name="legal_notice_1_title">1. Resumé</string>
+    <string name="legal_notice_1_body">Firmo fungerer helt offline. Vi indsamler ikke personoplysninger, gemmer dem ikke på servere, sælger dem ikke og deler dem ikke. Appen har ingen brugerkonti, viser ingen annoncer, indeholder ingen analyse- eller sporingsværktøjer og opretter ikke forbindelse til internettet.</string>
+    <string name="legal_notice_2_title">2. Oplysninger, som appen behandler</string>
+    <string name="legal_notice_2_body">Appen behandler kun følgende oplysninger, og altid på din enhed:\n\n• Håndskrevne underskrifter: de streger, du tegner, deres farve, deres valgfrie navn, om de er favoritter, og datoerne for oprettelse og seneste brug. De gemmes i en lokal database i appens private lager.\n• PDF-dokumenter: Kun de filer, du vælger med systemets filvælger, åbnes. Firmo læser dokumentet for at vise det og tilføje dine underskrifter, men gemmer ingen kopier på nogen server. Den underskrevne PDF gemmes, hvor du vælger, eller deles med den app, du vælger.\n\nIngen af disse oplysninger sendes til os eller til tredjeparter.</string>
+    <string name="legal_notice_3_title">3. Tilladelser</string>
+    <string name="legal_notice_3_body">Firmo beder ikke om særlige tilladelser. Konkret:\n\n• Appen beder ikke om internetadgang.\n• Appen beder ikke om generel adgang til lageret: Den bruger systemets filvælger, som kun giver adgang til det dokument, du vælger.\n• Appen har ikke adgang til kamera, mikrofon, placering, kontakter eller andre data på enheden.</string>
+    <string name="legal_notice_4_title">4. Deling af dokumenter</string>
+    <string name="legal_notice_4_body">Hvis du bruger delingsmuligheden, sendes den underskrevne PDF til den app, du vælger (e-mail, beskeder, cloudlager osv.), via Androids delingsmenu. Derefter afhænger behandlingen af filen af den pågældende app og dens egen privatlivspolitik.</string>
+    <string name="legal_notice_5_title">5. Sikkerhedskopier</string>
+    <string name="legal_notice_5_body">Hvis Android-sikkerhedskopiering er slået til på din enhed, kan systemet inkludere appens data (f.eks. dine gemte underskrifter) i sikkerhedskopien af din Google-konto. Denne sikkerhedskopi administreres af Google i henhold til dine indstillinger og Googles privatlivspolitik; vi har ikke adgang til den. Du kan slå den fra i enhedens indstillinger.</string>
+    <string name="legal_notice_6_title">6. Opbevaring og sletning af data</string>
+    <string name="legal_notice_6_body">Dine underskrifter forbliver på enheden, indtil du sletter dem i appen. Du kan også slette alle Firmos data i Android-indstillingerne (Apps &gt; Firmo &gt; Lagerplads &gt; Ryd data) eller ved at afinstallere appen.</string>
+    <string name="legal_notice_7_title">7. Underskriftens gyldighed</string>
+    <string name="legal_notice_7_body">Firmo tilføjer den grafiske gengivelse af din håndskrevne underskrift til PDF’en. Det er ikke en kvalificeret eller avanceret elektronisk signatur, og den indeholder ingen digitale certifikater. Kontrollér, om denne type underskrift er gyldig til det formål, du vil bruge den til.</string>
+    <string name="legal_notice_8_title">8. Børn</string>
+    <string name="legal_notice_8_body">Firmo er ikke rettet mod børn under 13 år og indsamler ikke data fra nogen brugere, heller ikke børn.</string>
+    <string name="legal_notice_9_title">9. Ændringer af denne politik</string>
+    <string name="legal_notice_9_body">Hvis den måde, appen behandler oplysninger på, ændres, opdaterer vi denne politik og datoen for »Senest opdateret«.</string>
+    <string name="legal_notice_10_title">10. Kontakt</string>
+    <string name="legal_notice_10_body">Hvis du har spørgsmål til denne politik, kan du skrive til os på: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Brugerflade på tværs af platforme</string>
     <string name="library_kotlin">Appens programmeringssprog</string>

@@ -1,4 +1,4 @@
-<!-- Slovenian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Slovenian. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -124,7 +124,7 @@
     <string name="legal_about_section">O aplikaciji</string>
     <string name="legal_about_summary">Aplikacija za ogled in podpisovanje dokumentov PDF brez povezave. Vaše datoteke in podpisi so shranjeni samo v vaši napravi.</string>
     <string name="legal_notice_section">Pravno obvestilo in zasebnost</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo deluje popolnoma brez povezave in ne zbira ali deli nobenih osebnih podatkov.</string>
     <string name="legal_libraries_section">Uporabljene knjižnice</string>
     <string name="legal_tabs_description">Razdelki pravnih informacij</string>
     <string name="legal_tab_about">O aplikaciji</string>
@@ -134,6 +134,8 @@
     <string name="legal_purpose_title">Namen in delovanje</string>
     <string name="legal_purpose_body_1">%1$s je aplikacija za odpiranje, pregledovanje in podpisovanje dokumentov PDF neposredno v vaši napravi, brez internetne povezave in uporabniških računov.</string>
     <string name="legal_purpose_body_2">Podpise lahko narišete, jih shranite v lokalno knjižnico, priljubljene označite, da jih takoj najdete, in jih postavite na katero koli stran dokumenta, preden shranite ali delite končni PDF.</string>
+    <string name="legal_license_title">Licenca</string>
+    <string name="legal_license_body">Firmo je brezplačna odprtokodna programska oprema, izdana pod licenco MIT. Kdorkoli lahko njeno kodo uporablja, kopira, spreminja in distribuira.</string>
     <string name="legal_tech_title">Tehnične podrobnosti</string>
     <string name="legal_tech_version">Nameščena različica</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -142,14 +144,28 @@
     <string name="legal_tech_storage">Shramba</string>
     <string name="legal_tech_storage_value">Samo v napravi</string>
     <string name="legal_tech_last_update">Zadnja posodobitev</string>
-    <string name="legal_notice_1_title">1. Zasebnost</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Veljavnost podpisa</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Dovoljenja in lokalne datoteke</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Stik in podpora</string>
-    <string name="legal_notice_contact_body">Za vprašanja o tem pravnem obvestilu ali tehnične težave se obrnite na razvijalca aplikacije.</string>
+    <string name="legal_notice_last_update">Zadnja posodobitev: %1$s</string>
+    <string name="legal_notice_intro">Ta pravilnik pojasnjuje, kako aplikacija %1$s (»Firmo«, »aplikacija«), ki jo razvija Marco Sanz Pérez (»mi«), ravna z informacijami.</string>
+    <string name="legal_notice_1_title">1. Povzetek</string>
+    <string name="legal_notice_1_body">Firmo deluje popolnoma brez povezave. Ne zbiramo, ne shranjujemo na strežnikih, ne prodajamo in ne delimo nobenih osebnih podatkov. Aplikacija nima uporabniških računov, ne prikazuje oglasov, ne vključuje orodij za analitiko ali sledenje in se ne povezuje z internetom.</string>
+    <string name="legal_notice_2_title">2. Informacije, ki jih obdeluje aplikacija</string>
+    <string name="legal_notice_2_body">Aplikacija obdeluje samo naslednje informacije, in to vedno v vaši napravi:\n\n• Lastnoročni podpisi: poteze, ki jih narišete, njihova barva, neobvezno ime, ali so priljubljeni, ter datuma ustvarjanja in zadnje uporabe. Shranijo se v lokalno zbirko podatkov v zasebnem prostoru za shranjevanje aplikacije.\n• Dokumenti PDF: odprejo se samo datoteke, ki jih izberete s sistemskim izbirnikom datotek. Firmo dokument prebere, da ga prikaže in vanj doda vaše podpise, vendar kopij ne hrani na nobenem strežniku. Podpisani PDF se shrani, kamor se odločite, ali se deli z aplikacijo, ki jo izberete.\n\nNobena od teh informacij se ne pošlje nam ali tretjim osebam.</string>
+    <string name="legal_notice_3_title">3. Dovoljenja</string>
+    <string name="legal_notice_3_body">Firmo ne zahteva posebnih dovoljenj. Konkretno:\n\n• Ne zahteva dostopa do interneta.\n• Ne zahteva splošnega dostopa do shrambe: uporablja sistemski izbirnik datotek, ki omogoča dostop samo do dokumenta, ki ga izberete.\n• Ne dostopa do kamere, mikrofona, lokacije, stikov ali drugih podatkov v napravi.</string>
+    <string name="legal_notice_4_title">4. Deljenje dokumentov</string>
+    <string name="legal_notice_4_body">Če uporabite možnost deljenja, se podpisani PDF prek Androidovega menija za deljenje pošlje aplikaciji, ki jo izberete (e-pošta, sporočila, shramba v oblaku itd.). Od tega trenutka je ravnanje z datoteko odvisno od te aplikacije in njenega pravilnika o zasebnosti.</string>
+    <string name="legal_notice_5_title">5. Varnostne kopije</string>
+    <string name="legal_notice_5_body">Če imate v napravi vklopljeno varnostno kopiranje Androida, lahko sistem podatke aplikacije (na primer shranjene podpise) vključi v varnostno kopijo vašega Google Računa. To kopijo upravlja Google v skladu z vašimi nastavitvami in svojim pravilnikom o zasebnosti; mi do nje nimamo dostopa. Izklopite jo lahko v nastavitvah naprave.</string>
+    <string name="legal_notice_6_title">6. Hramba in brisanje podatkov</string>
+    <string name="legal_notice_6_body">Vaši podpisi ostanejo v napravi, dokler jih ne izbrišete v aplikaciji. Vse podatke aplikacije Firmo lahko izbrišete tudi v nastavitvah Androida (Aplikacije &gt; Firmo &gt; Shramba &gt; Počisti podatke) ali tako, da aplikacijo odstranite.</string>
+    <string name="legal_notice_7_title">7. Veljavnost podpisa</string>
+    <string name="legal_notice_7_body">Firmo v PDF doda grafično upodobitev vašega lastnoročnega podpisa. To ni kvalificiran ali napreden elektronski podpis in ne vključuje digitalnih potrdil. Preverite, ali je ta vrsta podpisa veljavna za namen, za katerega jo želite uporabiti.</string>
+    <string name="legal_notice_8_title">8. Mladoletni</string>
+    <string name="legal_notice_8_body">Firmo ni namenjen otrokom, mlajšim od 13 let, in ne zbira podatkov nobenega uporabnika, vključno z mladoletnimi.</string>
+    <string name="legal_notice_9_title">9. Spremembe tega pravilnika</string>
+    <string name="legal_notice_9_body">Če se spremeni način, kako aplikacija ravna z informacijami, bomo posodobili ta pravilnik in datum »Zadnja posodobitev«.</string>
+    <string name="legal_notice_10_title">10. Stik</string>
+    <string name="legal_notice_10_body">Če imate vprašanja o tem pravilniku, nam pišite na: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Večplatformski uporabniški vmesnik</string>
     <string name="library_kotlin">Programski jezik aplikacije</string>

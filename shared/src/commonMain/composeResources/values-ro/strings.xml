@@ -1,4 +1,4 @@
-<!-- Romanian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Romanian. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -121,7 +121,7 @@
     <string name="legal_about_section">Despre aplicație</string>
     <string name="legal_about_summary">Aplicație pentru vizualizarea și semnarea documentelor PDF fără conexiune la internet. Atât fișierele, cât și semnăturile dvs. sunt stocate doar pe dispozitiv.</string>
     <string name="legal_notice_section">Notă legală și confidențialitate</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo funcționează complet offline și nu colectează și nu partajează nicio dată personală.</string>
     <string name="legal_libraries_section">Biblioteci utilizate</string>
     <string name="legal_tabs_description">Secțiunile informațiilor legale</string>
     <string name="legal_tab_about">Despre aplicație</string>
@@ -131,6 +131,8 @@
     <string name="legal_purpose_title">Scop și funcționare</string>
     <string name="legal_purpose_body_1">%1$s este o aplicație pentru deschiderea, revizuirea și semnarea documentelor PDF direct de pe dispozitiv, fără conexiune la internet și fără conturi de utilizator.</string>
     <string name="legal_purpose_body_2">Puteți să vă desenați semnăturile, să le salvați în biblioteca locală, să le marcați pe cele favorite pentru a le găsi imediat și să le plasați pe orice pagină a documentului înainte de a salva sau a trimite PDF-ul final.</string>
+    <string name="legal_license_title">Licență</string>
+    <string name="legal_license_body">Firmo este software gratuit și open source, publicat sub licența MIT. Oricine poate folosi, copia, modifica și distribui codul său.</string>
     <string name="legal_tech_title">Detalii tehnice</string>
     <string name="legal_tech_version">Versiunea instalată</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -139,14 +141,28 @@
     <string name="legal_tech_storage">Stocare</string>
     <string name="legal_tech_storage_value">Doar pe dispozitiv</string>
     <string name="legal_tech_last_update">Ultima actualizare</string>
-    <string name="legal_notice_1_title">1. Confidențialitate</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Valabilitatea semnăturii</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Permisiuni și fișiere locale</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Contact și asistență</string>
-    <string name="legal_notice_contact_body">Pentru întrebări despre această notă legală sau probleme tehnice, contactați dezvoltatorul aplicației.</string>
+    <string name="legal_notice_last_update">Ultima actualizare: %1$s</string>
+    <string name="legal_notice_intro">Această politică explică modul în care aplicația %1$s („Firmo”, „aplicația”), dezvoltată de Marco Sanz Pérez („noi”), tratează informațiile.</string>
+    <string name="legal_notice_1_title">1. Rezumat</string>
+    <string name="legal_notice_1_body">Firmo funcționează complet offline. Nu colectăm, nu stocăm pe servere, nu vindem și nu partajăm nicio dată personală. Aplicația nu are conturi de utilizator, nu afișează reclame, nu include instrumente de analiză sau de urmărire și nu se conectează la internet.</string>
+    <string name="legal_notice_2_title">2. Informațiile gestionate de aplicație</string>
+    <string name="legal_notice_2_body">Aplicația tratează doar următoarele informații și întotdeauna pe dispozitivul dvs.:\n\n• Semnături olografe: liniile pe care le desenați, culoarea lor, numele opțional, dacă sunt favorite și datele creării și ale ultimei utilizări. Acestea sunt salvate într-o bază de date locală, în spațiul de stocare privat al aplicației.\n• Documente PDF: se deschid doar fișierele pe care le alegeți cu selectorul de fișiere al sistemului. Firmo citește documentul pentru a-l afișa și a adăuga semnăturile dvs., dar nu păstrează copii pe niciun server. PDF-ul semnat este salvat unde decideți sau partajat cu aplicația pe care o alegeți.\n\nNiciuna dintre aceste informații nu este trimisă către noi sau către terți.</string>
+    <string name="legal_notice_3_title">3. Permisiuni</string>
+    <string name="legal_notice_3_body">Firmo nu solicită permisiuni speciale. Mai exact:\n\n• Nu solicită acces la internet.\n• Nu solicită acces general la spațiul de stocare: folosește selectorul de fișiere al sistemului, care oferă acces doar la documentul pe care îl alegeți.\n• Nu accesează camera, microfonul, locația, agenda sau alte date de pe dispozitiv.</string>
+    <string name="legal_notice_4_title">4. Partajarea documentelor</string>
+    <string name="legal_notice_4_body">Dacă folosiți opțiunea de partajare, PDF-ul semnat este trimis către aplicația pe care o alegeți (e-mail, mesagerie, stocare în cloud etc.) prin meniul de partajare Android. Din acel moment, tratarea fișierului depinde de acea aplicație și de propria sa politică de confidențialitate.</string>
+    <string name="legal_notice_5_title">5. Copii de rezervă</string>
+    <string name="legal_notice_5_body">Dacă backupul Android este activat pe dispozitiv, sistemul poate include datele aplicației (de exemplu, semnăturile salvate) în backupul contului dvs. Google. Acest backup este gestionat de Google conform setărilor dvs. și politicii sale de confidențialitate; noi nu avem acces la el. Îl puteți dezactiva din setările dispozitivului.</string>
+    <string name="legal_notice_6_title">6. Păstrarea și ștergerea datelor</string>
+    <string name="legal_notice_6_body">Semnăturile dvs. rămân pe dispozitiv până când le ștergeți din aplicație. De asemenea, puteți șterge toate datele Firmo din setările Android (Aplicații &gt; Firmo &gt; Stocare &gt; Ștergeți datele) sau dezinstalând aplicația.</string>
+    <string name="legal_notice_7_title">7. Valabilitatea semnăturii</string>
+    <string name="legal_notice_7_body">Firmo adaugă în PDF reprezentarea grafică a semnăturii dvs. olografe. Nu este o semnătură electronică calificată sau avansată și nu include certificate digitale. Verificați dacă acest tip de semnătură este valabil pentru utilizarea dorită.</string>
+    <string name="legal_notice_8_title">8. Minori</string>
+    <string name="legal_notice_8_body">Firmo nu se adresează copiilor sub 13 ani și nu colectează date de la niciun utilizator, inclusiv de la minori.</string>
+    <string name="legal_notice_9_title">9. Modificări ale acestei politici</string>
+    <string name="legal_notice_9_body">Dacă se schimbă modul în care aplicația tratează informațiile, vom actualiza această politică și data „Ultimei actualizări”.</string>
+    <string name="legal_notice_10_title">10. Contact</string>
+    <string name="legal_notice_10_body">Dacă aveți întrebări despre această politică, scrieți-ne la: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Interfață de utilizator multiplatformă</string>
     <string name="library_kotlin">Limbajul de programare al aplicației</string>

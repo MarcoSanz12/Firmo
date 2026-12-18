@@ -1,4 +1,4 @@
-<!-- Basque. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Basque. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -118,7 +118,7 @@
     <string name="legal_about_section">Aplikazioari buruz</string>
     <string name="legal_about_summary">PDF dokumentuak konexiorik gabe ikusteko eta sinatzeko aplikazioa. Zure fitxategiak eta sinadurak zure gailuan bakarrik gordetzen dira.</string>
     <string name="legal_notice_section">Lege-oharra eta pribatutasuna</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmok konexiorik gabe funtzionatzen du erabat, eta ez du datu pertsonalik biltzen ez partekatzen.</string>
     <string name="legal_libraries_section">Erabilitako liburutegiak</string>
     <string name="legal_tabs_description">Lege-informazioaren atalak</string>
     <string name="legal_tab_about">Aplikazioari buruz</string>
@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">Helburua eta funtzionamendua</string>
     <string name="legal_purpose_body_1">%1$s PDF dokumentuak zure gailutik bertatik irekitzeko, berrikusteko eta sinatzeko aplikazioa da, interneteko konexiorik eta erabiltzaile-konturik gabe.</string>
     <string name="legal_purpose_body_2">Zure sinadurak marraztu, tokiko liburutegian gorde, gogokoenak markatu berehala aurkitzeko, eta dokumentuko edozein orritan jar ditzakezu azken PDFa gorde edo partekatu aurretik.</string>
+    <string name="legal_license_title">Lizentzia</string>
+    <string name="legal_license_body">Firmo software libre eta kode irekikoa da, MIT lizentziapean argitaratua. Edonork erabil, kopiatu, aldatu eta bana dezake bere kodea.</string>
     <string name="legal_tech_title">Xehetasun teknikoak</string>
     <string name="legal_tech_version">Instalatutako bertsioa</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -136,14 +138,28 @@
     <string name="legal_tech_storage">Biltegiratzea</string>
     <string name="legal_tech_storage_value">Gailuan bakarrik</string>
     <string name="legal_tech_last_update">Azken eguneratzea</string>
-    <string name="legal_notice_1_title">1. Pribatutasuna</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Sinaduraren baliozkotasuna</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Baimenak eta tokiko fitxategiak</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Harremana eta laguntza</string>
-    <string name="legal_notice_contact_body">Lege-ohar honi buruzko galderak edo arazo teknikoak badituzu, jarri harremanetan aplikazioaren garatzailearekin.</string>
+    <string name="legal_notice_last_update">Azken eguneratzea: %1$s</string>
+    <string name="legal_notice_intro">Politika honek azaltzen du nola tratatzen duen informazioa %1$s aplikazioak («Firmo», «aplikazioa»), Marco Sanz Pérezek («gu») garatuak.</string>
+    <string name="legal_notice_1_title">1. Laburpena</string>
+    <string name="legal_notice_1_body">Firmok konexiorik gabe funtzionatzen du erabat. Ez dugu datu pertsonalik biltzen, ez zerbitzarietan gordetzen, ez saltzen ez partekatzen. Aplikazioak ez du erabiltzaile-konturik, ez du publizitaterik erabiltzen, ez du analitika- edo jarraipen-tresnarik eta ez da Internetera konektatzen.</string>
+    <string name="legal_notice_2_title">2. Aplikazioak erabiltzen duen informazioa</string>
+    <string name="legal_notice_2_body">Aplikazioak informazio hau soilik tratatzen du, eta beti zure gailuaren barruan:\n\n• Eskuz egindako sinadurak: marrazten dituzun trazuak, haien kolorea, aukerako izena, gogokoak diren ala ez, eta sortze- eta azken erabilera-datak. Aplikazioaren biltegiratze pribatuko datu-base lokal batean gordetzen dira.\n• PDF dokumentuak: sistemaren fitxategi-hautatzailearekin aukeratzen dituzun fitxategiak soilik irekitzen dira. Firmok dokumentua irakurtzen du erakusteko eta zure sinadurak gehitzeko, baina ez du kopiarik gordetzen inongo zerbitzaritan. Sinatutako PDFa zuk erabakitzen duzun tokian gordetzen da edo zuk aukeratutako aplikazioarekin partekatzen da.\n\nInformazio hori ez zaigu guri bidaltzen, ezta hirugarrenei ere.</string>
+    <string name="legal_notice_3_title">3. Baimenak</string>
+    <string name="legal_notice_3_body">Firmok ez du baimen berezirik eskatzen. Zehazki:\n\n• Ez du Interneterako sarbiderik eskatzen.\n• Ez du biltegiratzerako sarbide orokorrik eskatzen: sistemaren fitxategi-hautatzailea erabiltzen du, zuk aukeratutako dokumenturako sarbidea soilik ematen duena.\n• Ez ditu atzitzen kamera, mikrofonoa, kokapena, kontaktuak edo gailuko beste daturik.</string>
+    <string name="legal_notice_4_title">4. Dokumentuak partekatzea</string>
+    <string name="legal_notice_4_body">Partekatzeko aukera erabiltzen baduzu, sinatutako PDFa zuk aukeratutako aplikaziora bidaltzen da (posta, mezularitza, hodeiko biltegiratzea, etab.) Androiden partekatzeko menuaren bidez. Une horretatik aurrera, fitxategiaren tratamendua aplikazio horren eta haren pribatutasun-politikaren araberakoa da.</string>
+    <string name="legal_notice_5_title">5. Babeskopiak</string>
+    <string name="legal_notice_5_body">Androiden babeskopia aktibatuta baduzu gailuan, sistemak aplikazioaren datuak (adibidez, gordetako sinadurak) zure Google kontuaren babeskopian sar ditzake. Kopia hori Googlek kudeatzen du zure ezarpenen eta haren pribatutasun-politikaren arabera; guk ez dugu hartarako sarbiderik. Gailuaren ezarpenetan desaktiba dezakezu.</string>
+    <string name="legal_notice_6_title">6. Datuak gordetzea eta ezabatzea</string>
+    <string name="legal_notice_6_body">Zure sinadurak gailuan geratzen dira aplikaziotik ezabatzen dituzun arte. Firmoren datu guztiak ere ezaba ditzakezu Androiden ezarpenetatik (Aplikazioak &gt; Firmo &gt; Memoria &gt; Garbitu datuak) edo aplikazioa desinstalatuta.</string>
+    <string name="legal_notice_7_title">7. Sinaduraren baliozkotasuna</string>
+    <string name="legal_notice_7_body">Firmok zure eskuzko sinaduraren irudikapen grafikoa gehitzen dio PDFari. Ez da sinadura elektroniko kualifikatua ezta aurreratua ere, eta ez du ziurtagiri digitalik. Egiaztatu sinadura mota hau baliozkoa den eman nahi diozun erabilerarako.</string>
+    <string name="legal_notice_8_title">8. Adingabeak</string>
+    <string name="legal_notice_8_body">Firmo ez dago 13 urtetik beherakoei zuzendua, eta ez du inongo erabiltzaileren daturik biltzen, adingabeenak barne.</string>
+    <string name="legal_notice_9_title">9. Politika honen aldaketak</string>
+    <string name="legal_notice_9_body">Aplikazioak informazioa tratatzeko modua aldatzen bada, politika hau eta «Azken eguneratzea» data eguneratuko ditugu.</string>
+    <string name="legal_notice_10_title">10. Harremana</string>
+    <string name="legal_notice_10_body">Politika honi buruzko galderarik baduzu, idatzi iezaguzu helbide honetara: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Plataforma anitzeko erabiltzaile-interfazea</string>
     <string name="library_kotlin">Aplikazioaren programazio-lengoaia</string>

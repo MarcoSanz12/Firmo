@@ -1,4 +1,4 @@
-<!-- Italian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Italian. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -118,7 +118,7 @@
     <string name="legal_about_section">Informazioni sull’app</string>
     <string name="legal_about_summary">App per visualizzare e firmare documenti PDF offline. Sia i tuoi file sia le tue firme vengono salvati solo sul tuo dispositivo.</string>
     <string name="legal_notice_section">Note legali e privacy</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo funziona completamente offline e non raccoglie né condivide alcun dato personale.</string>
     <string name="legal_libraries_section">Librerie utilizzate</string>
     <string name="legal_tabs_description">Sezioni delle note legali</string>
     <string name="legal_tab_about">Info sull’app</string>
@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">Scopo e funzionamento</string>
     <string name="legal_purpose_body_1">%1$s è un’app per aprire, rivedere e firmare documenti PDF direttamente dal tuo dispositivo, senza connessione a Internet né account utente.</string>
     <string name="legal_purpose_body_2">Puoi disegnare le tue firme, salvarle nella tua libreria locale, contrassegnare le preferite per trovarle subito e posizionarle su qualsiasi pagina del documento prima di salvare o condividere il PDF finale.</string>
+    <string name="legal_license_title">Licenza</string>
+    <string name="legal_license_body">Firmo è software libero e open source rilasciato con licenza MIT. Chiunque può usarne, copiarne, modificarne e distribuirne il codice.</string>
     <string name="legal_tech_title">Dettagli tecnici</string>
     <string name="legal_tech_version">Versione installata</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -136,14 +138,28 @@
     <string name="legal_tech_storage">Archiviazione</string>
     <string name="legal_tech_storage_value">Solo sul dispositivo</string>
     <string name="legal_tech_last_update">Ultimo aggiornamento</string>
-    <string name="legal_notice_1_title">1. Privacy</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Validità della firma</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Autorizzazioni e file locali</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Contatti e assistenza</string>
-    <string name="legal_notice_contact_body">Per domande su queste note legali o problemi tecnici, contatta lo sviluppatore dell’app.</string>
+    <string name="legal_notice_last_update">Ultimo aggiornamento: %1$s</string>
+    <string name="legal_notice_intro">Questa informativa spiega come l’app %1$s («Firmo», «l’app»), sviluppata da Marco Sanz Pérez («noi»), tratta le informazioni.</string>
+    <string name="legal_notice_1_title">1. Riepilogo</string>
+    <string name="legal_notice_1_body">Firmo funziona completamente offline. Non raccogliamo, non archiviamo su server, non vendiamo né condividiamo alcun dato personale. L’app non ha account utente, non mostra pubblicità, non include strumenti di analisi o tracciamento e non si connette a Internet.</string>
+    <string name="legal_notice_2_title">2. Informazioni gestite dall’app</string>
+    <string name="legal_notice_2_body">L’app tratta solo le seguenti informazioni, e sempre sul tuo dispositivo:\n\n• Firme autografe: i tratti che disegni, il loro colore, il nome facoltativo, se sono preferite e le date di creazione e ultimo utilizzo. Vengono salvate in un database locale nello spazio di archiviazione privato dell’app.\n• Documenti PDF: vengono aperti solo i file che scegli con il selettore di file di sistema. Firmo legge il documento per mostrarlo e aggiungere le tue firme, ma non ne conserva copie su alcun server. Il PDF firmato viene salvato dove decidi tu o condiviso con l’app che scegli.\n\nNessuna di queste informazioni viene inviata a noi o a terzi.</string>
+    <string name="legal_notice_3_title">3. Autorizzazioni</string>
+    <string name="legal_notice_3_body">Firmo non richiede autorizzazioni speciali. In particolare:\n\n• Non richiede l’accesso a Internet.\n• Non richiede l’accesso generale allo spazio di archiviazione: usa il selettore di file di sistema, che consente l’accesso solo al documento che scegli.\n• Non accede a fotocamera, microfono, posizione, contatti né ad altri dati del dispositivo.</string>
+    <string name="legal_notice_4_title">4. Condivisione dei documenti</string>
+    <string name="legal_notice_4_body">Se usi l’opzione di condivisione, il PDF firmato viene inviato all’app che scegli (email, messaggistica, archiviazione cloud, ecc.) tramite il menu di condivisione di Android. Da quel momento, il trattamento del file dipende da quell’app e dalla sua informativa sulla privacy.</string>
+    <string name="legal_notice_5_title">5. Backup</string>
+    <string name="legal_notice_5_body">Se sul tuo dispositivo è attivo il backup di Android, il sistema può includere i dati dell’app (ad esempio le firme salvate) nel backup del tuo account Google. Questo backup è gestito da Google in base alle tue impostazioni e alla sua informativa sulla privacy; noi non vi abbiamo accesso. Puoi disattivarlo nelle impostazioni del dispositivo.</string>
+    <string name="legal_notice_6_title">6. Conservazione ed eliminazione dei dati</string>
+    <string name="legal_notice_6_body">Le tue firme restano sul dispositivo finché non le elimini dall’app. Puoi anche cancellare tutti i dati di Firmo dalle impostazioni di Android (App &gt; Firmo &gt; Spazio di archiviazione &gt; Cancella dati) o disinstallando l’app.</string>
+    <string name="legal_notice_7_title">7. Validità della firma</string>
+    <string name="legal_notice_7_body">Firmo aggiunge al PDF la rappresentazione grafica della tua firma autografa. Non è una firma elettronica qualificata né avanzata e non include certificati digitali. Verifica se questo tipo di firma è valido per l’uso che intendi farne.</string>
+    <string name="legal_notice_8_title">8. Minori</string>
+    <string name="legal_notice_8_body">Firmo non è destinata ai minori di 13 anni e non raccoglie dati di alcun utente, minori compresi.</string>
+    <string name="legal_notice_9_title">9. Modifiche a questa informativa</string>
+    <string name="legal_notice_9_body">Se cambia il modo in cui l’app tratta le informazioni, aggiorneremo questa informativa e la data di «Ultimo aggiornamento».</string>
+    <string name="legal_notice_10_title">10. Contatti</string>
+    <string name="legal_notice_10_body">Per domande su questa informativa, scrivici a: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Interfaccia utente multipiattaforma</string>
     <string name="library_kotlin">Linguaggio di programmazione dell’app</string>

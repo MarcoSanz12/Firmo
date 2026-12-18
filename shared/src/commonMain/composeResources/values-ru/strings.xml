@@ -1,4 +1,4 @@
-<!-- Russian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Russian. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -124,7 +124,7 @@
     <string name="legal_about_section">О приложении</string>
     <string name="legal_about_summary">Приложение для просмотра и подписания PDF-документов без подключения к интернету. Ваши файлы и подписи хранятся только на вашем устройстве.</string>
     <string name="legal_notice_section">Правовое уведомление и конфиденциальность</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo работает полностью офлайн и не собирает и не передаёт никакие персональные данные.</string>
     <string name="legal_libraries_section">Используемые библиотеки</string>
     <string name="legal_tabs_description">Разделы правовой информации</string>
     <string name="legal_tab_about">О приложении</string>
@@ -134,6 +134,8 @@
     <string name="legal_purpose_title">Назначение и принцип работы</string>
     <string name="legal_purpose_body_1">%1$s — приложение, позволяющее открывать, просматривать и подписывать PDF-документы прямо на устройстве, без подключения к интернету и без учётных записей.</string>
     <string name="legal_purpose_body_2">Вы можете рисовать подписи, сохранять их в локальной библиотеке, отмечать избранные, чтобы быстро их находить, и размещать на любой странице документа, прежде чем сохранить готовый PDF или поделиться им.</string>
+    <string name="legal_license_title">Лицензия</string>
+    <string name="legal_license_body">Firmo — бесплатное программное обеспечение с открытым исходным кодом, распространяемое по лицензии MIT. Любой может использовать, копировать, изменять и распространять его код.</string>
     <string name="legal_tech_title">Технические сведения</string>
     <string name="legal_tech_version">Установленная версия</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -142,14 +144,28 @@
     <string name="legal_tech_storage">Хранение</string>
     <string name="legal_tech_storage_value">Только на устройстве</string>
     <string name="legal_tech_last_update">Последнее обновление</string>
-    <string name="legal_notice_1_title">1. Конфиденциальность</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Действительность подписи</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Разрешения и локальные файлы</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Контакты и поддержка</string>
-    <string name="legal_notice_contact_body">С вопросами об этом правовом уведомлении или техническими проблемами обращайтесь к разработчику приложения.</string>
+    <string name="legal_notice_last_update">Последнее обновление: %1$s</string>
+    <string name="legal_notice_intro">В этой политике описано, как приложение %1$s («Firmo», «приложение»), разработанное Marco Sanz Pérez («мы»), обращается с информацией.</string>
+    <string name="legal_notice_1_title">1. Кратко</string>
+    <string name="legal_notice_1_body">Firmo работает полностью офлайн. Мы не собираем, не храним на серверах, не продаём и не передаём никакие персональные данные. В приложении нет учётных записей пользователей, рекламы, инструментов аналитики или отслеживания, и оно не подключается к интернету.</string>
+    <string name="legal_notice_2_title">2. Какую информацию обрабатывает приложение</string>
+    <string name="legal_notice_2_body">Приложение обрабатывает только следующую информацию и всегда на вашем устройстве:\n\n• Рукописные подписи: нарисованные вами штрихи, их цвет, необязательное название, отметка «избранное», а также даты создания и последнего использования. Они хранятся в локальной базе данных в закрытом хранилище приложения.\n• PDF-документы: открываются только файлы, которые вы выбираете с помощью системного средства выбора файлов. Firmo читает документ, чтобы показать его и добавить ваши подписи, но не хранит копии ни на каком сервере. Подписанный PDF сохраняется туда, куда вы решите, или передаётся в выбранное вами приложение.\n\nНичего из этой информации не отправляется ни нам, ни третьим лицам.</string>
+    <string name="legal_notice_3_title">3. Разрешения</string>
+    <string name="legal_notice_3_body">Firmo не запрашивает специальных разрешений. В частности:\n\n• Не запрашивает доступ к интернету.\n• Не запрашивает общий доступ к хранилищу: использует системное средство выбора файлов, которое даёт доступ только к выбранному вами документу.\n• Не получает доступ к камере, микрофону, местоположению, контактам и другим данным устройства.</string>
+    <string name="legal_notice_4_title">4. Отправка документов</string>
+    <string name="legal_notice_4_body">Если вы воспользуетесь функцией «Поделиться», подписанный PDF будет отправлен в выбранное вами приложение (почта, мессенджер, облачное хранилище и т. д.) через меню «Поделиться» Android. С этого момента обработка файла зависит от этого приложения и его собственной политики конфиденциальности.</string>
+    <string name="legal_notice_5_title">5. Резервные копии</string>
+    <string name="legal_notice_5_body">Если на вашем устройстве включено резервное копирование Android, система может включать данные приложения (например, сохранённые подписи) в резервную копию вашего аккаунта Google. Этой копией управляет Google в соответствии с вашими настройками и своей политикой конфиденциальности; у нас нет к ней доступа. Вы можете отключить резервное копирование в настройках устройства.</string>
+    <string name="legal_notice_6_title">6. Хранение и удаление данных</string>
+    <string name="legal_notice_6_body">Ваши подписи остаются на устройстве, пока вы не удалите их в приложении. Вы также можете удалить все данные Firmo в настройках Android (Приложения &gt; Firmo &gt; Хранилище &gt; Очистить данные) или удалив приложение.</string>
+    <string name="legal_notice_7_title">7. Действительность подписи</string>
+    <string name="legal_notice_7_body">Firmo добавляет в PDF графическое изображение вашей рукописной подписи. Это не квалифицированная и не усиленная электронная подпись, и она не содержит цифровых сертификатов. Проверьте, подходит ли такой тип подписи для ваших целей.</string>
+    <string name="legal_notice_8_title">8. Дети</string>
+    <string name="legal_notice_8_body">Firmo не предназначено для детей младше 13 лет и не собирает данные ни одного пользователя, включая детей.</string>
+    <string name="legal_notice_9_title">9. Изменения этой политики</string>
+    <string name="legal_notice_9_body">Если способ обработки информации приложением изменится, мы обновим эту политику и дату «Последнего обновления».</string>
+    <string name="legal_notice_10_title">10. Контакты</string>
+    <string name="legal_notice_10_body">Если у вас есть вопросы об этой политике, напишите нам: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Кроссплатформенный пользовательский интерфейс</string>
     <string name="library_kotlin">Язык программирования приложения</string>

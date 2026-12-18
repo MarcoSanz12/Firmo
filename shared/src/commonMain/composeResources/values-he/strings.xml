@@ -133,6 +133,8 @@
     <string name="legal_purpose_title">מטרה ואופן פעולה</string>
     <string name="legal_purpose_body_1">%1$s היא אפליקציה לפתיחה, לבדיקה ולחתימה של מסמכי PDF ישירות מהמכשיר, ללא חיבור לאינטרנט וללא חשבונות משתמש.</string>
     <string name="legal_purpose_body_2">אפשר לצייר חתימות, לשמור אותן בספרייה המקומית, לסמן מועדפות כדי למצוא אותן מיד ולמקם אותן בכל עמוד במסמך לפני שמירה או שיתוף של קובץ ה-PDF הסופי.</string>
+    <string name="legal_license_title">רישיון</string>
+    <string name="legal_license_body">Firmo היא תוכנה חינמית בקוד פתוח המופצת תחת רישיון MIT. כל אחד רשאי להשתמש בקוד שלה, להעתיק, לשנות ולהפיץ אותו.</string>
     <string name="legal_tech_title">פרטים טכניים</string>
     <string name="legal_tech_version">גרסה מותקנת</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

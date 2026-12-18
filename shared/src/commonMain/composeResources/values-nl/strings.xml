@@ -1,4 +1,4 @@
-<!-- Dutch. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Dutch. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -118,7 +118,7 @@
     <string name="legal_about_section">Over de app</string>
     <string name="legal_about_summary">App om pdf-documenten offline te bekijken en te ondertekenen. Je bestanden en je handtekeningen worden alleen op je apparaat opgeslagen.</string>
     <string name="legal_notice_section">Juridische kennisgeving en privacy</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo werkt volledig offline en verzamelt of deelt geen persoonsgegevens.</string>
     <string name="legal_libraries_section">Gebruikte bibliotheken</string>
     <string name="legal_tabs_description">Onderdelen van de juridische informatie</string>
     <string name="legal_tab_about">Over de app</string>
@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">Doel en werking</string>
     <string name="legal_purpose_body_1">%1$s is een app om pdf-documenten rechtstreeks op je apparaat te openen, te controleren en te ondertekenen, zonder internetverbinding of gebruikersaccounts.</string>
     <string name="legal_purpose_body_2">Je kunt je handtekeningen tekenen, ze opslaan in je lokale bibliotheek, favorieten markeren om ze direct terug te vinden en ze op elke pagina van het document plaatsen voordat je de definitieve pdf opslaat of deelt.</string>
+    <string name="legal_license_title">Licentie</string>
+    <string name="legal_license_body">Firmo is gratis opensourcesoftware, uitgebracht onder de MIT-licentie. Iedereen mag de code gebruiken, kopiëren, aanpassen en verspreiden.</string>
     <string name="legal_tech_title">Technische details</string>
     <string name="legal_tech_version">Geïnstalleerde versie</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -136,14 +138,28 @@
     <string name="legal_tech_storage">Opslag</string>
     <string name="legal_tech_storage_value">Alleen op het apparaat</string>
     <string name="legal_tech_last_update">Laatste update</string>
-    <string name="legal_notice_1_title">1. Privacy</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Geldigheid van de handtekening</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Machtigingen en lokale bestanden</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Contact en ondersteuning</string>
-    <string name="legal_notice_contact_body">Neem voor vragen over deze juridische kennisgeving of technische problemen contact op met de ontwikkelaar van de app.</string>
+    <string name="legal_notice_last_update">Laatst bijgewerkt: %1$s</string>
+    <string name="legal_notice_intro">Dit beleid legt uit hoe de app %1$s (‘Firmo’, ‘de app’), ontwikkeld door Marco Sanz Pérez (‘wij’), met informatie omgaat.</string>
+    <string name="legal_notice_1_title">1. Samenvatting</string>
+    <string name="legal_notice_1_body">Firmo werkt volledig offline. Wij verzamelen geen persoonsgegevens, slaan ze niet op servers op, verkopen ze niet en delen ze niet. De app heeft geen gebruikersaccounts, toont geen advertenties, bevat geen analyse- of trackingtools en maakt geen verbinding met internet.</string>
+    <string name="legal_notice_2_title">2. Informatie die de app verwerkt</string>
+    <string name="legal_notice_2_body">De app verwerkt alleen de volgende informatie, en altijd op je apparaat:\n\n• Handgeschreven handtekeningen: de lijnen die je tekent, hun kleur, hun optionele naam, of het favorieten zijn en de datums van aanmaak en laatste gebruik. Ze worden opgeslagen in een lokale database in de privéopslag van de app.\n• Pdf-documenten: alleen de bestanden die je kiest met de bestandskiezer van het systeem worden geopend. Firmo leest het document om het te tonen en je handtekeningen toe te voegen, maar bewaart geen kopieën op een server. De ondertekende pdf wordt opgeslagen waar jij wilt of gedeeld met de app die je kiest.\n\nGeen van deze informatie wordt naar ons of naar derden verstuurd.</string>
+    <string name="legal_notice_3_title">3. Machtigingen</string>
+    <string name="legal_notice_3_body">Firmo vraagt geen speciale machtigingen. Concreet:\n\n• De app vraagt geen internettoegang.\n• De app vraagt geen algemene toegang tot de opslag: ze gebruikt de bestandskiezer van het systeem, die alleen toegang geeft tot het document dat je kiest.\n• De app heeft geen toegang tot de camera, microfoon, locatie, contacten of andere gegevens op het apparaat.</string>
+    <string name="legal_notice_4_title">4. Documenten delen</string>
+    <string name="legal_notice_4_body">Als je de deeloptie gebruikt, wordt de ondertekende pdf via het Android-deelmenu naar de app van je keuze gestuurd (e-mail, berichten, cloudopslag, enz.). Vanaf dat moment hangt de verwerking van het bestand af van die app en haar eigen privacybeleid.</string>
+    <string name="legal_notice_5_title">5. Back-ups</string>
+    <string name="legal_notice_5_body">Als Android-back-up op je apparaat is ingeschakeld, kan het systeem de gegevens van de app (bijvoorbeeld je opgeslagen handtekeningen) opnemen in de back-up van je Google-account. Deze back-up wordt door Google beheerd volgens je instellingen en het privacybeleid van Google; wij hebben er geen toegang toe. Je kunt de back-up uitschakelen in de instellingen van je apparaat.</string>
+    <string name="legal_notice_6_title">6. Bewaren en verwijderen van gegevens</string>
+    <string name="legal_notice_6_body">Je handtekeningen blijven op het apparaat totdat je ze in de app verwijdert. Je kunt ook alle gegevens van Firmo wissen via de Android-instellingen (Apps &gt; Firmo &gt; Opslag &gt; Gegevens wissen) of door de app te verwijderen.</string>
+    <string name="legal_notice_7_title">7. Geldigheid van de handtekening</string>
+    <string name="legal_notice_7_body">Firmo voegt de grafische weergave van je handgeschreven handtekening toe aan de pdf. Het is geen gekwalificeerde of geavanceerde elektronische handtekening en bevat geen digitale certificaten. Controleer of dit type handtekening geldig is voor het gebruik dat je ervan wilt maken.</string>
+    <string name="legal_notice_8_title">8. Minderjarigen</string>
+    <string name="legal_notice_8_body">Firmo is niet bedoeld voor kinderen jonger dan 13 jaar en verzamelt geen gegevens van gebruikers, ook niet van minderjarigen.</string>
+    <string name="legal_notice_9_title">9. Wijzigingen in dit beleid</string>
+    <string name="legal_notice_9_body">Als de manier waarop de app met informatie omgaat verandert, werken we dit beleid en de datum ‘Laatst bijgewerkt’ bij.</string>
+    <string name="legal_notice_10_title">10. Contact</string>
+    <string name="legal_notice_10_body">Heb je vragen over dit beleid? Schrijf ons op: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Platformonafhankelijke gebruikersinterface</string>
     <string name="library_kotlin">Programmeertaal van de app</string>

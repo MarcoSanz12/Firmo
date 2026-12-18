@@ -128,7 +128,7 @@
     <string name="legal_about_section">About the app</string>
     <string name="legal_about_summary">An app to view and sign PDF documents offline. Both your files and your signatures are stored only on your device.</string>
     <string name="legal_notice_section">Legal notice and privacy</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">Firmo works fully offline and does not collect or share any personal data.</string>
     <string name="legal_libraries_section">Libraries used</string>
     <string name="legal_tabs_description">Legal information sections</string>
     <string name="legal_tab_about">About the app</string>
@@ -139,6 +139,8 @@
     <!-- %1$s: legal_app_display_name -->
     <string name="legal_purpose_body_1">%1$s is an app to open, review and sign PDF documents right from your device, with no internet connection or user accounts.</string>
     <string name="legal_purpose_body_2">You can draw your signatures, save them in your local library, mark your favorites to find them instantly and place them on any page of the document before saving or sharing the final PDF.</string>
+    <string name="legal_license_title">License</string>
+    <string name="legal_license_body">Firmo is free and open-source software released under the MIT License. Anyone can use, copy, modify and distribute its code.</string>
     <string name="legal_tech_title">Technical details</string>
     <string name="legal_tech_version">Installed version</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -147,15 +149,30 @@
     <string name="legal_tech_storage">Storage</string>
     <string name="legal_tech_storage_value">On device only</string>
     <string name="legal_tech_last_update">Last updated</string>
-    <!-- Legal notice: placeholder text until the final document is ready -->
-    <string name="legal_notice_1_title">1. Privacy</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Validity of the signature</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Permissions and local files</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Contact and support</string>
-    <string name="legal_notice_contact_body">For questions about this legal notice or technical issues, please contact the app’s developer.</string>
+    <!-- Privacy policy. Its date lives in LegalDetailScreen (PolicyYear/Month/Day); %1$s: formatted date -->
+    <string name="legal_notice_last_update">Last updated: %1$s</string>
+    <!-- %1$s: legal_app_display_name -->
+    <string name="legal_notice_intro">This policy explains how the %1$s app (“Firmo”, “the app”), developed by Marco Sanz Pérez (“we”), handles information.</string>
+    <string name="legal_notice_1_title">1. Summary</string>
+    <string name="legal_notice_1_body">Firmo works completely offline. We do not collect, store on servers, sell or share any personal data. The app has no user accounts, shows no ads, includes no analytics or tracking tools and does not connect to the internet.</string>
+    <string name="legal_notice_2_title">2. Information the app handles</string>
+    <string name="legal_notice_2_body">The app only handles the following information, and always on your device:\n\n• Handwritten signatures: the strokes you draw, their color, their optional name, whether they are favorites and the dates they were created and last used. They are saved in a local database in the app’s private storage.\n• PDF documents: only the files you choose with the system file picker are opened. Firmo reads the document to display it and add your signatures, but does not keep copies on any server. The signed PDF is saved wherever you decide or shared with the app you choose.\n\nNone of this information is sent to us or to third parties.</string>
+    <string name="legal_notice_3_title">3. Permissions</string>
+    <string name="legal_notice_3_body">Firmo does not request any special permissions. Specifically, it:\n\n• Does not request internet access.\n• Does not request general storage access: it uses the system file picker, which only grants access to the document you choose.\n• Does not access the camera, microphone, location, contacts or any other data on the device.</string>
+    <string name="legal_notice_4_title">4. Sharing documents</string>
+    <string name="legal_notice_4_body">If you use the share option, the signed PDF is sent to the app you choose (email, messaging, cloud storage, etc.) through the Android share menu. From then on, how the file is handled depends on that app and its own privacy policy.</string>
+    <string name="legal_notice_5_title">5. Backups</string>
+    <string name="legal_notice_5_body">If Android backup is turned on on your device, the system may include the app’s data (for example, your saved signatures) in your Google Account backup. This backup is managed by Google according to your settings and its privacy policy; we have no access to it. You can turn it off in your device settings.</string>
+    <string name="legal_notice_6_title">6. Data retention and deletion</string>
+    <string name="legal_notice_6_body">Your signatures stay on the device until you delete them in the app. You can also erase all Firmo data from Android settings (Apps &gt; Firmo &gt; Storage &gt; Clear data) or by uninstalling the app.</string>
+    <string name="legal_notice_7_title">7. Validity of the signature</string>
+    <string name="legal_notice_7_body">Firmo adds the graphic representation of your handwritten signature to the PDF. It is not a qualified or advanced electronic signature and does not include digital certificates. Check whether this type of signature is valid for your intended use.</string>
+    <string name="legal_notice_8_title">8. Children</string>
+    <string name="legal_notice_8_body">Firmo is not directed at children under 13 and does not collect data from any user, including children.</string>
+    <string name="legal_notice_9_title">9. Changes to this policy</string>
+    <string name="legal_notice_9_body">If the way the app handles information changes, we will update this policy and its “Last updated” date.</string>
+    <string name="legal_notice_10_title">10. Contact</string>
+    <string name="legal_notice_10_body">If you have questions about this policy, write to us at: marcosarez7@gmail.com</string>
 
     <!-- Used libraries: what each one does in the app -->
     <string name="library_compose_multiplatform">Cross-platform user interface</string>

@@ -126,6 +126,8 @@
     <string name="legal_purpose_title">用途和工作方式</string>
     <string name="legal_purpose_body_1">%1$s 是一款可直接在设备上打开、审阅和签署 PDF 文档的应用，无需联网，也无需用户帐号。</string>
     <string name="legal_purpose_body_2">你可以绘制签名、将其保存在本地签名库中、标记收藏以便快速找到，并在保存或分享最终 PDF 之前将签名放到文档的任意页面上。</string>
+    <string name="legal_license_title">许可证</string>
+    <string name="legal_license_body">Firmo 是基于 MIT 许可证发布的免费开源软件。任何人都可以使用、复制、修改和分发其代码。</string>
     <string name="legal_tech_title">技术详情</string>
     <string name="legal_tech_version">已安装版本</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>

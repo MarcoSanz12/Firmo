@@ -1,4 +1,4 @@
-<!-- Hungarian. Same keys as values/strings.xml; the legal notice bodies stay as placeholder text. -->
+<!-- Hungarian. Same keys as values/strings.xml. -->
 <resources>
     <string name="app_name">Firmo</string>
     <string name="app_version_label">v%1$s</string>
@@ -118,7 +118,7 @@
     <string name="legal_about_section">Az alkalmazásról</string>
     <string name="legal_about_summary">Alkalmazás PDF-dokumentumok internetkapcsolat nélküli megtekintéséhez és aláírásához. A fájljaid és az aláírásaid is kizárólag az eszközödön tárolódnak.</string>
     <string name="legal_notice_section">Jogi nyilatkozat és adatvédelem</string>
-    <string name="legal_notice_summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="legal_notice_summary">A Firmo teljesen offline működik, és nem gyűjt vagy oszt meg semmilyen személyes adatot.</string>
     <string name="legal_libraries_section">Felhasznált könyvtárak</string>
     <string name="legal_tabs_description">A jogi információk részei</string>
     <string name="legal_tab_about">Az alkalmazásról</string>
@@ -128,6 +128,8 @@
     <string name="legal_purpose_title">Cél és működés</string>
     <string name="legal_purpose_body_1">A %1$s egy alkalmazás, amellyel PDF-dokumentumokat nyithatsz meg, tekinthetsz át és írhatsz alá közvetlenül az eszközödön, internetkapcsolat és felhasználói fiók nélkül.</string>
     <string name="legal_purpose_body_2">Megrajzolhatod az aláírásaidat, elmentheted őket a helyi könyvtáradba, megjelölheted a kedvenceidet, hogy azonnal megtaláld őket, és a dokumentum bármelyik oldalára elhelyezheted őket, mielőtt mentenéd vagy megosztanád a végleges PDF-et.</string>
+    <string name="legal_license_title">Licenc</string>
+    <string name="legal_license_body">A Firmo ingyenes, nyílt forráskódú szoftver, amely MIT-licenc alatt jelent meg. Bárki használhatja, másolhatja, módosíthatja és terjesztheti a kódját.</string>
     <string name="legal_tech_title">Műszaki részletek</string>
     <string name="legal_tech_version">Telepített verzió</string>
     <string name="legal_tech_version_value">%1$s (%2$s)</string>
@@ -136,14 +138,28 @@
     <string name="legal_tech_storage">Tárolás</string>
     <string name="legal_tech_storage_value">Csak az eszközön</string>
     <string name="legal_tech_last_update">Utolsó frissítés</string>
-    <string name="legal_notice_1_title">1. Adatvédelem</string>
-    <string name="legal_notice_1_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</string>
-    <string name="legal_notice_2_title">2. Az aláírás érvényessége</string>
-    <string name="legal_notice_2_body">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</string>
-    <string name="legal_notice_3_title">3. Engedélyek és helyi fájlok</string>
-    <string name="legal_notice_3_body">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</string>
-    <string name="legal_notice_contact_title">4. Kapcsolat és támogatás</string>
-    <string name="legal_notice_contact_body">Ha kérdésed van ezzel a jogi nyilatkozattal kapcsolatban, vagy műszaki problémába ütközöl, fordulj az alkalmazás fejlesztőjéhez.</string>
+    <string name="legal_notice_last_update">Utolsó frissítés: %1$s</string>
+    <string name="legal_notice_intro">Ez a szabályzat bemutatja, hogyan kezeli az információkat a Marco Sanz Pérez („mi”) által fejlesztett %1$s alkalmazás („Firmo”, „az alkalmazás”).</string>
+    <string name="legal_notice_1_title">1. Összefoglaló</string>
+    <string name="legal_notice_1_body">A Firmo teljesen offline működik. Semmilyen személyes adatot nem gyűjtünk, nem tárolunk szervereken, nem adunk el és nem osztunk meg. Az alkalmazásban nincsenek felhasználói fiókok, nem jelenít meg hirdetéseket, nem tartalmaz elemző vagy nyomkövető eszközöket, és nem csatlakozik az internethez.</string>
+    <string name="legal_notice_2_title">2. Az alkalmazás által kezelt információk</string>
+    <string name="legal_notice_2_body">Az alkalmazás csak az alábbi információkat kezeli, és mindig az eszközödön:\n\n• Kézzel írt aláírások: a megrajzolt vonások, azok színe, opcionális neve, hogy kedvencek-e, valamint a létrehozás és az utolsó használat dátuma. Ezeket az alkalmazás privát tárhelyén lévő helyi adatbázis tárolja.\n• PDF-dokumentumok: csak a rendszer fájlválasztójával kiválasztott fájlok nyílnak meg. A Firmo beolvassa a dokumentumot, hogy megjelenítse és hozzáadja az aláírásaidat, de semmilyen szerveren nem tárol róla másolatot. Az aláírt PDF oda kerül mentésre, ahová te döntöd, vagy az általad választott alkalmazással lesz megosztva.\n\nEzen információk egyike sem kerül elküldésre nekünk vagy harmadik feleknek.</string>
+    <string name="legal_notice_3_title">3. Engedélyek</string>
+    <string name="legal_notice_3_body">A Firmo nem kér különleges engedélyeket. Konkrétan:\n\n• Nem kér internet-hozzáférést.\n• Nem kér általános hozzáférést a tárhelyhez: a rendszer fájlválasztóját használja, amely csak az általad kiválasztott dokumentumhoz ad hozzáférést.\n• Nem fér hozzá a kamerához, a mikrofonhoz, a helyadatokhoz, a névjegyekhez vagy az eszköz egyéb adataihoz.</string>
+    <string name="legal_notice_4_title">4. Dokumentumok megosztása</string>
+    <string name="legal_notice_4_body">Ha a megosztás funkciót használod, az aláírt PDF az Android megosztási menüjén keresztül az általad választott alkalmazásba kerül (e-mail, üzenetküldő, felhőtárhely stb.). Ettől kezdve a fájl kezelése az adott alkalmazástól és annak saját adatvédelmi irányelveitől függ.</string>
+    <string name="legal_notice_5_title">5. Biztonsági mentések</string>
+    <string name="legal_notice_5_body">Ha az eszközödön be van kapcsolva az Android biztonsági mentése, a rendszer az alkalmazás adatait (például a mentett aláírásaidat) belefoglalhatja a Google-fiókod biztonsági mentésébe. Ezt a mentést a Google kezeli a beállításaid és saját adatvédelmi irányelvei szerint; mi nem férünk hozzá. Az eszköz beállításaiban kikapcsolhatod.</string>
+    <string name="legal_notice_6_title">6. Adatok megőrzése és törlése</string>
+    <string name="legal_notice_6_body">Az aláírásaid az eszközön maradnak, amíg nem törlöd őket az alkalmazásban. A Firmo összes adatát az Android beállításaiban is törölheted (Alkalmazások &gt; Firmo &gt; Tárhely &gt; Adatok törlése), vagy az alkalmazás eltávolításával.</string>
+    <string name="legal_notice_7_title">7. Az aláírás érvényessége</string>
+    <string name="legal_notice_7_body">A Firmo a kézzel írt aláírásod grafikus megjelenítését adja hozzá a PDF-hez. Ez nem minősített és nem fokozott biztonságú elektronikus aláírás, és nem tartalmaz digitális tanúsítványokat. Ellenőrizd, hogy ez az aláírástípus érvényes-e a tervezett felhasználáshoz.</string>
+    <string name="legal_notice_8_title">8. Kiskorúak</string>
+    <string name="legal_notice_8_body">A Firmo nem 13 év alatti gyermekeknek szól, és egyetlen felhasználótól sem gyűjt adatokat, a kiskorúakat is beleértve.</string>
+    <string name="legal_notice_9_title">9. A szabályzat módosítása</string>
+    <string name="legal_notice_9_body">Ha megváltozik, ahogyan az alkalmazás az információkat kezeli, frissítjük ezt a szabályzatot és az „Utolsó frissítés” dátumát.</string>
+    <string name="legal_notice_10_title">10. Kapcsolat</string>
+    <string name="legal_notice_10_body">Ha kérdésed van ezzel a szabályzattal kapcsolatban, írj nekünk: marcosarez7@gmail.com</string>
 
     <string name="library_compose_multiplatform">Többplatformos felhasználói felület</string>
     <string name="library_kotlin">Az alkalmazás programozási nyelve</string>
